@@ -172,3 +172,18 @@ an instruction to put it in the app or the live feed, and not a source. It is a 
 then ask for a search to be widened and followed up. Only two kinds of item go in: those that are sourced, and those
 that a named party has claimed (recorded as that party's claim, with the source). Unsubstantiated rumour stays out,
 including his own. Section 6's Syria and Yemen item is therefore a lead only. The rule is also added to `CLAUDE.md`.
+
+# 8. Rulings of 2026-12-04 (third round)
+
+- **d2: RULED. 3.0 contrast for every look** (the faint marks go to opacity 0.62 on dark grounds, 0.70 on light; to be
+  re-tuned per theme with the checker). Parchment will need the same or more.
+- **Idea from Allan, to evaluate in the redesign:** a soft haze on the faint marks, like the soft edge behind the
+  drone's wings, so a ghost or unattributed mark is told from a solid one at a glance. My view: worth trying, with
+  three cautions. (1) An **outer glow** would clash with the milestone halo (item d1) and would make the least
+  substantiated marks louder, not quieter; a white haze would also vanish on Parchment. (2) A filter blur on hundreds
+  of markers is costly on the Fire. (3) Better: a **feathered edge inside the mark** (a radial fade from the centre
+  to a soft rim), drawn as a gradient, which reads as out of focus, adds no outer halo, costs little and works on
+  light and dark. Render both against the plain 3.0 version and judge by eye before adopting.
+- **Skill check:** `/deliberate` is the enabled skill `deliberate`, described as "v1.2-candidate" (DT, 12Q, panel).
+  `deepthink` (v1) and `12q` (v1.1) are separate skills. No "v1.3" exists in his skill list.
+- **Merge:** Allan authorised merging this branch (the note and the `CLAUDE.md` rule) to `main` now.
