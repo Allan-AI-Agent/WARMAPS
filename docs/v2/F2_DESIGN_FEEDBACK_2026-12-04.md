@@ -235,3 +235,36 @@ panel should settle them together, since a "hit denied but launch acknowledged" 
 
 **Not for the record:** the rumour of a Kurdish expeditionary force into Iraq. Allan raised it as an example and as
 his own assumption, and said so. It is a lead only (section 7).
+
+# 11. Scope check flagged (Allan, 2026-12-04, sixth round)
+
+**Allan's concern:** coverage may still be framed as "Israel plus US against Iran, with the occasional Hezbollah", as it
+was when collection began, while the conflict has widened a great deal: much more has been hit, including energy and
+civilian infrastructure, and more parties are in it. He asks whether the record captures that and wants the scope
+**re-sampled and revised as needed**, across the whole scope.
+
+**Context he gave for the deliberation (his observation, not data):** from years of watching Russia-Ukraine, and from
+the 12-day war, a launching side claims hits while the other side claims none, and the matter waits on video
+evidence. This is for the panel to weigh, not for the record.
+
+**Kurdish force into Iraq:** Allan says it has been well reported (his earlier phrasing was a rumour). It enters the
+record only through the sourcing rule v2, as sourced reports or as claims by named parties.
+
+**A quick look at `warmaps-data.js` (my keyword count, crude, not a coverage audit):**
+- **The data stops at event 600, dated November 8, 2026 (Day 254).** Today is about Day 278: roughly 26 days are not in it.
+- Events by country: Iran 148, Lebanon 56, international waters 62, Saudi Arabia 38, Israel 34, US 60, Iraq 23, Kuwait
+  19, Yemen 18, UAE 14, Gaza 12, Oman 10, Jordan 9, Qatar 6. Event types: political 130, Iran 116, global 65, Israel
+  58, joint 43, US 39, naval 39, energy 28, intel 28, Hezbollah 25.
+- Mentions (any field): Houthi 74, Hezbollah 74, Saudi 79, Iraq 56, Yemen 63, oil 83, civilian 63, hospital 18,
+  refinery 17, power plant 8, desalination 5, pipeline 2; **Syria 7, Kurdish 13, Ansar Allah 9.**
+- Reading: more than Israel, the US and Iran with Hezbollah is already in there (Houthis, Iraq, Gulf states, energy),
+  but Syria and the Kurdish theatre look thin, civilian and infrastructure events are a small share, and the record
+  ends on Nov 8.
+
+**To do (a research task, its own step; search and read work goes to the Haiku agents `scout` and `reader` per
+`CLAUDE.md`):** (1) bring the record up to date past Nov 8; (2) re-sample each party and region now involved, from
+original sources, with identity tiers; (3) review whether the party list, the theatres and the event types still fit
+the war as it is, and revise the schema, the actors registry and the theatre list where they do not (the older
+conflicts inside this one, such as Yemen-Saudi, belong to the topic 2 deliberation); (4) report what changed and what
+is still thin. Sequencing: the design redesign does not wait on this, but the enrichment pass and any new theatre
+structure do.
