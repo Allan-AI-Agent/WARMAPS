@@ -164,3 +164,11 @@ forty one-sided ones makes the badge look filled. Keep that, or show the count o
   subject closely and have been right more often than not. I found no such event in `warmaps-data.js` or the
   research files, so it is not in the record. It enters only through the sourcing rule v2 (`STATE.md`): original
   sources, identity tiers, claims attributed to who made them. The programs are leads, not sources.
+
+# 7. Standing rule recorded (Allan, 2026-12-04): casual remarks are leads, not content
+
+When Allan mentions something in passing ("a lot is happening", something he heard on a programme), that is **not**
+an instruction to put it in the app or the live feed, and not a source. It is a pointer for what to look into; he may
+then ask for a search to be widened and followed up. Only two kinds of item go in: those that are sourced, and those
+that a named party has claimed (recorded as that party's claim, with the source). Unsubstantiated rumour stays out,
+including his own. Section 6's Syria and Yemen item is therefore a lead only. The rule is also added to `CLAUDE.md`.
