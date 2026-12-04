@@ -88,3 +88,54 @@ until the tablet test?); item d (three wording and visibility questions) is unan
 > screenshot Ops, Gunmetal and Parchment at phone portrait, phone landscape and tablet landscape. Do not change the
 > live v1 app. Push to the branch; merge to `main` only with my yes on decision 11. Do not rule on any claim: the
 > charter applies to the flag and reticle work.
+
+# 5. Allan's rulings on section 3 (2026-12-04, same day)
+
+| # | Ruling | Note for the build |
+|---|---|---|
+| 1 | Names: **Ops** (theme 1), **Parchment** (theme 3). Theme 2 name still open (Gunmetal recommended) | See item 6: theme 2 must read as its own thing |
+| 2 | Format additions **agreed provisionally** until he has seen the final | Build them, keep them reversible |
+| 3 | **Flags: AMENDED, see "Flag rule" below** | A new editorial rule; to be entered in `STATE.md` by the build session |
+| 3 (parties) | Flags are not limited to the five parties. More are involved and joining; he cites Ansar Allah (the Houthis) now fighting Syria, which joined the Saudi side against them. This is his statement, not checked by me; it enters the record only as claims with sources | Flag set must be data-driven by actor. Non-state actors (for example Ansar Allah, the IRGC as a force) need an agreed emblem or a neutral marker; to be decided |
+| 4 | Rocket = any missile from any side; drone separate. **Agreed** | |
+| 5 | Reticles on events recorded as strikes. **Agreed** | |
+| 6 | **Partly agreed, with a correction.** Ops and Parchment are the mirrored opposites (dark and light). Theme 2 must be different from **both**. His main complaint: the original Classic and Ops looked too alike, while Paper was glaringly different from both | Gunmetal must not be "another dark blue". Make it a mid-tone steel, bronze and smoke with real glass and metal texture, its own type, corners and icon style, so the three are distinct at a glance |
+| 7 | Red in Ops only on the "now" marker and alerts. **Agreed** | |
+| 8, 9, 10 | **Agreed** (Parchment look and map, glass blur off at Lite, drone flight) | |
+| 11 | **Yes**: a PR and a merge to `main` for the redesign | Run both v1 validators and `check.js` first |
+| Decision 8 | **Ruled A: Ops is the default theme** | Record in `F1_DECISIONS_FOR_ALLAN.md` |
+| Decisions 6 and 9 | **Wait for the tablet** before making final | Stay provisional |
+
+## Flag rule (Allan's ruling, 2026-12-04; replaces the narrower rule in section 3 item 3)
+
+- A side that **claims its own offensive action** is attributed as the claimant. The rocket (and other launch
+  icons) carry that side's flag, noted as a **self-claim by that side**, with the source.
+- A claim made **by one side against its opposite** (an accusation) is not attributed by default. Unknown or
+  disputed means **no flag**.
+- If the other side also claims the same action, or disputes it, the entry is marked **disputed by both parties**,
+  with no flag.
+- If a claim is retracted or changes, the attribution is retracted with sources.
+- His reasoning: giving every account equal weight by default informs no one. This is reporting that a party to the
+  conflict claimed responsibility for its own action, and it is not the site deciding who did what.
+- Open question for him (asked in chat): does "disputes" include the target side **denying the action happened**,
+  or only a rival claiming it or denying responsibility?
+
+## New items from the same message
+
+- **Author credit:** move it **off the map and into the Menu**, so it no longer appears in map screenshots
+  (answers REVIEW.md section 7 question 7: no credit in clean view).
+- **"The red wave":** this is v1's author-name animation (`index.html` lines 5056-5098): the letters of the name turn
+  red one at a time, 0.5 s per letter. v1 runs it every 60 s. Allan wants it run **on each app open that is more
+  than 5 minutes after the last one**. Needs: a stored time of the last open, and honouring reduced-motion and the
+  Lite and Calm settings. Open question for him (asked in chat): where the wave is seen, since the name now lives in
+  a menu.
+
+## Item d, restated in plain words (still unanswered; to confirm after the prototype)
+
+d1. A milestone event that more than one side has spoken on gets a halo and a label; one with a single side on
+record gets neither, so it looks less prominent. Keep that, or give every milestone the same halo?
+d2. The faintest marks ("not yet attributed" and the faded ghost) are allowed a lower contrast than the other marks
+(2.3 and 2.5 against a 3.0 rule). "Not yet attributed" is most of the Iran map at launch. Keep that, or require 3.0
+for every look (Parchment would need heavier strokes)?
+d3. A group badge is drawn filled if any one member has more than one side on record, so a single such event among
+forty one-sided ones makes the badge look filled. Keep that, or show the count of one-sided events on the badge?
