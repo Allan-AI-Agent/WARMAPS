@@ -105,6 +105,22 @@ function themeCard(t, cur) {
   const c = t.colors, strip = ['iran-war', 'russia-ukraine', 'east-asia', 'caribbean'].map((th, i) => M.svg({ shape: M.SHAPE[th], look: ['ghost', 'solid', 'split', 'faded'][i], d: 12, color: c[M.TOKEN[th]], bg: c['bg-base'], tight: true }).html).join('');
   return `<button class="theme-card" data-act="theme" data-id="${esc(t.id)}" aria-pressed="${cur === t.id}" style="background:${c['bg-surface']};color:${c['text-primary']};border-color:${cur === t.id ? c.accent : c['border-control']}"><span style="font-weight:600;font-size:var(--t-label)" class="tname"></span><span class="strip" style="background:${c['bg-base']}">${strip}<i style="flex:1"></i><i style="width:22px;height:3px;background:${c.link}"></i><i style="width:10px;height:10px;background:${c.accent}"></i></span></button>`;
 }
+/* About numbers for the globe (proto-f1c-2). The test result and hand movement are separate rows. */
+function globeTest(fps) {
+  if (fps.d3 == null) return 'open 3D, then run the test';
+  const [lvl, aa, style] = String(fps.d3Cond || '||').split('|');
+  return esc((fps.d3Runs || [fps.d3]).join(', ')) + ' frames/s (last runs at ' + esc(lvl) + ', smoothing ' + esc(aa) + ', ' + esc(style) + ')' + (fps.d3Settled === false ? '; map was still loading' : '') + (fps.globeLoadMs ? '; first frame ' + (fps.globeLoadMs / 1000).toFixed(1) + ' s' : '');
+}
+function globeDiag(s) { return s.viewMode === '3d' && app.view && app.view.diag ? app.view.diag() : s.fps.d3Diag || null; }
+function globeDrawing(s) {
+  const d = globeDiag(s); if (!d) return 'open 3D to see';
+  return d.w + ' x ' + d.h + ' px (' + (d.w * d.h / 1e6).toFixed(2) + ' M) at scale ' + d.scale + '; smoothing ' + esc(d.aa) + ': MSAA ' + (d.msaa == null ? 'n/a' : d.msaa) + ', browser AA ' + (d.ctxAA ? 'on' : 'off') + ', FXAA ' + (d.fxaa ? 'on' : 'off') + '; WebGL ' + (d.webgl2 ? '2' : '1');
+}
+function globeErrors(s) {
+  const d = globeDiag(s); if (!d) return 'open 3D to see';
+  const e = d.err, codes = Object.entries(e.codes).map(([k, n]) => esc(k) + ' x' + n).join(', ');
+  return (e.withError ? e.withError + ' of ' + e.checks + ' checks found errors (' + codes + ')' : 'none in ' + e.checks + ' checks') + (e.lost ? '; context lost ' + e.lost + ' times' : '');
+}
 function settings(body) {
   const s = S(), th = WM.theme.current(), ms = WM.theme.MAP_STYLES, dl = s.detailLevel, m = s.layout, fps = s.fps, tl = WM.timeline.trackInfo(), studio = new URLSearchParams(location.search).has('studio');
   const themes = WM.theme.all(), o = s.options;
@@ -116,6 +132,9 @@ function settings(body) {
   h += `<h2 class="sect">Detail</h2><div class="pad">${segm('detail', dl.choice, [['auto', 'Auto: ' + dl.auto[0].toUpperCase() + dl.auto.slice(1)], ['lite', 'Lite'], ['standard', 'Standard'], ['full', 'Full']], 'Detail level')}</div>
     <p class="pad note">${esc(STR.detail[dl.level])} Detail changes how things are drawn, never what you can open.</p>
     <div class="pad"><button class="btn small" data-act="retest">Re-test this device</button> <span class="note">Last draw test: <span class="mono">${dl.testFps == null ? 'not run' : dl.testFps + ' frames/s'}</span></span></div>
+    <p class="pad note">Re-test runs a two-second flat drawing test and re-picks Auto. It does not test the globe: open 3D and use “Run the globe test” under About this device.</p>
+    <h3 class="sub">Globe edge smoothing (test switch)</h3><div class="pad">${segm('globe-aa', s.globeAA, [['default', 'Library default'], ['off', 'Off']], 'Globe edge smoothing')}</div>
+    <p class="pad note">Prototype only. Off draws the globe without anti-aliasing, so edges look more jagged. It tests whether anti-aliasing is what slows the globe on a device. Remembered on this device; the address flag ?aa=off sets it too.</p>
     <h2 class="sect">Layout</h2>${m.cls === 'pc' ? `<div class="pad">${segm('density', s.density || 'comfortable', [['comfortable', 'Comfortable'], ['compact', 'Compact']], 'Density')}</div>` : ''}
     <div class="pad"><span class="note">Opens in phone landscape as</span><br>${segm('pl-default', s.phoneLandscapeView, [['2d', '2D map'], ['3d', 'Globe, labels off']], 'Default view in phone landscape')}</div>
     <div class="pad"><button class="btn small" data-act="reset-layout">Reset layout</button></div>
@@ -131,8 +150,12 @@ function settings(body) {
       <tr><td>Layout class</td><td class="mono">${esc(m.cls)} (${m.coarse ? 'coarse' : 'fine'} pointer)</td></tr>
       <tr><td>Detail level</td><td class="mono">picked ${esc(dl.auto)}, in use ${esc(dl.level)}${dl.choice === 'auto' ? '' : ' (chosen)'}</td></tr>
       <tr><td>Draw test</td><td class="mono">${dl.testFps == null ? 'not run' : dl.testFps + ' frames/s'}; memory hint ${esc(String(dl.hints ? dl.hints.deviceMemory : 'n/a'))}</td></tr>
-      <tr><td>2D frame rate</td><td class="mono">${fps.d2 == null ? 'pan the map, or run the test' : fps.d2 + ' frames/s'}</td></tr>
-      <tr><td>Globe frame rate</td><td class="mono">${fps.d3 == null ? 'open 3D, then run the test' : fps.d3 + ' frames/s'}${fps.globeLoadMs ? '; first frame ' + (fps.globeLoadMs / 1000).toFixed(1) + ' s' : ''}</td></tr>
+      <tr><td>Graphics chip</td><td class="mono">${esc(WM.detail.gpuName())}</td></tr>
+      <tr><td>2D test</td><td class="mono">${fps.d2 == null ? 'not run' : fps.d2 + ' frames/s'}; while moving by hand ${fps.d2Move == null ? 'none yet' : fps.d2Move + ' frames/s'}</td></tr>
+      <tr><td>Globe test</td><td class="mono">${globeTest(fps)}</td></tr>
+      <tr><td>Globe by hand</td><td class="mono">${fps.d3Move == null ? 'none yet' : fps.d3Move + ' frames/s (last movement)'}</td></tr>
+      <tr><td>Globe drawing</td><td class="mono">${globeDrawing(s)}</td></tr>
+      <tr><td>WebGL errors</td><td class="mono">${globeErrors(s)}</td></tr>
       <tr><td>Timeline</td><td class="mono">${Math.round(tl.width || 0)} px track, ${tl.steps} steps at ${(tl.stepW || 0).toFixed(1)} px</td></tr>
       <tr><td>Stage</td><td class="mono">${Math.round($('#stage').clientWidth)} x ${Math.round($('#stage').clientHeight)} px</td></tr>
       <tr><td>Versions</td><td class="mono">app ${esc(WM.detail.APP_VERSION)}; sample data for ${esc(app.data.todayISO)}; storage ${WM.dom.store.ok ? 'on' : 'off'}</td></tr></table>
@@ -164,7 +187,7 @@ function init(a) {
   R({ id: 'stats', title: 'Stats', icon: 'stats', order: 5, render: stats, keys: common.concat(['viewStats']) });
   R({ id: 'brief', title: 'Theater brief', short: 'Brief', icon: 'brief', order: 6, render: brief, keys: [] });
   R({ id: 'sources', title: 'Sources & method', short: 'Sources', icon: 'book', order: 7, render: sources, keys: [] });
-  R({ id: 'settings', title: 'Settings', icon: 'settings', order: 8, render: settings, keys: ['theme', 'mapStyle', 'sat', 'detailLevel', 'layout', 'options', 'fps', 'motion', 'density', 'phoneLandscapeView', 'viewMode', 'mapStyleUser'] });
+  R({ id: 'settings', title: 'Settings', icon: 'settings', order: 8, render: settings, keys: ['theme', 'mapStyle', 'sat', 'detailLevel', 'layout', 'options', 'fps', 'motion', 'density', 'phoneLandscapeView', 'viewMode', 'mapStyleUser', 'globeAA'] });
   R({ id: 'help', title: 'Help', icon: 'help', order: 9, render: help, keys: ['theme'] });
   R({ id: 'layers', title: 'Layers', icon: 'layers', order: 99, hidden: true, render: body => WM.controls.layersBody(body), keys: ['show', 'layersOn', 'lens', 'time', 'thinned', 'theaters'] });
 
@@ -192,6 +215,7 @@ function init(a) {
   on(root, 'click', '[data-act="opt-badge"]', () => opt({ badgeCount: !S().options.badgeCount }));
   on(root, 'click', '[data-act="fps2d"]', () => app.fpsTest('2d'));
   on(root, 'click', '[data-act="fps3d"]', () => app.fpsTest('3d'));
+  on(root, 'click', '[data-act="globe-aa"]', (ev, el) => app.setGlobeAA(el.dataset.v));
   on(root, 'click', '[data-act="copy-about"]', () => { const t = [...document.querySelectorAll('#about-tbl tr')].map(r => r.cells[0].textContent + ': ' + r.cells[1].textContent).join('\n'); WM.dom.copyText('WARMAPS v2 prototype\n' + t + '\n' + navigator.userAgent).then(ok => toast(ok ? 'Copied. Paste it into a message.' : 'Could not copy on this browser.')); });
   on(root, 'click', '[data-act="tour"]', () => WM.tour.start());
   on(root, 'click', '[data-act="studio"]', () => app.openStudio());
