@@ -187,3 +187,8 @@ including his own. Section 6's Syria and Yemen item is therefore a lead only. Th
 - **Skill check:** `/deliberate` is the enabled skill `deliberate`, described as "v1.2-candidate" (DT, 12Q, panel).
   `deepthink` (v1) and `12q` (v1.1) are separate skills. No "v1.3" exists in his skill list.
 - **Merge:** Allan authorised merging this branch (the note and the `CLAUDE.md` rule) to `main` now.
+
+# 9. Further rulings (Allan, 2026-12-04, fourth round)
+
+- **Theme 2 is named Gunmetal: RULED.** (Section 5 row 1 listed it as open; it is closed.)
+- Allan asked for d1 and the chip wording to be explained in plain words; his answers are pending.
