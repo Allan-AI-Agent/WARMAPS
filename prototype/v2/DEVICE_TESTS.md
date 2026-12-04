@@ -19,7 +19,7 @@ status: OPEN — two causes found and measured; proto-f1c-3 fixes one; four re-t
 - **Not the cause:** the WebGL `INVALID_OPERATION` errors. They stay at 20 to 35% of checks with smoothing on or off
   (OBSERVED), so the earlier guess that they come from the multisample path is not confirmed. Logged for F2.
 - **Next:** Allan re-tests Lite and Standard on proto-f1c-3, smoothing default and off (section 4). Prediction
-  (INFERRED from pixel scaling): Standard off about 30 to 35 fps, which would pass the 20 fps rule.
+  (INFERRED from pixel scaling): Standard off about 28 to 33 fps, which would pass the 20 fps rule.
 
 # 1. Device
 
@@ -71,9 +71,10 @@ What the numbers say:
   was mostly test method (hand movement, tiles still loading).
 - **Smoothing costs about half the frame rate** at every level (OBSERVED). On a tile-based Mali GPU 4x MSAA is
   normally close to free; that it costs this much here suggests the driver takes a slow path (SPECULATION).
-- **Pixels drawn set the rest.** 2.24 times the pixels gave about half the fps (Lite to Standard, both settings),
-  so this chip is limited by filling pixels (INFERRED, strong). Standard's atmosphere and night shading cost a
-  little on top: predicted 14 to 17 fps for Standard off before the run, measured 13 to 14.
+- **Pixels drawn set most of the rest.** Lite to Standard is 2.24 times the pixels: fps fell to 0.5 times with
+  smoothing on and 0.37 times with it off (pixels alone predict 0.45), so this chip is limited by filling pixels
+  (INFERRED, strong), and Standard's atmosphere and night shading cost about a fifth more with smoothing off
+  (INFERRED). Predicted 14 to 17 fps for Standard off before the run; measured 13 to 14.
 - **The drawing ratio was wrong at every level** (VERIFIED): 1912 / 850 = 2.25 where the spec
   (`ARCHITECTURE_v1.md`, detail-level table: Lite 1.0, Standard 1.5, Full the device's ratio up to 2.0) gives 1.5;
   Lite drew at 1.5 where the spec gives 1.0. Cause in section 3b.
@@ -98,12 +99,13 @@ renderer, so its frame rates mean nothing for real devices.
 | Change | Why |
 |---|---|
 | `js/views/view3d.js`: `resolutionScale = min(deviceRatio, globeScale) / deviceRatio` (was without the division) | The globe library draws at device ratio x `resolutionScale` when `useBrowserRecommendedResolution` is off (VERIFIED in `@cesium/engine` 1.146, `CesiumWidget.js` `configurePixelRatio`). `globeScale` in the detail table is the target ratio itself |
-| Icon sharpness factor uses the real drawing ratio | Icons stay sharp at Standard after the fix (they keyed off `resolutionScale` alone) |
+| Icon sharpness factor reads the real drawing ratio | Without this, Standard's icons would drop to 1x after the fix; with it they stay at 2x, as before (icon sizes unchanged) |
 | About, "Globe drawing": `at ratio R (target T)` instead of `at scale S` | Shows the drawn ratio next to the spec ratio, so this class of bug is visible in one copied line |
 | Version `proto-f1c-3` | Re-test numbers can be told apart from proto-f1c-2 |
 
 Effect on this tablet (ratio 1.5, stage 850 x 437): Lite draws 850 x 437 (0.37 M, was 0.84 M); Standard and Full
-draw 1275 x 655 (0.84 M, was 1.88 M). On a ratio-3 phone the old code drew Full at 6.0 where the spec gives 2.0 (nine
+draw 1275 x 655 (0.84 M, was 1.88 M). Known limit (not new): the device ratio is read when the globe opens or the
+detail level changes, so a browser zoom that changes it takes effect at the next change. On a ratio-3 phone the old code drew Full at 6.0 where the spec gives 2.0 (nine
 times the pixels); the S22 test should run on proto-f1c-3 or later.
 
 Headless checks: `globe-diag.js` 34 pass (24 before, plus drawing ratio at every level on simulated ratio-1.5 and
@@ -121,8 +123,9 @@ ratio-3 screens, and the new About text). functional, checks2, origins: ALL OK; 
 4. Check the "Globe drawing" row reads `at ratio 1 (target 1)` for Lite and `at ratio 1.5 (target 1.5)` for Standard.
 5. Look at Lite on the globe by eye: it now draws below the screen's own ratio, so edges are softer. Is it acceptable?
 
-Predictions, written before the run (INFERRED from the measured pixel scaling): Standard off about 30 to 35 fps,
-Standard default about 14 to 16; Lite off 50 or more, Lite default about 30 to 35.
+Predictions, written before the run (INFERRED from the measured pixel scaling, allowing for Standard's atmosphere
+and night shading): Standard off about 28 to 33 fps, Standard default about 14 to 16; Lite off 50 or more, Lite
+default about 30 to 35.
 
 Decision rule (unchanged): if Off lifts Standard to about 20+ fps, F2 sets anti-aliasing off (or 2x) on coarse-pointer
 devices at Lite and Standard (`NOTES_FOR_F2.md` E1). If it does not, the next suspects are tile loading and the two

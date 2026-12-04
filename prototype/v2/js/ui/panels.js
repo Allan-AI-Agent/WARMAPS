@@ -114,7 +114,7 @@ function globeTest(fps) {
 function globeDiag(s) { return s.viewMode === '3d' && app.view && app.view.diag ? app.view.diag() : s.fps.d3Diag || null; }
 function globeDrawing(s) {
   const d = globeDiag(s); if (!d) return 'open 3D to see';
-  return d.w + ' x ' + d.h + ' px (' + (d.w * d.h / 1e6).toFixed(2) + ' M) at ratio ' + (d.ratio == null ? d.scale : d.ratio) + (d.target != null ? ' (target ' + d.target + ')' : '') + '; smoothing ' + esc(d.aa) + ': MSAA ' + (d.msaa == null ? 'n/a' : d.msaa) + ', browser AA ' + (d.ctxAA ? 'on' : 'off') + ', FXAA ' + (d.fxaa ? 'on' : 'off') + '; WebGL ' + (d.webgl2 ? '2' : '1');
+  return d.w + ' x ' + d.h + ' px (' + (d.w * d.h / 1e6).toFixed(2) + ' M) ' + (d.ratio == null ? 'at scale ' + d.scale : 'at ratio ' + d.ratio + (d.target != null ? ' (target ' + d.target + ')' : '')) + '; smoothing ' + esc(d.aa) + ': MSAA ' + (d.msaa == null ? 'n/a' : d.msaa) + ', browser AA ' + (d.ctxAA ? 'on' : 'off') + ', FXAA ' + (d.fxaa ? 'on' : 'off') + '; WebGL ' + (d.webgl2 ? '2' : '1');
 }
 function globeErrors(s) {
   const d = globeDiag(s); if (!d) return 'open 3D to see';

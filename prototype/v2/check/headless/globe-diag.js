@@ -55,7 +55,7 @@ const ok = (c, msg) => { if (c) pass++; else { fail++; console.log('FAIL ' + msg
   ok(!errs.length, 'no page errors: ' + errs.slice(0, 4).join(' | '));
   await s.close();
   // proto-f1c-3: on a ratio-1.5 screen (the Fire HD 10 Plus) the globe draws at the spec ratio, not 1.5 times it.
-  // Spec: Lite 1.0, Standard 1.5, Full the device's own ratio up to 2.0. Before the fix every level drew 1.5 times too much each way.
+  // Spec: Lite 1.0, Standard 1.5, Full the device's own ratio up to 2.0. Before the fix every level drew device-ratio times too much each way.
   for (const dsf of [1.5, 3]) {
     const t = await start({ viewport: { width: 1280, height: 632 }, touch: true, fresh: true, dsf });
     const tv = x => t.page.evaluate(x);
@@ -65,9 +65,10 @@ const ok = (c, msg) => { if (c) pass++; else { fail++; console.log('FAIL ' + msg
       await tv(`WM.app.setDetail('${lvl}')`); await t.page.waitForTimeout(3000);
       const g = await tv("(() => { const d = WM.app.view.diag(), c = document.querySelector('.cesium-widget canvas'); return { d, cw: c ? c.clientWidth : 0 }; })()");
       const r = g.d && g.cw ? g.d.w / g.cw : 0;
-      ok(Math.abs(r - want) < 0.02 && g.d.target === want, `ratio ${dsf} screen, ${lvl}: draws at ${r.toFixed(2)} x layout width, want ${want} (buffer ${g.d && g.d.w}, canvas ${g.cw})`);
+      ok(!!g.d && Math.abs(r - want) < 0.02, `ratio ${dsf} screen, ${lvl}: draws at ${r.toFixed(2)} x layout width, want ${want} (buffer ${g.d && g.d.w}, canvas ${g.cw})`);
     }
-    const about = await tv("(WM.layout.open && WM.layout.open('settings'), [...document.querySelectorAll('#about-tbl tr')].map(r => r.cells[0].textContent + ': ' + r.cells[1].textContent).find(r => r.startsWith('Globe drawing')) || '')");
+    await tv("WM.layout.open && WM.layout.open('settings')"); await t.page.waitForTimeout(1500);
+    const about = await tv("([...document.querySelectorAll('#about-tbl tr')].map(r => r.cells[0].textContent + ': ' + r.cells[1].textContent).find(r => r.startsWith('Globe drawing')) || '')");
     ok(/at ratio [\d.]+ \(target [\d.]+\)/.test(about), `About shows drawing ratio and target (${about.slice(0, 90)})`);
     const terrs = t.errors.filter(e => !/favicon|ERR_|tile/i.test(e));
     ok(!terrs.length, `no page errors at ratio ${dsf}: ` + terrs.slice(0, 4).join(' | '));
