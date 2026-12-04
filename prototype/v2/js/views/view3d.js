@@ -14,6 +14,8 @@ const SRI_JS = 'sha384-1lWK5deN/B+lLaUw4lk6xKp/L19ii/98SZLk6K8YthDskgvc+GbdixLzb
 WM.createView3D = function () {
   let C, viewer, scene, ctx, el, handlers = {}, marks = [], opts = { labels: true, phone: false }, detailRow, selected = null, theaters = [], mode = 'single', arcs = [], tracks = {}, eventDetail = null;
   let bbs, groupBbs, lines, labels, trackBbs, detailBbs, arcBbs, baseLayer, labelLayer, occl, items = [], lastStats = { given: 0, drawn: 0, grouped: 0, groups: 0, labels: 0 }, regroupTimer = 0, destroyed = false, clickH, slow = { t: 0, frames: 0, bad: 0 }, moving = false, meterT = 0, meterN = 0;
+  let aaMode = 'default', errTimer = 0, glErr = { checks: 0, withError: 0, codes: {}, lost: 0 };
+  const GLERR = { 0x500: 'INVALID_ENUM', 0x501: 'INVALID_VALUE', 0x502: 'INVALID_OPERATION', 0x505: 'OUT_OF_MEMORY', 0x506: 'INVALID_FRAMEBUFFER_OPERATION', 0x9242: 'CONTEXT_LOST' };
   const emit = (name, arg) => (handlers[name] || []).forEach(fn => { try { fn(arg); } catch (e) { WM.reportError('the globe', e); } });
   const colors = () => ctx.colors();
   const col = (hex, a) => C.Color.fromCssColorString(hex).withAlpha(a == null ? 1 : a);
@@ -35,10 +37,17 @@ WM.createView3D = function () {
     C = window.Cesium; ctx = context; el = container; detailRow = ctx.detail; Object.assign(opts, ctx.options || {});
     if (!webglOk()) throw new Error('this browser has no WebGL');
     C.Ion.defaultAccessToken = undefined;
-    viewer = new C.Viewer(el, { animation: false, timeline: false, baseLayerPicker: false, geocoder: false, homeButton: false, sceneModePicker: false, navigationHelpButton: false, fullscreenButton: false,
+    aaMode = ctx.aa === 'off' ? 'off' : 'default';
+    const webgl = { alpha: false, powerPreference: 'high-performance' }, aaOpts = {};
+    if (aaMode === 'off') { webgl.antialias = false; aaOpts.msaaSamples = 1; }     // test switch: no MSAA and no browser anti-aliasing
+    viewer = new C.Viewer(el, Object.assign(aaOpts, { animation: false, timeline: false, baseLayerPicker: false, geocoder: false, homeButton: false, sceneModePicker: false, navigationHelpButton: false, fullscreenButton: false,
       infoBox: false, selectionIndicator: false, vrButton: false, baseLayer: false, requestRenderMode: true, maximumRenderTimeChange: Infinity, scene3DOnly: true, skyBox: false, skyAtmosphere: detailRow.atmosphere ? undefined : false,
-      contextOptions: { webgl: { alpha: false, powerPreference: 'high-performance' } } });
+      contextOptions: { webgl } }));
     scene = viewer.scene;
+    if (aaMode === 'off' && scene.postProcessStages && scene.postProcessStages.fxaa) scene.postProcessStages.fxaa.enabled = false;
+    // WebGL errors: the globe library does not check for them outside debug mode, so look every two seconds (cheap)
+    glErr = { checks: 0, withError: 0, codes: {}, lost: 0 }; errTimer = setInterval(pollGl, 2000);
+    scene.canvas.addEventListener('webglcontextlost', () => { glErr.lost++; });
     scene.sun && (scene.sun.show = false); scene.moon && (scene.moon.show = false);
     scene.globe.enableLighting = false; scene.globe.showGroundAtmosphere = false; scene.fog.enabled = false;
     if (scene.skyAtmosphere) { scene.skyAtmosphere.brightnessShift = -0.55; scene.skyAtmosphere.saturationShift = -0.5; }     // atmosphere at low intensity: a thin limb glow only
@@ -59,14 +68,14 @@ WM.createView3D = function () {
       emit('select', id && id.wm ? id.wm : null);
     }, C.ScreenSpaceEventType.LEFT_CLICK);
     viewer.camera.moveStart.addEventListener(() => { moving = true; meterT = performance.now(); meterN = 0; slow.t = performance.now(); slow.frames = 0; emit('movestart'); });
-    viewer.camera.moveEnd.addEventListener(() => { moving = false; const dt = performance.now() - meterT; if (dt > 400 && meterN > 3) emit('fps', Math.round(meterN * 1000 / dt)); emit('moveend'); scheduleRegroup(); emit('camera', getCamera()); });
+    viewer.camera.moveEnd.addEventListener(() => { moving = false; const dt = performance.now() - meterT; if (dt > 400 && meterN > 3) emit('fpsMove', Math.round(meterN * 1000 / dt)); emit('moveend'); scheduleRegroup(); emit('camera', getCamera()); });
     scene.preRender.addEventListener(cull);
     scene.postRender.addEventListener(() => { if (!moving) return; meterN++; slow.frames++; const now = performance.now();
       // sustained low frame rate while moving: report it; the shell OFFERS a step down and never switches by itself
       if (now - slow.t >= 1000) { const fps = slow.frames * 1000 / (now - slow.t); slow.bad = fps < detailRow.stepDownFps ? slow.bad + 1 : 0; slow.t = now; slow.frames = 0; if (slow.bad >= 5) { slow.bad = 0; emit('degraded', { fps: Math.round(fps) }); } } });
     setTimeout(() => emit('ready'), 0);
   }
-  function destroy() { destroyed = true; clearTimeout(regroupTimer); try { if (clickH) clickH.destroy(); if (viewer) viewer.destroy(); } catch (e) { /* already gone */ } viewer = null; handlers = {}; }
+  function destroy() { destroyed = true; clearTimeout(regroupTimer); clearInterval(errTimer); try { if (clickH) clickH.destroy(); if (viewer) viewer.destroy(); } catch (e) { /* already gone */ } viewer = null; handlers = {}; }
 
   /* The globe stays dark-ground under every theme: a light map style is shown as Tactical dark here. */
   function setStyle(id, sat) {
@@ -221,12 +230,37 @@ WM.createView3D = function () {
   }
   function focus(lat, lng) { const c = getCamera(); setCamera({ lat, lng, zoomEq: c.zoomEq }, true); }
   function resize() { if (viewer) { viewer.resize(); scheduleRegroup(); scene.requestRender(); } }
+  /* The globe test (proto-f1c-2): wait up to 8 s for the visible tiles to finish loading, then turn the globe at a fixed
+   * speed (0.24 rad/s, so a slow device does not turn less) for ms milliseconds and count the frames drawn.
+   * Returns { fps, settled }; settled is false if tiles were still loading when the test began. */
   function fpsTest(ms) {
-    return new Promise(res => { const t0 = performance.now(); let n = 0; const rm = scene.postRender.addEventListener(() => n++);
-      (function step() { const dt = performance.now() - t0; if (dt >= (ms || 3000) || !viewer) { rm(); const f = Math.round(n * 1000 / dt); emit('fps', f); scheduleRegroup(); return res(f); } viewer.camera.rotateRight(0.004); scene.requestRender(); requestAnimationFrame(step); })(); });
+    return new Promise(res => {
+      const w0 = performance.now();
+      (function wait() { if (!viewer) return res(null); scene.requestRender(); if (!scene.globe.tilesLoaded && performance.now() - w0 < 8000) return requestAnimationFrame(wait); run(scene.globe.tilesLoaded); })();
+      function run(settled) {
+        const t0 = performance.now(); let n = 0, last = t0; const rm = scene.postRender.addEventListener(() => n++);
+        (function step() { const now = performance.now(), dt = now - t0; if (dt >= (ms || 3000) || !viewer) { rm(); pollGl(); scheduleRegroup(); return res({ fps: Math.round(n * 1000 / dt), settled }); }
+          viewer.camera.rotateRight(0.00024 * (now - last)); last = now; scene.requestRender(); requestAnimationFrame(step); })();
+      }
+    });
+  }
+  /* Read and clear the WebGL error flags (each call returns one flag at a time). */
+  function pollGl() {
+    if (!viewer) return; const gl = scene.context && scene.context._gl; if (!gl) return;
+    glErr.checks++; let e, n = 0;
+    while ((e = gl.getError()) !== gl.NO_ERROR && n < 8) { n++; const k = GLERR[e] || ('0x' + e.toString(16)); glErr.codes[k] = (glErr.codes[k] || 0) + 1; }
+    if (n) glErr.withError++;
+  }
+  /* What the globe is drawing with, for the About numbers. */
+  function diag() {
+    if (!viewer) return null;
+    const gl = scene.context && scene.context._gl, at = gl && gl.getContextAttributes ? gl.getContextAttributes() || {} : {}, pp = scene.postProcessStages;
+    return { w: scene.drawingBufferWidth, h: scene.drawingBufferHeight, scale: viewer.resolutionScale, msaa: scene.msaaSamples == null ? null : scene.msaaSamples, ctxAA: !!at.antialias,
+      fxaa: !!(pp && pp.fxaa && pp.fxaa.enabled), webgl2: !!(scene.context && scene.context.webgl2), aa: aaMode, tilesLoaded: !!scene.globe.tilesLoaded,
+      err: { checks: glErr.checks, withError: glErr.withError, codes: Object.assign({}, glErr.codes), lost: glErr.lost } };
   }
   function setDetail(row) { detailRow = row; if (!viewer) return; viewer.resolutionScale = Math.min(window.devicePixelRatio || 1, row.globeScale); if (scene.skyAtmosphere) scene.skyAtmosphere.show = !!row.atmosphere; redrawAll(); }
-  return { kind: '3d', load, init, destroy, setTheaters, setEvents, setEventDetail, setLinks, setTracks, setLayer, select, highlight: select, getCamera, setCamera, focus, resize, fpsTest, setDetail, setStyle, redraw: redrawAll, stats: () => lastStats,
+  return { kind: '3d', load, init, destroy, setTheaters, setEvents, setEventDetail, setLinks, setTracks, setLayer, select, highlight: select, getCamera, setCamera, focus, resize, fpsTest, diag, setDetail, setStyle, redraw: redrawAll, stats: () => lastStats,
     on(name, fn) { (handlers[name] = handlers[name] || []).push(fn); }, setOptions(o) { Object.assign(opts, o); redrawAll(); },
     detail: { lite: 'device ratio 1.0, no atmosphere, 16-point arcs, 300 tracks, camera cuts', standard: 'ratio up to 1.5, atmosphere, 32-point arcs, 1,000 tracks', full: 'ratio up to 2.0, atmosphere, 64-point arcs, 5,000 tracks (terrain needs a keyless source: not built)' } };
 };

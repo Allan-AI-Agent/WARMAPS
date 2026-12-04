@@ -1,6 +1,6 @@
 # WARMAPS — STATE OF RECORD
 
-**Last updated:** 2026-11-16 (MST), **Day 262** (v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version unchanged: **v01.09.03**. Events: **600** (IDs 1-600), latest event **Day 254 (Nov 8 2026)**.
+**Last updated:** 2026-12-04 (MST), **Day 280** (prototype proto-f1c-2: globe diagnostics and an edge-smoothing test switch after Allan's Fire tablet tests, branch `proto/f1c-2-globe-diagnostics`; the live app is unchanged. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version unchanged: **v01.09.03**. Events: **600** (IDs 1-600), latest event **Day 254 (Nov 8 2026)**.
 **Verified by:** static validation + faked-clock behavioral test, run by an independent
 validator agent and re-run by the lead session (see "Validation evidence"). **Verified on-device 2026-11-02 (Day 248)** by Allan's Trap 12 cold read after merge (see below).
 **Update rule:** rewrite this file at every push. Trust it over memory, project
@@ -139,7 +139,12 @@ Branch `v2/f1-architecture`. **Documents only; `index.html` and `warmaps-data.js
   targets, controls pushed off screen, clean view and Back, a keyline, 200% text). `prototype/v2/REVIEW.md`. Not seen
   on a real device or over real map tiles. Allan's author credit with the name wave and his rocket and drone
   launch-origin icons (a "Launch origins" layer) are in the prototype; what the documents need for them: `NOTES_FOR_F2.md` D. Charter check: nothing added grades truth.
-- **Next:** Allan tries the prototype on the S22 and the Fire (`REVIEW.md` section 7). Decision 8 is open; the three
+- **Fire tablet tested 2026-12-04 (Allan; prototype only, v1 untouched).** 2D 56 fps; globe 3 to 14 fps. Leading
+  cause INFERRED: the globe's default anti-aliasing (4x MSAA plus browser AA, VERIFIED in Cesium 1.146) and WebGL
+  errors on that path in the Mali driver (OBSERVED in chrome://gpu). **proto-f1c-2** on branch
+  `proto/f1c-2-globe-diagnostics` adds a test switch and better About numbers. `prototype/v2/DEVICE_TESTS.md`.
+  Charter check: nothing added grades truth.
+- **Next:** Allan merges the proto-f1c-2 PR, then runs `DEVICE_TESTS.md` section 4 on the Fire; the S22 is still to be tried (`REVIEW.md` section 7). Decision 8 is open; the three
   2026-11-12 rulings, decisions 6 and 9 and item d stay PROVISIONAL until Allan has tried the prototype.
 - KEY FIELDS table below corrected 2026-11-14 (it had said 385 events / Day 170).
 
