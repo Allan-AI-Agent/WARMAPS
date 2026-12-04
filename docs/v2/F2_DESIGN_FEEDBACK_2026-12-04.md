@@ -139,3 +139,28 @@ d2. The faintest marks ("not yet attributed" and the faded ghost) are allowed a 
 for every look (Parchment would need heavier strokes)?
 d3. A group badge is drawn filled if any one member has more than one side on record, so a single such event among
 forty one-sided ones makes the badge look filled. Keep that, or show the count of one-sided events on the badge?
+
+# 6. Further rulings and parked items (Allan, 2026-12-04, later the same day)
+
+- **d3: RULED. Show the count of one-sided events on the group badge.**
+- **d2: not yet clear.** His reply read "D2 and keep the count on the badge". Asked in chat whether d2 means keep the
+  lower contrast on the faintest marks, or require 3.0 for every look. Until answered, d2 stays open.
+- **The menu is the three-dots "More" button on the bottom rail** (`data-act="rail-more"`, title "More panels", phone
+  portrait). He agrees the author credit goes at the bottom of that menu. On landscape, tablet and PC the rail runs
+  down the left side and More is the same button there, so the credit sits in the same place on every layout.
+  Still to settle: where the red wave is seen (asked in chat; recommended: the first time More is opened after a
+  gap of more than 5 minutes, at the credit line).
+- **Flag rule, question 1 PARKED for the redesign session.** Question: does "disputes" include the target side
+  denying the action happened? Allan is undecided. His tension, in his words: the difference between a journalistic
+  report and what is likely to become a knee-jerk claim that would keep an entry off the book. He leans to giving a
+  little more credit to a party that makes a claim: they made it, and the site states that they did. **To be
+  deliberated with the deliberation method, not decided in chat.** The skill is `anthropic-skills:deliberate`
+  (labelled v1.2-candidate in the skill list I saw; he calls it v1.3-candidate; it was not in the skill list of this
+  session, so the build session should load it and check the version label). Run it as a separate step before the
+  flag work is built.
+- **Model for the redesign: Opus 5.5 High** (model id `claude-opus-5-5`; "Opus 55" was a slip). Unchanged.
+- **Lead, not an event: Syrian commanders reported killed near or in Yemen** while bringing in troops, said to be in
+  the context of Syria joining the Saudi side against Ansar Allah. Allan heard it on two programs that follow the
+  subject closely and have been right more often than not. I found no such event in `warmaps-data.js` or the
+  research files, so it is not in the record. It enters only through the sourcing rule v2 (`STATE.md`): original
+  sources, identity tiers, claims attributed to who made them. The programs are leads, not sources.
