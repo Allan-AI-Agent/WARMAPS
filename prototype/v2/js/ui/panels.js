@@ -105,7 +105,7 @@ function themeCard(t, cur) {
   const c = t.colors, strip = ['iran-war', 'russia-ukraine', 'east-asia', 'caribbean'].map((th, i) => M.svg({ shape: M.SHAPE[th], look: ['ghost', 'solid', 'split', 'faded'][i], d: 12, color: c[M.TOKEN[th]], bg: c['bg-base'], tight: true }).html).join('');
   return `<button class="theme-card" data-act="theme" data-id="${esc(t.id)}" aria-pressed="${cur === t.id}" style="background:${c['bg-surface']};color:${c['text-primary']};border-color:${cur === t.id ? c.accent : c['border-control']}"><span style="font-weight:600;font-size:var(--t-label)" class="tname"></span><span class="strip" style="background:${c['bg-base']}">${strip}<i style="flex:1"></i><i style="width:22px;height:3px;background:${c.link}"></i><i style="width:10px;height:10px;background:${c.accent}"></i></span></button>`;
 }
-/* About numbers for the globe (proto-f1c-2). The test result and hand movement are separate rows. */
+/* About numbers for the globe (proto-f1c-2; drawing ratio and its target added in proto-f1c-3). The test result and hand movement are separate rows. */
 function globeTest(fps) {
   if (fps.d3 == null) return 'open 3D, then run the test';
   const [lvl, aa, style] = String(fps.d3Cond || '||').split('|');
@@ -114,7 +114,7 @@ function globeTest(fps) {
 function globeDiag(s) { return s.viewMode === '3d' && app.view && app.view.diag ? app.view.diag() : s.fps.d3Diag || null; }
 function globeDrawing(s) {
   const d = globeDiag(s); if (!d) return 'open 3D to see';
-  return d.w + ' x ' + d.h + ' px (' + (d.w * d.h / 1e6).toFixed(2) + ' M) at scale ' + d.scale + '; smoothing ' + esc(d.aa) + ': MSAA ' + (d.msaa == null ? 'n/a' : d.msaa) + ', browser AA ' + (d.ctxAA ? 'on' : 'off') + ', FXAA ' + (d.fxaa ? 'on' : 'off') + '; WebGL ' + (d.webgl2 ? '2' : '1');
+  return d.w + ' x ' + d.h + ' px (' + (d.w * d.h / 1e6).toFixed(2) + ' M) at ratio ' + (d.ratio == null ? d.scale : d.ratio) + (d.target != null ? ' (target ' + d.target + ')' : '') + '; smoothing ' + esc(d.aa) + ': MSAA ' + (d.msaa == null ? 'n/a' : d.msaa) + ', browser AA ' + (d.ctxAA ? 'on' : 'off') + ', FXAA ' + (d.fxaa ? 'on' : 'off') + '; WebGL ' + (d.webgl2 ? '2' : '1');
 }
 function globeErrors(s) {
   const d = globeDiag(s); if (!d) return 'open 3D to see';
