@@ -6,7 +6,7 @@
 (function () {
 'use strict';
 const WM = window.WM = window.WM || {};
-const K = 'wm2proto.detail.v1', APP_VERSION = 'proto-f1c-2';
+const K = 'wm2proto.detail.v1', APP_VERSION = 'proto-f1c-3';
 
 /* The shape of v2/app/core/detail-levels.json. Every number is SPECULATION until measured on real devices. */
 const LEVELS = {
