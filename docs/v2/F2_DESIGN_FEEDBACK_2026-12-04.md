@@ -192,3 +192,46 @@ including his own. Section 6's Syria and Yemen item is therefore a lead only. Th
 
 - **Theme 2 is named Gunmetal: RULED.** (Section 5 row 1 listed it as open; it is closed.)
 - Allan asked for d1 and the chip wording to be explained in plain words; his answers are pending.
+
+# 10. Rulings and the deliberation brief (Allan, 2026-12-04, fifth round)
+
+## Rulings
+- **d1: RULED, keep as is.** The ring and the map label go to a milestone only when more than one side has spoken on
+  it. He had been mixing the milestone halo up with the soft glow around v1's drone icons.
+- **Chip wording: RULED, change "SIDES AGREE" to "SIDES HAVE AGREED".** Otherwise the chips stay as written. The card
+  must **name which sides have agreed**, unambiguously, so it never implies that a whole camp has. (Code: `chip.solid`
+  in `js/ui/strings.js`, the legend line in `STR` and the screen-reader words in `selectors.js` `LOOK_WORDS`.)
+- **The "On the record / Fog / Contested" wording and the rest of item d:** stay as written until the prototype is
+  reviewed again. d2 is ruled (3.0, section 8) and d3 is ruled (count on the badge, section 6).
+
+## To deliberate with `/deliberate` (v1.2-candidate), before the work is built
+**Topic 1: a lone self-claim of a strike, the other side silent.**
+Allan's observation: a side claiming its own strike is attributed to it, with no thumb on the scale. But the other
+side is likely to stay silent, or to acknowledge only that missiles and drones were intercepted ("we downed all of
+them"), as he has seen over and over in this war and in Russia-Ukraine. A one-sided claim left unanswered for a
+period should perhaps be marked so that it is **not so insubstantial** as a plain ghost or faded ghost.
+Questions for the panel: (a) should the mark change after a stated period of silence, and how, without silence
+being read as agreement or as proof; (b) a candidate to test: a factual state such as "CLAIMED; UNANSWERED 7 DAYS"
+with its own look, never the same as "sides have agreed"; (c) the target acknowledging interception is a response to
+the **effect** and not a denial that the launch happened: should an event be split into attempt (launch) and effect
+(hit), each with its own sides heard; (d) how this meets the look-again checks at 1, 3, 7 and 30 days and the
+"faded ghost" look, which today makes silence look weaker, not stronger.
+Evidence caveat: none of the 600 Iran events records a claimant yet (0 of 600, dry run), so how often the other
+side answers cannot be measured from the current data. The enrichment pass would have to come first, or a sampled
+hand-check from sources.
+
+**Topic 2: "sides" are many, and not blocs.**
+More than two parties, alliances of convenience, possible proxies, and older conflicts running inside the present
+one (for example Ansar Allah and the Saudi government in Yemen, long before this war; Russia-Ukraine). Questions
+for the panel: (a) what counts as "a side from each end" (decision 9, provisional A) when the parties are several
+and not paired; (b) whether Iran saying it detected an attack by Ansar Allah counts as confirmation, as more, or as
+an observer's remark; today observers do not turn a ghost solid; (c) never collapsing parties into camps ("Iran" or
+"US plus Israel"): the card names each party; the `parent` field is for the registry, not for drawing a camp;
+(d) how an older conflict inside the war is scoped (its own theater, a sub-theater, or a tag), so that it is not
+forced into the Iran war; (e) the sides on a card are listed by name, with source, for each event.
+
+**Parked flag question (section 6):** does a denial by the target side remove the flag. It sits with topic 1: the
+panel should settle them together, since a "hit denied but launch acknowledged" case belongs to both.
+
+**Not for the record:** the rumour of a Kurdish expeditionary force into Iraq. Allan raised it as an example and as
+his own assumption, and said so. It is a lead only (section 7).
