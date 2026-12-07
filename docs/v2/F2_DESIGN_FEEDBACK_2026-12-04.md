@@ -187,3 +187,120 @@ including his own. Section 6's Syria and Yemen item is therefore a lead only. Th
 - **Skill check:** `/deliberate` is the enabled skill `deliberate`, described as "v1.2-candidate" (DT, 12Q, panel).
   `deepthink` (v1) and `12q` (v1.1) are separate skills. No "v1.3" exists in his skill list.
 - **Merge:** Allan authorised merging this branch (the note and the `CLAUDE.md` rule) to `main` now.
+
+# 9. Further rulings (Allan, 2026-12-04, fourth round)
+
+- **Theme 2 is named Gunmetal: RULED.** (Section 5 row 1 listed it as open; it is closed.)
+- Allan asked for d1 and the chip wording to be explained in plain words; his answers are pending.
+
+# 10. Rulings and the deliberation brief (Allan, 2026-12-04, fifth round)
+
+## Rulings
+- **d1: RULED, keep as is.** The ring and the map label go to a milestone only when more than one side has spoken on
+  it. He had been mixing the milestone halo up with the soft glow around v1's drone icons.
+- **Chip wording: RULED, change "SIDES AGREE" to "SIDES HAVE AGREED".** Otherwise the chips stay as written. The card
+  must **name which sides have agreed**, unambiguously, so it never implies that a whole camp has. (Code: `chip.solid`
+  in `js/ui/strings.js`, the legend line in `STR` and the screen-reader words in `selectors.js` `LOOK_WORDS`.)
+- **The "On the record / Fog / Contested" wording and the rest of item d:** stay as written until the prototype is
+  reviewed again. d2 is ruled (3.0, section 8) and d3 is ruled (count on the badge, section 6).
+
+## To deliberate with `/deliberate` (v1.2-candidate), before the work is built
+**Topic 1: a lone self-claim of a strike, the other side silent.**
+Allan's observation: a side claiming its own strike is attributed to it, with no thumb on the scale. But the other
+side is likely to stay silent, or to acknowledge only that missiles and drones were intercepted ("we downed all of
+them"), as he has seen over and over in this war and in Russia-Ukraine. A one-sided claim left unanswered for a
+period should perhaps be marked so that it is **not so insubstantial** as a plain ghost or faded ghost.
+Questions for the panel: (a) should the mark change after a stated period of silence, and how, without silence
+being read as agreement or as proof; (b) a candidate to test: a factual state such as "CLAIMED; UNANSWERED 7 DAYS"
+with its own look, never the same as "sides have agreed"; (c) the target acknowledging interception is a response to
+the **effect** and not a denial that the launch happened: should an event be split into attempt (launch) and effect
+(hit), each with its own sides heard; (d) how this meets the look-again checks at 1, 3, 7 and 30 days and the
+"faded ghost" look, which today makes silence look weaker, not stronger.
+Evidence caveat: none of the 600 Iran events records a claimant yet (0 of 600, dry run), so how often the other
+side answers cannot be measured from the current data. The enrichment pass would have to come first, or a sampled
+hand-check from sources.
+
+**Topic 2: "sides" are many, and not blocs.**
+More than two parties, alliances of convenience, possible proxies, and older conflicts running inside the present
+one (for example Ansar Allah and the Saudi government in Yemen, long before this war; Russia-Ukraine). Questions
+for the panel: (a) what counts as "a side from each end" (decision 9, provisional A) when the parties are several
+and not paired; (b) whether Iran saying it detected an attack by Ansar Allah counts as confirmation, as more, or as
+an observer's remark; today observers do not turn a ghost solid; (c) never collapsing parties into camps ("Iran" or
+"US plus Israel"): the card names each party; the `parent` field is for the registry, not for drawing a camp;
+(d) how an older conflict inside the war is scoped (its own theater, a sub-theater, or a tag), so that it is not
+forced into the Iran war; (e) the sides on a card are listed by name, with source, for each event.
+
+**Parked flag question (section 6):** does a denial by the target side remove the flag. It sits with topic 1: the
+panel should settle them together, since a "hit denied but launch acknowledged" case belongs to both.
+
+**Not for the record:** the rumour of a Kurdish expeditionary force into Iraq. Allan raised it as an example and as
+his own assumption, and said so. It is a lead only (section 7).
+
+# 11. Scope check flagged (Allan, 2026-12-04, sixth round)
+
+**Allan's concern:** coverage may still be framed as "Israel plus US against Iran, with the occasional Hezbollah", as it
+was when collection began, while the conflict has widened a great deal: much more has been hit, including energy and
+civilian infrastructure, and more parties are in it. He asks whether the record captures that and wants the scope
+**re-sampled and revised as needed**, across the whole scope.
+
+**Context he gave for the deliberation (his observation, not data):** from years of watching Russia-Ukraine, and from
+the 12-day war, a launching side claims hits while the other side claims none, and the matter waits on video
+evidence. This is for the panel to weigh, not for the record.
+
+**Kurdish force into Iraq:** Allan says it has been well reported (his earlier phrasing was a rumour). It enters the
+record only through the sourcing rule v2, as sourced reports or as claims by named parties.
+
+**A quick look at `warmaps-data.js` (my keyword count, crude, not a coverage audit):**
+- **The data stops at event 600, dated November 8, 2026 (Day 254).** Today is about Day 278: roughly 26 days are not in it.
+- Events by country: Iran 148, Lebanon 56, international waters 62, Saudi Arabia 38, Israel 34, US 60, Iraq 23, Kuwait
+  19, Yemen 18, UAE 14, Gaza 12, Oman 10, Jordan 9, Qatar 6. Event types: political 130, Iran 116, global 65, Israel
+  58, joint 43, US 39, naval 39, energy 28, intel 28, Hezbollah 25.
+- Mentions (any field): Houthi 74, Hezbollah 74, Saudi 79, Iraq 56, Yemen 63, oil 83, civilian 63, hospital 18,
+  refinery 17, power plant 8, desalination 5, pipeline 2; **Syria 7, Kurdish 13, Ansar Allah 9.**
+- Reading: more than Israel, the US and Iran with Hezbollah is already in there (Houthis, Iraq, Gulf states, energy),
+  but Syria and the Kurdish theatre look thin, civilian and infrastructure events are a small share, and the record
+  ends on Nov 8.
+
+**To do (a research task, its own step; search and read work goes to the Haiku agents `scout` and `reader` per
+`CLAUDE.md`):** (1) bring the record up to date past Nov 8; (2) re-sample each party and region now involved, from
+original sources, with identity tiers; (3) review whether the party list, the theatres and the event types still fit
+the war as it is, and revise the schema, the actors registry and the theatre list where they do not (the older
+conflicts inside this one, such as Yemen-Saudi, belong to the topic 2 deliberation); (4) report what changed and what
+is still thin. Sequencing: the design redesign does not wait on this, but the enrichment pass and any new theatre
+structure do.
+
+# 12. Rulings and the Firecrawl test (Allan, 2026-12-07)
+
+**Rulings**
+- **Iranian and other sanctioned-country outlets:** read them as journalistic reference, labelled as that side's own
+  account ("Iranian state media says..."). Allan: we are not engaged in any commerce with them. If an explicit
+  prohibition turns up, flag it to him and stop. He wants all sides, because a record without them becomes a
+  mouthpiece for one side.
+- **Firecrawl:** test it first (done, below); the allowlist route and the wider re-run follow. Scope: "see what we
+  can get, then we'll do the rest."
+- **Merge:** the unmerged notes and research files on the working branch go into `main` (this PR).
+
+**Firecrawl test (plain default mode, `proxy: basic`; never stealth; AP and Dawn skipped on purpose).** One home page
+per party, asked for the three newest headlines. OBSERVED, from Firecrawl's answers; not verified by me.
+| Outlet (party) | Result |
+|---|---|
+| Press TV (Iran, state broadcaster) | Read. Redirected to presstv.co.uk. Headlines such as a school-massacre lawsuit |
+| IRNA (Iran, state agency) | Not read: the page was a "transferring to another website" screen |
+| Tasnim (Iran, IRGC-linked) | Not read: Firecrawl could not resolve the domain |
+| Times of Israel | Read. Three live-blog headlines, one "Iran says four oil tankers hit mines, caught fire" |
+| CENTCOM press releases (US) | Read. Dec 6, Dec 4 and Nov 29 releases on the blockade and IRGC mine-laying drones |
+| Al-Masirah (Houthi-run) | Loaded, but no content extracted ("not on the page") |
+| Saudi Press Agency | Read. Relief, sport and Yemen aid items (no war items on the front page) |
+| Al-Manar English (Hezbollah-affiliated) | Read. Israeli action in southern Lebanon; "General Saree reports more Saudi attacks on Yemen" |
+| SANA (Syria, state agency) | Read. Dec 7 items on southern Syria and displacement |
+| TASS (Russia) | Read. Press reviews on Ukraine talks and G20 |
+| Xinhua (China) | Read. Dec 8 diplomacy items |
+| Anadolu (Turkey) | Read. Includes "Turkish foreign minister to visit Iraq on Dec. 7-8" |
+| Kurdistan24 | Read. Includes "JD Vance: No Major Combat Operations For Now" |
+| WAM (UAE) | Read. Business items |
+
+**Reading of the test.** 11 of 14 gave current content, mostly from Firecrawl's own cache from the last hours. Cost
+about 5 credits per page (query mode). The three that failed (IRNA, Tasnim, Al-Masirah) need another route
+(a direct article URL, an English or Arabic section, or the sites' RSS), not stealth. Home-page headlines are leads
+for the research agents, not events and not sources of truth. Whether Firecrawl identifies itself honestly to sites is
+still unknown; Allan has not ruled beyond "plain mode, test first".

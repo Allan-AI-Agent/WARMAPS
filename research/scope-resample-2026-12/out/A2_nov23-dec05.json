@@ -1,0 +1,435 @@
+[
+  {
+    "date": "2026-11-24",
+    "type": "global",
+    "city": "Riyadh (King Abdullah Financial District, PIF Tower)",
+    "country": "Saudi Arabia",
+    "lat": 24.77,
+    "lng": 46.64,
+    "attacker": "Houthis (Ansarullah), as reported by Saudi authorities and the Saudi-led coalition",
+    "weapon": "Drone, per Al Jazeera headline; Saudi officials did not state the weapon type",
+    "target": "Public Investment Fund (PIF) headquarters tower, Riyadh (the second strike on this tower in the week)",
+    "structuralDmg": "Not stated in the sources read",
+    "humanCasualties": "11 injured, per Saudi civil defence (as reported by Al Jazeera). No deaths reported in the digests read.",
+    "launchOrigin": "Not stated in the sources read (Yemen is the reported source of Houthi attacks on Saudi Arabia)",
+    "misc": "A Houthi attack wounded at least 11 people at the Saudi sovereign wealth fund tower in Riyadh, reported as the first casualties from an attack on the kingdom's financial hub. The Saudi-led coalition and Saudi authorities condemned it as a terrorist attack. An earlier strike on the same tower on 19 Nov was reported with a Houthi claim of responsibility in one report. Coordinates are approximate (district centre). Labels: OBSERVED (search excerpts; no page read in full). Source: aljazeera.com/news/2026/11/24 (headline 'Saudi-led coalition condemns terrorist attack on tower in Riyadh'; 11 injured per civil defence) ; thenationalnews.com/news/gulf/2026/11/19 (earlier strike, search excerpt only) ; al-monitor.com/originals/2026/11 (search excerpt only)",
+    "tier": "major",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Saudi-led coalition",
+        "said": "other",
+        "note": "condemned as terrorist attack",
+        "date": "2026-11-24",
+        "source": "https://aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh"
+      },
+      {
+        "party": "Houthis",
+        "said": "other",
+        "note": "claim for the 24 Nov strike not found in sources read; claimed the earlier 19 Nov strike per one report",
+        "date": null,
+        "source": "https://www.thenationalnews.com/news/gulf/2026/11/19/saudi-sovereign-wealth-fund-tower-in-riyadh-damaged-in-houthi-strike/"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh",
+      "https://www.thenationalnews.com/news/gulf/2026/11/19/saudi-sovereign-wealth-fund-tower-in-riyadh-damaged-in-houthi-strike/"
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "type": "global",
+    "city": "Hodeidah (Red Sea port) and two northern governorates near the Saudi border",
+    "country": "Yemen",
+    "lat": 14.8,
+    "lng": 42.95,
+    "attacker": "Saudi-led coalition (supporting the Yemeni government), self-described action",
+    "weapon": "Not stated in the sources read (airstrikes per coalition statements in reports)",
+    "target": "Houthi-run Red Sea port of Hodeidah ('operational capabilities at the port', per coalition) and sites in two northern governorates",
+    "structuralDmg": "Not stated in the sources read",
+    "humanCasualties": "Not stated in the sources read. Riyadh told civilians in Hodeidah to evacuate (per Al Jazeera, citing a Saudi social media post).",
+    "launchOrigin": "Not stated in the sources read",
+    "misc": "The Saudi-led coalition said it struck the Houthi-controlled port of Hodeidah and sites in two northern governorates near the Saudi border, a second Hodeidah strike after one reported on 20 Nov. The Houthi military spokesman Yahya Saree had warned that the group would target all Saudi Red Sea ports, including Jeddah, if Hodeidah was attacked. Al Jazeera also reported Houthi-affiliated Al Masirah TV reporting new Saudi attacks on the port. Coordinates are approximate (Hodeidah city). Labels: OBSERVED (search excerpts; no page read in full). Source: aljazeera.com/news/2026/11/25/could-renewed-strikes-on-hodeidah-port-worsen-yemens-humanitarian-crisis ; english.ahram.org.eg/News/583337.aspx (search excerpt only)",
+    "tier": "major",
+    "fog": true,
+    "claimant": "Saudi-led coalition",
+    "responses": [
+      {
+        "party": "Houthis",
+        "said": "other",
+        "note": "Saree warned all Saudi Red Sea ports, incl. Jeddah, would be targeted",
+        "date": "2026-11-25",
+        "source": "https://aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://aljazeera.com/news/2026/11/25/could-renewed-strikes-on-hodeidah-port-worsen-yemens-humanitarian-crisis",
+      "https://aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate",
+      "https://english.ahram.org.eg/News/583337.aspx"
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "type": "global",
+    "city": "Jizan (Jazan)",
+    "country": "Saudi Arabia",
+    "lat": 16.89,
+    "lng": 42.56,
+    "attacker": "Houthis, as described by the Saudi-led coalition",
+    "weapon": "Not stated in the sources read",
+    "target": "Jizan, Red Sea port area (Saudi Arabia)",
+    "structuralDmg": "Minor damage, per the Saudi-led coalition (as reported by Al Jazeera)",
+    "humanCasualties": "No civilian casualties, per the Saudi-led coalition (as reported by Al Jazeera)",
+    "launchOrigin": "Not stated in the sources read",
+    "misc": "The Saudi-led coalition said a Houthi attack on Jizan caused minor damage and no civilian casualties on Wednesday, in the same escalation over the Hodeidah strikes. Al Jazeera's report describes it as a Houthi attack on the Red Sea port area. Coordinates are approximate. Labels: OBSERVED (search excerpts; no page read in full). Source: aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate (report summary read through search; the coalition casualty statement is as reported there)",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Houthis",
+        "said": "silent",
+        "note": "no Houthi statement on Jizan found in sources read",
+        "date": null,
+        "source": "https://aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "type": "global",
+    "city": "Kuwait (site not named in sources read)",
+    "country": "Kuwait",
+    "lat": 29.33,
+    "lng": 47.97,
+    "attacker": "Unattributed drone. Italy (Foreign Minister Tajani: drones 'of Iranian origin') and Kuwait blamed Iran; Iran denies responsibility",
+    "weapon": "Drone",
+    "target": "Air-defence system work site; two Italian technicians working for Rheinmetall",
+    "structuralDmg": "Not stated in the sources read",
+    "humanCasualties": "Two Italian technicians killed, per Italian and Kuwaiti reporting (as reported by Euronews and Al Jazeera). Described as the first European civilians killed in the war.",
+    "launchOrigin": "Not stated in the sources read",
+    "misc": "A drone attack in Kuwait killed two Italian technicians working on an air-defence system; reports describe it as the first fatal strike in Kuwait in months. Italy's foreign minister told the Senate the drones were 'of Iranian origin'; Kuwait handed Iran a protest note and summoned Iran's ambassador. Iran's foreign minister Araghchi called the accusations baseless, proposed a joint investigation with Rome and Kuwait City, and reportedly suggested a false-flag operation. Al Jazeera notes Iran has rarely disowned attacks since February. Coordinates are approximate (Kuwait). Labels: OBSERVED (search excerpts; no page read in full). Source: euronews.com/2026/11/27/iran-denies-responsibility-for-kuwait-drone-strike-that-killed-two-italians ; aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility ; saudigazette.com.sa/article/666579/world/iran-denies-involvement-in-kuwait-drone-strike-that-killed-two-italians",
+    "tier": "major",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Iran",
+        "said": "denied",
+        "note": "FM Araghchi: accusations baseless; proposes joint investigation; alleges false flag",
+        "date": "2026-11-27",
+        "source": "https://www.euronews.com/2026/11/27/iran-denies-responsibility-for-kuwait-drone-strike-that-killed-two-italians"
+      },
+      {
+        "party": "Italy",
+        "said": "other",
+        "note": "FM Tajani told the Senate drones were 'of Iranian origin'",
+        "date": "2026-11-27",
+        "source": "https://www.euronews.com/2026/11/27/iran-denies-responsibility-for-kuwait-drone-strike-that-killed-two-italians"
+      },
+      {
+        "party": "Kuwait",
+        "said": "other",
+        "note": "protest note to Iran; ambassador summoned; says claim stands without evidence so far (as quoted)",
+        "date": "2026-11-27",
+        "source": "https://www.euronews.com/2026/11/27/iran-denies-responsibility-for-kuwait-drone-strike-that-killed-two-italians"
+      }
+    ],
+    "newParty": true,
+    "sources": [
+      "https://www.euronews.com/2026/11/27/iran-denies-responsibility-for-kuwait-drone-strike-that-killed-two-italians",
+      "https://aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility",
+      "https://saudigazette.com.sa/article/666579/world/iran-denies-involvement-in-kuwait-drone-strike-that-killed-two-italians"
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "type": "hez",
+    "city": "Ein al-Tineh (Western Beqaa area, per Israel-Alma) / eastern Lebanon",
+    "country": "Lebanon",
+    "lat": 33.62,
+    "lng": 35.7,
+    "attacker": "Israel Defense Forces (Israeli Air Force)",
+    "weapon": "Airstrike (aircraft)",
+    "target": "Hezbollah rocket launchers and loaded rockets; Radwan Force training camp (per IDF statement as reported)",
+    "structuralDmg": "Not stated in the sources read",
+    "humanCasualties": "None reported in the sources read",
+    "launchOrigin": "Israeli Air Force",
+    "misc": "The IDF said it struck dozens of Hezbollah rockets and launchers, which it said were meant to target Israeli soldiers, at a Radwan Force training camp. The Times of Israel describes it as the first strike in eastern Lebanon in several months. Israel-Alma places the site near Ein al-Tineh in western Beqaa. The strike followed an Israeli attack about a week earlier on an underground Hezbollah missile site in eastern Lebanon. Coordinates are approximate. Labels: OBSERVED (search excerpts; no page read in full). Source: israel-alma.org/?p=55927 ; timesofisrael.com/air-force-strikes-hezbollah-rockets-launchers-in-eastern-lebanon-idf/ ; latintimes.com/israeli-strikes-southern-lebanon-ceasefire-framework-601680 (Lebanon's toll figure as reported there)",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "Israel Defense Forces",
+    "responses": [
+      {
+        "party": "Hezbollah",
+        "said": "silent",
+        "note": "no Hezbollah statement on this strike found in sources read",
+        "date": null,
+        "source": "https://israel-alma.org/?p=55927"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://israel-alma.org/?p=55927",
+      "https://www.timesofisrael.com/air-force-strikes-hezbollah-rockets-launchers-in-eastern-lebanon-idf/"
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "type": "global",
+    "city": "Jalud (village, Nablus governorate)",
+    "country": "Palestine (West Bank)",
+    "lat": 32.15,
+    "lng": 35.27,
+    "attacker": "Israeli settlers (overnight attack), per IDF and Times of Israel reporting",
+    "weapon": "Not stated in the sources read",
+    "target": "Palestinian family home (damaged or demolished)",
+    "structuralDmg": "Home damaged (demolition described by the IDF as a 'serious criminal act')",
+    "humanCasualties": "Not stated in the sources read",
+    "launchOrigin": "Not applicable",
+    "misc": "An overnight settler attack damaged a Palestinian family's home in the village of Jalud. The IDF Central Command chief, Avi Bluth, condemned the settler attacks, saying they caused 'tremendous damage' to the State of Israel and the settlement movement, and the IDF called the demolition 'a serious criminal act'. Coordinates are approximate. Labels: OBSERVED (search excerpts; no page read in full). Source: timesofisrael.com/settlers-demolish-palestinian-home-in-west-bank-village-idf-a-serious-criminal-act/amp/ (summary read through search excerpt)",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Israel Defense Forces",
+        "said": "other",
+        "note": "Central Command chief condemned settler attack; called demolition a serious criminal act",
+        "date": "2026-11-26",
+        "source": "https://www.timesofisrael.com/settlers-demolish-palestinian-home-in-west-bank-village-idf-a-serious-criminal-act/amp/"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.timesofisrael.com/settlers-demolish-palestinian-home-in-west-bank-village-idf-a-serious-criminal-act/amp/"
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "type": "naval",
+    "city": "Strait of Hormuz",
+    "country": "International waters (Hormuz)",
+    "lat": 26.55,
+    "lng": 56.25,
+    "attacker": "Mine (unattributed in the claim); IRGC Navy reports the tanker hit a sea mine",
+    "weapon": "Naval mine (per IRGC Navy claim)",
+    "target": "Oil tanker, unnamed in the sources read",
+    "structuralDmg": "Severe explosion and fire, per IRGC Navy (via Tasnim)",
+    "humanCasualties": "Not stated in the sources read",
+    "launchOrigin": "Not applicable",
+    "misc": "The IRGC Navy said a tanker suffered a severe explosion and fire after hitting a sea mine in the Strait of Hormuz, according to the semi-official Tasnim news agency. Iranian mine claims in this period were disputed by US Central Command, which said of an IRGC mine claim in the same series: 'Like most IRGC claims, this is false.' Coordinates are approximate (central strait). Labels: OBSERVED (search excerpts; no page read in full). Source: tasnimnews.ir/en/news/2026/11/27/3759387/irgc-navy-sea-mine-blows-up-tanker-in-hormuz/amp ; ibtimes.co.uk/iran-claims-tankers-hit-sea-mines-near-hormuz-1836039 (search excerpt only)",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "IRGC Navy (claims the mine strike)",
+    "responses": [
+      {
+        "party": "US Central Command",
+        "said": "denied",
+        "note": "'Like most IRGC claims, this is false' (said of an earlier IRGC mine claim in the series; date not confirmed in sources read)",
+        "date": null,
+        "source": "https://www.ibtimes.co.uk/iran-claims-tankers-hit-sea-mines-near-hormuz-1836039"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.tasnimnews.ir/en/news/2026/11/27/3759387/irgc-navy-sea-mine-blows-up-tanker-in-hormuz/amp"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "type": "us",
+    "city": "Strait of Hormuz (Iranian mine-laying vessel / sea drone)",
+    "country": "International waters (Hormuz)",
+    "lat": 26.6,
+    "lng": 56.4,
+    "attacker": "United States (CENTCOM), self-described action",
+    "weapon": "Not stated in the sources read (strike by US forces)",
+    "target": "Iranian vessel or IRGC sea drone laying sea mines in the Strait of Hormuz",
+    "structuralDmg": "Destroyed, per CENTCOM as reported",
+    "humanCasualties": "Not stated in the sources read",
+    "launchOrigin": "US forces (aircraft or naval; not specified in sources read)",
+    "misc": "US Central Command said its forces struck and destroyed an Iranian vessel or IRGC sea drone that was laying sea mines in the Strait of Hormuz, and that the primary transit routes remain clear of mines. US officials told the New York Times and Time that US strikes on Iranian air-defence and cruise-missile launch sites along the strait had been more frequent than publicly announced. Coordinates are approximate. Labels: OBSERVED (search excerpts; no page read in full). Source: cp24.com/news/world/2026/11/30/us-says-it-struck-iranian-vessel-laying-sea-mines-in-hormuz/ ; time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/ (search excerpt)",
+    "tier": "standard",
+    "fog": false,
+    "claimant": "United States (CENTCOM)",
+    "responses": [
+      {
+        "party": "Iran",
+        "said": "silent",
+        "note": "no Iranian statement on this strike found in sources read",
+        "date": null,
+        "source": "https://www.cp24.com/news/world/2026/11/30/us-says-it-struck-iranian-vessel-laying-sea-mines-in-hormuz/"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.cp24.com/news/world/2026/11/30/us-says-it-struck-iranian-vessel-laying-sea-mines-in-hormuz/",
+      "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "type": "naval",
+    "city": "Strait of Hormuz",
+    "country": "International waters (Hormuz)",
+    "lat": 26.2,
+    "lng": 56.4,
+    "attacker": "Mine (unattributed); IRGC claims a mine strike",
+    "weapon": "Naval mine (per IRGC claim)",
+    "target": "A third oil tanker, described by the IRGC as 'violating' its routing rules",
+    "structuralDmg": "Fire, per IRGC claim (headline wording: 'tanker on fire')",
+    "humanCasualties": "Not stated in the sources read",
+    "launchOrigin": "Not applicable",
+    "misc": "Al Jazeera's live blog reports the IRGC claiming a third 'violating' oil tanker hit a naval mine near Hormuz. Reports on the IRGC mine claims give different dates and tanker counts, and no independent verification was found in the sources read. Coordinates are approximate (near Khasab). Labels: OBSERVED (search excerpts; no page read in full). Source: aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues ; beinsure.com/news/strait-of-hormuz-oil-tanker-explosion-raises-concerns-over-marine-war-risks/ (search excerpt, dates 30 Nov)",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "IRGC Navy (claims the mine strike)",
+    "responses": [
+      {
+        "party": "US Central Command",
+        "said": "other",
+        "note": "reports same day that primary transit routes are clear of mines",
+        "date": "2026-11-29",
+        "source": "https://www.cp24.com/news/world/2026/11/30/us-says-it-struck-iranian-vessel-laying-sea-mines-in-hormuz/"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "type": "global",
+    "city": "Riyadh (airport) and energy sites in Saudi Arabia",
+    "country": "Saudi Arabia",
+    "lat": 24.96,
+    "lng": 46.7,
+    "attacker": "Houthis (Ansarullah), self-claimed",
+    "weapon": "Missiles (interceptions reported by Saudi-led coalition)",
+    "target": "Riyadh airport and energy sites (per Houthi claim)",
+    "structuralDmg": "Not stated in the sources read",
+    "humanCasualties": "Not stated in the sources read",
+    "launchOrigin": "Yemen (as reported)",
+    "misc": "Houthis claimed attacks on Riyadh airport and energy sites, and reports said Saudi Arabia intercepted missiles. A separate report, not read in full, says the Houthis claimed five military operations against Saudi Arabia over 48 hours (source not confirmed for that figure). Coordinates are approximate (Riyadh). Labels: OBSERVED (search excerpts; no page read in full). Source: bdnews24.com/world/zpw7rc1d8s (search excerpt only)",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "Houthis",
+    "responses": [
+      {
+        "party": "Saudi-led coalition",
+        "said": "intercepted-only",
+        "note": "confirmed missile interceptions and retaliatory strikes on Houthi positions (as reported)",
+        "date": "2026-11-29",
+        "source": "https://bdnews24.com/world/zpw7rc1d8s"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://bdnews24.com/world/zpw7rc1d8s"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "type": "naval",
+    "city": "Strait of Hormuz, near the Oman coast",
+    "country": "International waters (Hormuz)",
+    "lat": 26.3,
+    "lng": 56.3,
+    "attacker": "Mines (unattributed); IRGC Navy reports the tankers struck mines",
+    "weapon": "Naval mines (per IRGC Navy claim)",
+    "target": "Three oil tankers (unnamed in the sources read)",
+    "structuralDmg": "Three tankers exploded and caught fire, per IRGC Navy claim",
+    "humanCasualties": "Not stated in the sources read",
+    "launchOrigin": "Not applicable",
+    "misc": "The IRGC Navy claimed that three oil tankers exploded and caught fire after striking mines near the Oman coast, on Tuesday 1 Dec. Sourcing in the period gives varying counts. The Washington Institute, as cited by The Guardian, counted at least 33 strikes on commercial vessels in the strait from 1 to 29 Nov, 18 of them on crude tankers. The New York Times reported that Iranian drones and missiles struck at least 15 commercial ships between mid-November and the end of the month. Coordinates are approximate. Labels: OBSERVED (search excerpts; no page read in full). Source: theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests ; ibtimes.co.uk/iran-claims-tankers-hit-sea-mines-near-hormuz-1836039 ; nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html (search excerpt)",
+    "tier": "major",
+    "fog": true,
+    "claimant": "IRGC Navy (claims the mine strikes)",
+    "responses": [
+      {
+        "party": "US Central Command",
+        "said": "other",
+        "note": "on Nov 29 said primary transit routes remain clear of mines; no response to this specific claim found",
+        "date": null,
+        "source": "https://www.cp24.com/news/world/2026/11/30/us-says-it-struck-iranian-vessel-laying-sea-mines-in-hormuz/"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
+      "https://www.ibtimes.co.uk/iran-claims-tankers-hit-sea-mines-near-hormuz-1836039",
+      "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "type": "global",
+    "city": "Riyadh area and southern Saudi Arabia",
+    "country": "Saudi Arabia",
+    "lat": 24.71,
+    "lng": 46.68,
+    "attacker": "Not named in the digest read (Houthi-led campaign context)",
+    "weapon": "Two cruise missiles and six drones (per coalition, as digested)",
+    "target": "Riyadh area; southern Saudi Arabia",
+    "structuralDmg": "None reported in the digest",
+    "humanCasualties": "None reported in the digest",
+    "launchOrigin": "Not stated",
+    "misc": "A search digest reports that the Saudi-led coalition said its air defences intercepted two cruise missiles launched toward the Riyadh area and six drones targeting southern Saudi Arabia on 1 Dec. The full article was not opened, so this record rests on a search digest and should be checked against the original before use. Coordinates are approximate. Labels: OBSERVED (search excerpts; no page read in full). Source: jpost.com/middle-east/article-916735 (search digest only, not read in full)",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Saudi-led coalition",
+        "said": "intercepted-only",
+        "note": "air defences intercepted two cruise missiles and six drones (as digested)",
+        "date": "2026-12-01",
+        "source": "https://jpost.com/middle-east/article-916735"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://jpost.com/middle-east/article-916735"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "type": "political",
+    "city": "Tehran",
+    "country": "Iran",
+    "lat": 35.69,
+    "lng": 51.39,
+    "attacker": "Not applicable (diplomatic and political statement)",
+    "weapon": "",
+    "target": "US naval blockade of Iran and the Strait of Hormuz",
+    "structuralDmg": "",
+    "humanCasualties": "",
+    "launchOrigin": "",
+    "misc": "Iran's leaders vowed to break the US naval blockade, as the government braced for protests on the anniversary of the war's Hormuz phase (per The Guardian headline and summary). Names and exact statements were not read in full. Coordinates are approximate (Tehran). Labels: OBSERVED (search excerpts; no page read in full). Source: theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests (headline and search excerpt only)",
+    "tier": "standard",
+    "fog": false,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "United States",
+        "said": "silent",
+        "note": "no US response to this statement found in sources read",
+        "date": null,
+        "source": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
+    ]
+  }
+]

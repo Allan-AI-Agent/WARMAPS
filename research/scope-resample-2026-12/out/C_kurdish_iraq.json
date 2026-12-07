@@ -1,0 +1,449 @@
+[
+ {
+  "date": "2026-03-01",
+  "type": "iran",
+  "city": "Erbil",
+  "country": "Iraq (Kurdistan Region)",
+  "lat": 36.19,
+  "lng": 44.01,
+  "attacker": "Unattributed drone attacks on Peshmerga, as reported by Rudaw; Iran reportedly claimed it was targeting US forces in Erbil (per search summary, not opened directly)",
+  "weapon": "Drones",
+  "target": "Peshmerga forces in Erbil",
+  "structuralDmg": "Not reported in sources read",
+  "humanCasualties": "Not established in sources read",
+  "launchOrigin": "Not stated",
+  "tier": "standard",
+  "fog": true,
+  "claimant": null,
+  "responses": [
+   {
+    "party": "Iran (IRGC)",
+    "said": "claimed",
+    "note": "Iranian claim of targeting US forces in Erbil, as summarised in search results; not opened directly",
+    "date": "2026-03-02",
+    "source": "https://www.rudaw.net/english/kurdistan/010320262"
+   }
+  ],
+  "newParty": false,
+  "misc": "Rudaw reported drone attacks on Peshmerga forces in Erbil on 1 and 2 March 2026, the first days of the Kurdistan Region being hit after the 28 February strikes. OBSERVED (search-result text only). No attacker is named in the report read. Coordinates approximate (Erbil city). Source: https://www.rudaw.net/english/kurdistan/010320262 ; https://english.aawsat.com/arab-world/5297666-eight-peshmerga-forces-wounded-iranian-strike-targeting-northern-iraqi-kurdistan",
+  "sources": [
+   "https://www.rudaw.net/english/kurdistan/010320262",
+   "https://english.aawsat.com/arab-world/5297666-eight-peshmerga-forces-wounded-iranian-strike-targeting-northern-iraqi-kurdistan"
+  ]
+ },
+ {
+  "date": "2026-03-04",
+  "type": "iran",
+  "city": "Marivan (southern mountains)",
+  "country": "Iran (Kurdistan Province)",
+  "lat": 35.52,
+  "lng": 46.18,
+  "attacker": "Reported Kurdish ground push into Iran, described by anonymous US and Israeli officials and by Kurdish sources (per reporting); the Iranian Kurdish groups and Iran denied any large-scale entry",
+  "weapon": "Ground forces (claimed)",
+  "target": "Iranian territory near Marivan",
+  "structuralDmg": "None confirmed in sources read",
+  "humanCasualties": "Not established in sources read",
+  "launchOrigin": "Northern Iraq (Iranian Kurdish opposition areas), per reporting",
+  "tier": "major",
+  "fog": true,
+  "claimant": null,
+  "responses": [
+   {
+    "party": "Iranian Kurdish opposition party (unnamed in search summary)",
+    "said": "denied",
+    "note": "denied its fighters launched a ground attack into Iran from Iraq",
+    "date": "2026-03-04",
+    "source": "https://www.ynetnews.com/article/pov0wzji9"
+   },
+   {
+    "party": "PJAK, PDKI, PAK, Komala (coalition)",
+    "said": "denied",
+    "note": "denied a Kurdish offensive in Iran had started (as summarised)",
+    "date": "2026-03-05",
+    "source": "https://www.specialeurasia.com/2026/03/05/iran-kurdish-incursion/"
+   },
+   {
+    "party": "IRGC",
+    "said": "denied",
+    "note": "called ground-entry reports aimed at undermining security; Tasnim also denied any incursion",
+    "date": "2026-03-05",
+    "source": "https://www.timesofisrael.com/liveblog_entry/several-reports-say-kurdish-fighters-have-launched-cross-border-attack-in-iran/"
+   },
+   {
+    "party": "United States (Trump)",
+    "said": "other",
+    "note": "said 'I'd be all for it' on 5 March, then said two days later he did not want the Kurds to go into Iran",
+    "date": "2026-03-05",
+    "source": "https://www.specialeurasia.com/2026/03/05/iran-kurdish-incursion/"
+   }
+  ],
+  "newParty": false,
+  "misc": "Reports on 4 March said hundreds to thousands of PJAK-affiliated fighters had taken positions around Marivan, citing anonymous US and Israeli officials and Kurdish sources; Israeli-run i24NEWS also reported it (per search summary). OBSERVED. Iran and the Kurdish opposition groups denied it, and no independent confirmation was found in the results read. Also reported separately: IRGC artillery and drone strikes on forested mountains around Marivan (Rudaw, per search summary). Coordinates approximate. Source: https://www.ynetnews.com/article/pov0wzji9 ; https://www.specialeurasia.com/2026/03/05/iran-kurdish-incursion/ ; https://www.timesofisrael.com/liveblog_entry/several-reports-say-kurdish-fighters-have-launched-cross-border-attack-in-iran/",
+  "sources": [
+   "https://www.ynetnews.com/article/pov0wzji9",
+   "https://www.specialeurasia.com/2026/03/05/iran-kurdish-incursion/",
+   "https://www.timesofisrael.com/liveblog_entry/several-reports-say-kurdish-fighters-have-launched-cross-border-attack-in-iran/"
+  ]
+ },
+ {
+  "date": "2026-03-24",
+  "type": "iran",
+  "city": "Soran, Erbil province",
+  "country": "Iraq (Kurdistan Region)",
+  "lat": 36.6,
+  "lng": 44.5,
+  "attacker": "Iranian ballistic missile, per the KRG President Masoud Barzani, KRG PM Masrour Barzani and Iraq's Council of Ministers; some reports say 'Iran or Iranian proxies'",
+  "weapon": "Ballistic missile",
+  "target": "Peshmerga Area Command One headquarters, Soran administration, Erbil province",
+  "structuralDmg": "Not detailed in sources read",
+  "humanCasualties": "6 Peshmerga killed and about 30 wounded per Peshmerga Ministry and Rudaw (Rudaw on 7 April reported a seventh fighter died of wounds from this strike), as reported",
+  "launchOrigin": "Not stated in sources read",
+  "tier": "milestone",
+  "fog": false,
+  "claimant": null,
+  "responses": [
+   {
+    "party": "Iran",
+    "said": "other",
+    "note": "said the bombardment was a mistake and pledged an investigation (per Rudaw April report)",
+    "date": "2026-04-07",
+    "source": "https://www.rudaw.net/english/kurdistan/070420263"
+   },
+   {
+    "party": "KRG (Masrour Barzani)",
+    "said": "other",
+    "note": "condemned the attack as 'hostile and traitorous'",
+    "date": "2026-03-24",
+    "source": "https://www.rudaw.net/english/kurdistan/24032026"
+   },
+   {
+    "party": "Iraqi Council of Ministers",
+    "said": "other",
+    "note": "condemned the Iranian missile strike",
+    "date": "2026-03-24",
+    "source": "https://www.shafaq.com/en/Kurdistan/Kurdish-PM-urges-halt-to-attacks-on-Iraqi-Kurdistan-after-Peshmerga-strike"
+   },
+   {
+    "party": "United States (envoy Tom Barrack)",
+    "said": "other",
+    "note": "called attacks by Iran-aligned groups on the Peshmerga 'untenable' (later)",
+    "date": null,
+    "source": "https://www.longwarjournal.org/archives/2026/03/6-kurdistan-regional-government-soldiers-killed-in-iranian-attack-on-northern-iraq.php"
+   }
+  ],
+  "newParty": false,
+  "misc": "Described by the Long War Journal as the deadliest attack on the Kurdistan Region since the war began; Rudaw noted it was the first time authorities directly attributed such a strike on Peshmerga to Iran. OBSERVED (search-result text) for casualty and attribution details; the initial Rudaw count of 5 killed was later revised to 6. Coordinates approximate (Erbil province). Source: https://www.rudaw.net/english/kurdistan/24032026 ; https://www.longwarjournal.org/archives/2026/03/6-kurdistan-regional-government-soldiers-killed-in-iranian-attack-on-northern-iraq.php ; https://www.newarab.com/news/iranian-ballistic-missiles-kill-six-peshmerga-iraqs-erbil",
+  "sources": [
+   "https://www.rudaw.net/english/kurdistan/24032026",
+   "https://www.longwarjournal.org/archives/2026/03/6-kurdistan-regional-government-soldiers-killed-in-iranian-attack-on-northern-iraq.php",
+   "https://www.newarab.com/news/iranian-ballistic-missiles-kill-six-peshmerga-iraqs-erbil"
+  ]
+ },
+ {
+  "date": "2026-04-11",
+  "type": "political",
+  "city": "Baghdad",
+  "country": "Iraq",
+  "lat": 33.31,
+  "lng": 44.37,
+  "attacker": "Iraqi parliament (elected Nizar Amedi, PUK political office head in Baghdad)",
+  "weapon": "",
+  "target": "Iraqi presidency",
+  "structuralDmg": "",
+  "humanCasualties": "",
+  "launchOrigin": "",
+  "tier": "major",
+  "fog": false,
+  "claimant": null,
+  "responses": [],
+  "newParty": false,
+  "misc": "Iraq's parliament elected Nizar Amedi (Amidi), a senior figure in the Patriotic Union of Kurdistan, as president, more than two months past the constitutional deadline, after five months without a decisive bloc. Reporting ties the delay to the fallout of the US-Israeli war on Iran and Hormuz closure's effect on Iraqi oil exports. OBSERVED (search-result text). Coordinates approximate. Source: https://wtop.com/world/2026/04/iraq-elects-kurdish-politician-nizar-amidi-as-president-amid-war-fallout/ ; https://www.freemalaysiatoday.com/category/world/2026/04/11/iraqi-parliament-elects-nizar-amedi-as-countrys-new-president",
+  "sources": [
+   "https://wtop.com/world/2026/04/iraq-elects-kurdish-politician-nizar-amidi-as-president-amid-war-fallout/",
+   "https://www.freemalaysiatoday.com/category/world/2026/04/11/iraqi-parliament-elects-nizar-amedi-as-countrys-new-president"
+  ]
+ },
+ {
+  "date": "2026-05-25",
+  "type": "iran",
+  "city": "Near Erbil",
+  "country": "Iraq (Kurdistan Region)",
+  "lat": 36.19,
+  "lng": 44.01,
+  "attacker": "Iranian drones and missile, per Rudaw and Long War Journal reporting; the targeted party is the Kurdistan Freedom Party (PAK)",
+  "weapon": "Drones and a missile",
+  "target": "A Kurdistan Freedom Party (PAK) facility near Erbil",
+  "structuralDmg": "Not detailed in sources read",
+  "humanCasualties": "9 Peshmerga wounded, per Rudaw's tally (as reported)",
+  "launchOrigin": "Not stated in sources read",
+  "tier": "standard",
+  "fog": true,
+  "claimant": null,
+  "responses": [],
+  "newParty": false,
+  "misc": "Part of a campaign of Iranian strikes on Iranian Kurdish opposition camps in the Kurdistan Region; Rudaw's late-May tally was about 855 drone and missile attacks on the region since the war began, with at least 20 deaths (figures as reported, not verified). OBSERVED (search-result text). Coordinates approximate (Erbil). Source: https://www.longwarjournal.org/archives/2026/05/iran-targets-kurdish-iranian-opposition-groups-in-northern-iraq.php ; https://www.jpost.com/middle-east/article-892319",
+  "sources": [
+   "https://www.longwarjournal.org/archives/2026/05/iran-targets-kurdish-iranian-opposition-groups-in-northern-iraq.php",
+   "https://www.jpost.com/middle-east/article-892319"
+  ]
+ },
+ {
+  "date": "2026-07-17",
+  "type": "global",
+  "city": "Zirgwezala, Tanjaro subdistrict, Sulaymaniyah",
+  "country": "Iraq (Kurdistan Region)",
+  "lat": 35.56,
+  "lng": 45.44,
+  "attacker": "Iran, per Komala of the Toilers of Kurdistan (the targeted party); Kurdistan Region Security Agency reported missiles fired, without naming a launcher in the sources read",
+  "weapon": "Disputed: drones and rockets (AFP, per Gulf Times) or six to seven missiles (Rudaw, citing KRSA)",
+  "target": "Komala base",
+  "structuralDmg": "Base hit (as reported)",
+  "humanCasualties": "9 Komala members killed, per the party (single source for the toll; an early count was 8)",
+  "launchOrigin": "Not stated in sources read",
+  "tier": "major",
+  "fog": true,
+  "claimant": null,
+  "responses": [
+   {
+    "party": "Komala of the Toilers of Kurdistan",
+    "said": "other",
+    "note": "blamed Iran for 'intensive missile attacks'; toll confirmed by the party",
+    "date": "2026-07-18",
+    "source": "https://thedefensepost.com/2026/07/18/strike-kill-nine-kurdish/"
+   }
+  ],
+  "newParty": false,
+  "misc": "The exiled Komala party said Iranian strikes killed nine of its members near Sulaymaniyah; weapons are reported differently by AFP and Rudaw, and the attribution comes from the party, not an independent source. OBSERVED (search-result text). Coordinates approximate (Sulaymaniyah area). Source: https://thedefensepost.com/2026/07/18/strike-kill-nine-kurdish/ ; https://www.gulf-times.com/article/729439/region/strikes-kill-nine-iranian-kurdish-rebels-in-iraq-opposition-group/amp ; https://shafaq.com/en/Kurdistan/13-casualties-in-Iranian-strike-on-Komala-in-Al-Sulaymaniyah",
+  "sources": [
+   "https://thedefensepost.com/2026/07/18/strike-kill-nine-kurdish/",
+   "https://www.gulf-times.com/article/729439/region/strikes-kill-nine-iranian-kurdish-rebels-in-iraq-opposition-group/amp"
+  ]
+ },
+ {
+  "date": "2026-07-27",
+  "type": "iran",
+  "city": "Kurdistan Region (multiple sites)",
+  "country": "Iraq (Kurdistan Region)",
+  "lat": 36.19,
+  "lng": 44.01,
+  "attacker": "Iran, per an unnamed Iranian Kurdish opposition commander (quoted by Al Arabiya); Iran's own account not located",
+  "weapon": "Drones",
+  "target": "Iranian Kurdish opposition groups' camps and bases",
+  "structuralDmg": "Groups have mostly evacuated their bases, per the report",
+  "humanCasualties": "Not stated for this wave",
+  "launchOrigin": "Not stated in sources read",
+  "tier": "standard",
+  "fog": true,
+  "claimant": null,
+  "responses": [],
+  "newParty": false,
+  "misc": "Al Arabiya reported on 28 July that at least 14 drone strikes had hit Iranian Kurdish opposition forces in the Kurdistan Region since Monday (27 July), according to an opposition commander. The date is inferred from 'since Monday' in the report. OBSERVED (search-result text). Coordinates approximate. Source: https://english.alarabiya.net/News/middle-east/2026/07/28/iran-blamed-for-at-least-14-drone-strikes-on-kurdish-opposition-groups-in-iraq",
+  "sources": [
+   "https://english.alarabiya.net/News/middle-east/2026/07/28/iran-blamed-for-at-least-14-drone-strikes-on-kurdish-opposition-groups-in-iraq"
+  ]
+ },
+ {
+  "date": "2026-07-29",
+  "type": "global",
+  "city": "Baghdad",
+  "country": "Iraq",
+  "lat": 33.31,
+  "lng": 44.37,
+  "attacker": "Kataib Hezbollah (statement to the Iraqi government)",
+  "weapon": "",
+  "target": "Iraqi government (ultimatum)",
+  "structuralDmg": "",
+  "humanCasualties": "",
+  "launchOrigin": "",
+  "tier": "standard",
+  "fog": true,
+  "claimant": null,
+  "responses": [
+   {
+    "party": "Iraqi government",
+    "said": "other",
+    "note": "denounced the US-Saudi strikes of 28 July (per Al Jazeera coverage, as summarised)",
+    "date": "2026-07-29",
+    "source": "https://aljazeera.com/news/2026/7/29/saudi-arabia-us-carry-out-strikes-on-iran-backed-groups-in-iraq"
+   }
+  ],
+  "newParty": false,
+  "misc": "After the US-Saudi strikes on militia sites on 28 July (see index id 338), Kataib Hezbollah gave the Iraqi government until 6 August to show it could defend sovereignty, and its statement left open attacks on US assets in Saudi Arabia. Reports differ on the number of Iranian advisers killed (about 6 per AP militia sources, about 20 per a US official cited by NYT). Iran denies directing strikes from Iraq. OBSERVED (search-result text). Source: https://www.ynetnews.com/article/hye6mcprzg ; https://www.al-monitor.com/originals/2026/07/us-saudi-strike-iraq-alliance-expanding-war",
+  "sources": [
+   "https://www.ynetnews.com/article/hye6mcprzg",
+   "https://www.al-monitor.com/originals/2026/07/us-saudi-strike-iraq-alliance-expanding-war"
+  ]
+ },
+ {
+  "date": "2026-08-10",
+  "type": "political",
+  "city": "Ankara",
+  "country": "Turkey",
+  "lat": 39.93,
+  "lng": 32.86,
+  "attacker": "Turkish parliament (passed the Law on Strengthening National Solidarity and Social Integration, 468 to 88)",
+  "weapon": "",
+  "target": "PKK members (conditional legal framework)",
+  "structuralDmg": "",
+  "humanCasualties": "",
+  "launchOrigin": "",
+  "tier": "major",
+  "fog": false,
+  "claimant": null,
+  "responses": [
+   {
+    "party": "PKK-linked ANF outlet",
+    "said": "other",
+    "note": "called it a 'beginning' with 'serious shortcomings and deficiencies'",
+    "date": null,
+    "source": "https://www.aljazeera.com/news/2026/8/10/turkiye-approves-pardon-like-bill-for-thousands-of-pkk-fighters"
+   },
+   {
+    "party": "Turkish opposition (Iyi Party)",
+    "said": "other",
+    "note": "opposed it, arguing it could operate as an amnesty",
+    "date": "2026-08-10",
+    "source": "https://www.aljazeera.com/news/2026/8/10/turkiye-approves-pardon-like-bill-for-thousands-of-pkk-fighters"
+   }
+  ],
+  "newParty": false,
+  "misc": "The law postpones some proceedings and takes effect only after Turkish authorities verify disarmament; reporting says about 3,500 detainees could be affected in an initial phase (lawmakers, as reported). Vice President Cevdet Yilmaz said Ocalan's case is outside it. Whether the law has taken effect was not confirmed. OBSERVED (search-result text). Source: https://www.aljazeera.com/news/2026/8/10/turkiye-approves-pardon-like-bill-for-thousands-of-pkk-fighters ; https://npr.org/2026/08/11/g-s1-138162/turkey-kurdish-militants",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/8/10/turkiye-approves-pardon-like-bill-for-thousands-of-pkk-fighters",
+   "https://npr.org/2026/08/11/g-s1-138162/turkey-kurdish-militants"
+  ]
+ },
+ {
+  "date": "2026-10-08",
+  "type": "political",
+  "city": "Metina and Baze regions",
+  "country": "Iraq (Kurdistan Region)",
+  "lat": 37.2,
+  "lng": 43.7,
+  "attacker": "PKK (withdrawal from hideouts); the evacuation is reported by Turkish security sources",
+  "weapon": "",
+  "target": "Four PKK hideouts",
+  "structuralDmg": "",
+  "humanCasualties": "",
+  "launchOrigin": "",
+  "tier": "standard",
+  "fog": false,
+  "claimant": null,
+  "responses": [],
+  "newParty": false,
+  "misc": "Turkish security sources, reported by AFP, said four PKK hideouts in the Metina and Baze regions were evacuated as of 8 October, about two months after Turkey's parliament passed the amnesty-type bill. This is the Turkish side's account of the PKK's own withdrawal and is not independently verified. Coordinates approximate. Source: https://www.washingtonpost.com/world/2026/10/12/turkey-peace-pkk-vacate-camps-northern-iraq/9b10e174-c63f-11f1-aefb-abe4112d087e_story.html",
+  "sources": [
+   "https://www.washingtonpost.com/world/2026/10/12/turkey-peace-pkk-vacate-camps-northern-iraq/9b10e174-c63f-11f1-aefb-abe4112d087e_story.html"
+  ]
+ },
+ {
+  "date": "2026-09-07",
+  "type": "iran",
+  "city": "Kurdistan Region (northern Iraq)",
+  "country": "Iraq (Kurdistan Region)",
+  "lat": 36.19,
+  "lng": 44.01,
+  "attacker": "Iran, per Long War Journal reporting (Komala and the Kurdish opposition as the targeted parties)",
+  "weapon": "Drone",
+  "target": "Komala of the Toilers of Kurdistan",
+  "structuralDmg": "",
+  "humanCasualties": "",
+  "launchOrigin": "Not stated in sources read",
+  "tier": "standard",
+  "fog": true,
+  "claimant": null,
+  "responses": [],
+  "newParty": false,
+  "misc": "Long War Journal reports that Iran launched a drone at Komala in the Kurdistan Region on 7 September, part of continued strikes on Iranian Kurdish opposition groups. OBSERVED (search-result text). Coordinates approximate. Source: https://www.longwarjournal.org/archives/2026/09/iran-continues-attacks-on-kurdish-opposition-group-in-northern-iraq.php",
+  "sources": [
+   "https://www.longwarjournal.org/archives/2026/09/iran-continues-attacks-on-kurdish-opposition-group-in-northern-iraq.php"
+  ]
+ },
+ {
+  "date": "2026-10-18",
+  "type": "iran",
+  "city": "Khalifan, Erbil governorate",
+  "country": "Iraq (Kurdistan Region)",
+  "lat": 36.5,
+  "lng": 44.5,
+  "attacker": "Drone strike; attribution as reported (Iran), date per the JPost summary",
+  "weapon": "Drone",
+  "target": "A Komala Party of Iranian Kurdistan base",
+  "structuralDmg": "",
+  "humanCasualties": "",
+  "launchOrigin": "Not stated in sources read",
+  "tier": "standard",
+  "fog": true,
+  "claimant": null,
+  "responses": [],
+  "newParty": false,
+  "misc": "A Jerusalem Post report, dated 18 October per the search summary, describes a drone strike on a Komala Party of Iranian Kurdistan base in the Khalifan region. The exact date and the attribution were not opened directly. OBSERVED (search-result text) only. Coordinates approximate. Source: https://www.jpost.com/middle-east/iran-news/article-912042",
+  "sources": [
+   "https://www.jpost.com/middle-east/iran-news/article-912042"
+  ]
+ },
+ {
+  "date": "2026-11-16",
+  "type": "global",
+  "city": "Jurf al-Sakhar",
+  "country": "Iraq",
+  "lat": 32.85,
+  "lng": 44.1,
+  "attacker": "Iraqi government (Prime Minister Ali al-Zaidi) and Iraqi security forces, against Kataib Hezbollah's presence",
+  "weapon": "",
+  "target": "Kataib Hezbollah stronghold at Jurf al-Sakhar",
+  "structuralDmg": "",
+  "humanCasualties": "Displaced civilians (number not established in sources read)",
+  "launchOrigin": "",
+  "tier": "major",
+  "fog": true,
+  "claimant": null,
+  "responses": [
+   {
+    "party": "Kataib Hezbollah",
+    "said": "other",
+    "note": "reported to have refused to withdraw (The Cradle); Middle East Forum says its fighters stayed put",
+    "date": "2026-11-20",
+    "source": "https://thecradle.co/articles/baghdad-orders-joint-military-deployment-in-jurf-al-sakhar-after-kataib-hezbollah-refuses-to-withdraw"
+   },
+   {
+    "party": "Iraqi government (al-Zaidi)",
+    "said": "other",
+    "note": "set up a joint operations centre in Jurf al-Sakhar as a compromise, per Al Jazeera",
+    "date": "2026-11-19",
+    "source": "https://www.aljazeera.com/news/2026/11/19/iraq-reaches-compromise-with-kataib-hezbollah-over-armed-group-stronghold"
+   }
+  ],
+  "newParty": false,
+  "misc": "After al-Zaidi's crackdown on oil smuggling and a withdrawal deadline for Kataib Hezbollah, Iraqi forces entered Jurf al-Sakhar in mid-November and a compromise followed; sources differ on the entry date (16 or 20 November). Alhurra, citing anonymous Iraqi sources, reported an agreement between al-Zaidi and Quds Force commander Esmail Qaani; this is a single-source claim and is recorded as such. OBSERVED (search-result text). Coordinates approximate. Source: https://www.aljazeera.com/news/2026/11/19/iraq-reaches-compromise-with-kataib-hezbollah-over-armed-group-stronghold ; https://www.thenationalnews.com/news/mena/2026/11/21/iraqi-governments-control-of-jurf-al-sakhar-marks-rare-success-but-key-issues-remain/ ; https://alhurra.com/en/55345",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/11/19/iraq-reaches-compromise-with-kataib-hezbollah-over-armed-group-stronghold",
+   "https://www.thenationalnews.com/news/mena/2026/11/21/iraqi-governments-control-of-jurf-al-sakhar-marks-rare-success-but-key-issues-remain/",
+   "https://alhurra.com/en/55345"
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "type": "political",
+  "city": "Hakurk region",
+  "country": "Iraq (Kurdistan Region)",
+  "lat": 36.7,
+  "lng": 44.4,
+  "attacker": "PKK (withdrawal from 14 bases); reported by Turkish intelligence (MIT) and Anadolu security sources",
+  "weapon": "",
+  "target": "14 PKK bases in the Hakurk region",
+  "structuralDmg": "Caves and shelters ordered made unusable, per Anadolu citing security sources",
+  "humanCasualties": "",
+  "launchOrigin": "",
+  "tier": "standard",
+  "fog": false,
+  "claimant": null,
+  "responses": [],
+  "newParty": false,
+  "misc": "Turkish intelligence said 14 more PKK bases in Hakurk, one of the group's main rear bases at the Iraq-Turkey-Iran junction, were evacuated on 18 November. This is the Turkish side's account; the AFP attribution was not located. Coordinates approximate. Source: https://www.france24.com/en/live-news/20261123-turkey-says-pkk-evacuated-14-more-bases-in-northern-iraq ; https://en.abna24.com/news/1894173/PKK-withdraws-from-14-positions-in-Iraq-s-Kurdistan-Region-Turkish",
+  "sources": [
+   "https://www.france24.com/en/live-news/20261123-turkey-says-pkk-evacuated-14-more-bases-in-northern-iraq",
+   "https://en.abna24.com/news/1894173/PKK-withdraws-from-14-positions-in-Iraq-s-Kurdistan-Region-Turkish"
+  ]
+ }
+]
