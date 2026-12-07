@@ -1,0 +1,39 @@
+# WARMAPS daily stakeholder status watch: run instructions (Iran-war theater), v1 2026-12-07
+Written by Claude for Allan. Read `research/watch/PARTIES.json` (on main) for the party list, tiers and outlets.
+
+## Rules (charter, binding)
+- Record WHO SAID WHAT, with source URL, date and outlet. Never call a claim true, false, confirmed, credible, reliable, likely or
+  probable. Never label a party an ally, enemy, proxy or camp. A side's own outlet is its own account, labelled as such.
+- No gap filled from memory. "not found" is a valid value. Allan's casual remarks are leads, never content.
+- Sites that block: do not get round it; note it and move on. Skip AP and Dawn. Never use Firecrawl stealth or enhanced proxies.
+- Scope: the Iran war and its regional fallout. A statement about another war (Ukraine and others) is skipped, or tagged theater "other".
+- UK statements dated 2026-07-20 or later are from Andy Burnham's government (earlier: Keir Starmer's), per news reports of 20 Jul 2026.
+
+## Which parties today
+Today = the run date in America/Phoenix. Include every "daily" party; include "every3" parties when dayOfYear mod 3 == 0; include
+"weekly" parties on Sundays. `partiesTotal` is the number included today.
+
+## How to read
+- Firecrawl (mcp__Firecrawl__firecrawl_scrape): formats ["markdown"], proxy "basic", onlyMainContent true. 1 credit per page. NEVER the
+  "query" format. HARD CAP: 40 Firecrawl pages per run; stop reading and say so if you reach it. A saved-to-file result is read only
+  with Bash (jq or head, first 8,000 characters). Count every Firecrawl page you read (a 403 or 404 also costs a credit).
+- WebSearch (load with ToolSearch if deferred, mode "standard") is free: use it for the "websearch" parties and to date items.
+- Per party fill five fields (each {text, date, source, attribution} or null): statedPosition, militaryInvolvement, basingAccess,
+  diplomacy, latestStatement. For a daily run, latestStatement and anything new since yesterday matter most; carry nothing forward.
+
+## Output
+Write `research/daily/YYYY-MM-DD.json` (date in America/Phoenix):
+{ "date":"", "generatedAt":"<UTC ISO>", "theater":"iran-war", "partiesTotal":N, "partiesRead":M, "firecrawlPages":K,
+  "failures":[{"party":"","url":"","why":""}],
+  "parties":[ {"party":"","tier":"","status":{...five fields...},"outletsTried":[{"url":"","result":"ok|blocked|empty|failed"}],"notFound":[]} ] }
+`partiesRead` = parties with at least one dated, sourced field. Validate the JSON before saving (python3 -m json.tool).
+
+## Publish (Allan has authorised this one push)
+Commit the file and push it to the branch `watch-data` of Allan-AI-Agent/WARMAPS:
+`git fetch origin watch-data` (create the branch from main if it does not exist), put the file in it, commit, `git push origin HEAD:watch-data`.
+Do not push to main and do not open a pull request. If the push is refused, say so plainly in the digest.
+
+## Digest (your final message; at most 10 short lines, phone-friendly)
+Line 1: "Watch <date>: <M>/<N> parties read, <K> Firecrawl pages". Then one line per party whose latest statement or posture CHANGED today
+(party, one clause, attributed, with the date), then failures (party names only), then "Pushed to watch-data: yes/no".
+If most parties failed or the push was refused, start the digest with "ALERT:".

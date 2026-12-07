@@ -1,0 +1,177 @@
+[
+  {
+    "party": "Russia",
+    "outletsTried": [
+      {"url": "https://tass.com", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://tass.com", "result": "failed", "tool": "webfetch"},
+      {"url": "https://tass.com/politics/2230099", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://mid.ru/en/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://mid.ru", "result": "failed", "tool": "webfetch"},
+      {"url": "https://mid.ru/en/foreign_policy/news/2171689/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://eng.mil.ru", "result": "failed", "tool": "firecrawl"},
+      {"url": "https://eng.mil.ru", "result": "failed", "tool": "webfetch"},
+      {"url": "https://eng.mil.ru", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Lavrov said at the Doha Forum that Russia will never agree to Ukraine joining NATO and 'will not allow it', and that Russia highly values the current US administration's understanding of 'the root causes of this conflict'.",
+        "date": "2026-12-05",
+        "source": "https://tass.com/politics/2230099",
+        "attribution": "Sergey Lavrov, Russian Foreign Minister, as reported by TASS (Russian state news agency)"
+      },
+      "militaryInvolvement": {
+        "text": "TASS reports that Russian forces struck a landing craft repair facility in Krivoy Rog and a bulk carrier off Odesa. The Russian Defence Ministry's own English site returned no dated December 2026 statement in this run.",
+        "date": "2026-12-07",
+        "source": "https://tass.com/politics/2230591",
+        "attribution": "TASS report of Russian forces' action (Russian state news agency account; not independently checked)"
+      },
+      "basingAccess": null,
+      "diplomacy": {
+        "text": "Lavrov made a working visit to Qatar (Doha, 4-5 December 2026) and answered questions after the 24th Doha Forum on 5 December; the Foreign Ministry listed both as press releases (page titles only were read).",
+        "date": "2026-12-05",
+        "source": "https://mid.ru/en/foreign_policy/news/2171775/",
+        "attribution": "Russian Ministry of Foreign Affairs press release"
+      },
+      "latestStatement": {
+        "text": "Lavrov's answers to questions after the 24th Doha Forum, Doha (title read; the content is as reported by TASS in the statedPosition entry).",
+        "date": "2026-12-05",
+        "source": "https://mid.ru/en/foreign_policy/news/2171820/",
+        "attribution": "Sergey Lavrov, Russian Foreign Minister, Russian Ministry of Foreign Affairs"
+      }
+    },
+    "notFound": ["basingAccess", "militaryInvolvement (only TASS-reported strike headlines; no MoD statement found)"],
+    "notes": "mid.ru listing (scraped 2026-12-07) shows a 'Situation around Ukraine' theme and a 'Situation in the Middle East' theme; both were listed by title only. Joint Statement by the Russian Federation and Belarus on 'the dangerous trend towards the militarisation of Europe' dated 4 Dec 2026 (https://mid.ru/en/foreign_policy/news/2171689/): the scrape returned the title only, so its body is not recorded here. The TASS 'Today' date for the strike headline is inferred from the homepage capture time (2026-12-07), so treat that date as approximate. The brief does not name which war; TASS items refer to Ukraine and to Iran. eng.mil.ru: Firecrawl failed with a proxy tunnel error (ERR_TUNNEL_CONNECTION_FAILED); WebSearch returned only 2023-2025 MoD pages. WebFetch could not resolve the hosts (ENOTFOUND) for tass.com, mid.ru and eng.mil.ru from this session."
+  },
+  {
+    "party": "China",
+    "outletsTried": [
+      {"url": "https://english.news.cn", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://english.news.cn", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.fmprc.gov.cn/eng/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.fmprc.gov.cn/eng/", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261204_12073630.html", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.cgtn.com", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.cgtn.com", "result": "failed", "tool": "webfetch"},
+      {"url": "https://news.cgtn.com (search results only)", "result": "ok", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "The Chinese Foreign Ministry spokesperson, Lin Jian, is reported by CGTN as saying that ceasefire and an end to hostilities are the top priorities and that dialogue and negotiation are the way out of the deadlock (Middle East war).",
+        "date": "2026-03-09",
+        "source": "https://news.cgtn.com/news/2026-03-09/China-s-call-to-cease-fire-and-end-the-war-in-Middle-East-1LmPyQQaMIE/p.html",
+        "attribution": "Lin Jian, Chinese Foreign Ministry spokesperson, as reported by CGTN (state broadcaster). Quote taken from a WebSearch snippet; the article itself was not opened."
+      },
+      "militaryInvolvement": null,
+      "basingAccess": null,
+      "diplomacy": {
+        "text": "Special Envoy Zhai Jun of the Chinese Government on the Middle East Issue met Kuwait's ambassador to China. The title only was read; the body was not.",
+        "date": "2026-12-03",
+        "source": "https://www.fmprc.gov.cn/eng/xw/wjbxw/202612/t20261205_12073919.html",
+        "attribution": "Chinese Ministry of Foreign Affairs (MFA News item, as dated on the listing page)"
+      },
+      "latestStatement": {
+        "text": "At the 4 Dec 2026 regular press conference, asked whether the Ukraine war would come up in Polish Prime Minister Tusk's talks in China, the spokesperson said only that the sides would exchange views on bilateral relations and issues of mutual interest. No position on the war was stated.",
+        "date": "2026-12-04",
+        "source": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261204_12073630.html",
+        "attribution": "Guo Jiakun, Chinese Foreign Ministry spokesperson, regular press conference"
+      }
+    },
+    "notFound": ["militaryInvolvement", "basingAccess", "statedPosition on the current (December 2026) war from english.news.cn or fmprc.gov.cn pages (search WebSearch returned only March 2026 and earlier)"],
+    "notes": "english.news.cn front page (captured 2026-12-07) showed Xi's CPC leadership meeting, China Focus on Airshow China with military equipment (not war-related), and 'China, Germany hold strategic dialogue on diplomacy, security' (URL dated 2026-12-08; title only read). The fmprc.gov.cn listing shows 'Spokesperson's Remarks' dated up to 4 Dec 2026. CGTN homepage (captured 2026-12-07) showed no war headline in the part read. The CGTN 'statedPosition' and the 'China-Russia-US Heads of State Declaration toward Peace' (CGTN, 2026-11-19, URL seen in WebSearch results, not opened) are from search results only; the summary said the declaration includes a commitment on nuclear arms. WebFetch could not resolve english.news.cn, fmprc.gov.cn or cgtn.com (ENOTFOUND)."
+  },
+  {
+    "party": "Pakistan",
+    "outletsTried": [
+      {"url": "https://www.mofa.gov.pk/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.mofa.gov.pk/press-releases/pakistan-strongly-condemns-the-houthi-militias-cruise-missile-attack-on-riyadh", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.radio.gov.pk/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://radio.gov.pk/27-11-2026/pakistan-saudi-arabia-turkiye-vow-to-strengthen-defence-cooperation", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.app.com.pk/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.ispr.gov.pk/", "result": "failed", "tool": "firecrawl"},
+      {"url": "https://www.ispr.gov.pk (search results only)", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Pakistan strongly condemns the Houthi militia's cruise missile attack on Riyadh, whose intercepted missile's falling debris struck an office tower and injured several people. It reaffirms support for the Kingdom's right to defend its sovereignty and territorial integrity.",
+        "date": "2026-12-03",
+        "source": "https://www.mofa.gov.pk/press-releases/pakistan-strongly-condemns-the-houthi-militias-cruise-missile-attack-on-riyadh",
+        "attribution": "Pakistan Ministry of Foreign Affairs (official press release No. 361/2026)"
+      },
+      "militaryInvolvement": {
+        "text": "In a joint statement after the second meeting of the Strategic Political and Defence Committee of the Makkah Alliance for Defence in Islamabad, the three countries reaffirmed their collective resolve to support Saudi Arabia in safeguarding its security, in accordance with the collective defence provisions of the Agreement.",
+        "date": "2026-11-27",
+        "source": "https://radio.gov.pk/27-11-2026/pakistan-saudi-arabia-turkiye-vow-to-strengthen-defence-cooperation",
+        "attribution": "Joint statement of Pakistan, Saudi Arabia and Turkiye, as carried by Radio Pakistan (state broadcaster)"
+      },
+      "basingAccess": null,
+      "diplomacy": {
+        "text": "Second meeting of the Strategic Political and Defence Committee of the Makkah Alliance for Defence held in Islamabad, attended by Pakistan, Saudi Arabia and Turkiye. Pakistan's Deputy PM and Foreign Minister Ishaq Dar, Defence Minister Khawaja Asif and Field Marshal Asim Munir attended, per the MOFA highlights.",
+        "date": "2026-11-27",
+        "source": "https://www.mofa.gov.pk/news/deputy-prime-ministerforeign-minister-senator-mohammad-ishaq-dar-federal-minister-for-defence-khawaja-muhammad-asif-and-chief-of-army-staff-chief-of-defence-forces-field-marshal-syed-asim-munir-attended-the-second-meeting-of-the-strategic-political-and-defence-committee-s-pdc-established-under-the-makkah-agreement-for-joint-defence-in-islamabad-today",
+        "attribution": "Pakistan Ministry of Foreign Affairs (MOFA news item; the page gives 'today' with no date, date taken from Radio Pakistan)"
+      },
+      "latestStatement": {
+        "text": "Pakistan strongly condemns the Houthi militia's cruise missile attack on Riyadh and stands in full solidarity with the Government and people of Saudi Arabia.",
+        "date": "2026-12-03",
+        "source": "https://www.mofa.gov.pk/press-releases/pakistan-strongly-condemns-the-houthi-militias-cruise-missile-attack-on-riyadh",
+        "attribution": "Pakistan Ministry of Foreign Affairs"
+      }
+    },
+    "notFound": ["basingAccess (no Pakistani base or force presence found in the pages read)"],
+    "notes": "SAUDI DEFENCE AGREEMENT (attributed, dated; each item from a source named here): (1) Radio Pakistan, 27 Nov 2026: joint statement of Pakistan, Saudi Arabia and Turkiye cites the 'Makkah Joint Defence Agreement' and its 'collective defence provisions'; it records that the Alliance's inaugural meeting was in Istanbul on 31 Aug 2026 and an emergency meeting in Riyadh on 5 Oct 2026, and that a secretariat is being set up in Saudi Arabia. (2) MOFA highlights (page undated) list the S-PDC meeting with Saudi and Turkish delegations. (3) WebSearch snippet, Gulf News (URL seen in results, not opened): one source says the trilateral agreement was signed in Makkah on 7 Aug, while another says a bilateral Pakistan-Saudi pact was signed in Riyadh in Sept 2025. The snippet states that the two accounts were not reconciled. (4) Search result title, Al Jazeera, URL dated 2025-09-17, 'Saudi Arabia signs mutual defence pact with nuclear-armed Pakistan' (not opened). Dawn was skipped as instructed and was not attempted by any tool; Dawn URLs appeared in search results and were not opened. ISPR: Firecrawl failed (all scraping engines failed; likely blocking or outage, cause not established). A WebSearch of ispr.gov.pk found no December 2026 items; the newest it returned was 25 Feb 2026 (ISPR archive page https://ispr.gov.pk/press-release-archive?cat=army, which describes operations against groups ISPR calls 'Indian proxies'; attributed to ISPR, not checked). Radio Pakistan (homepage captured 2026-12-07) shows Reko Diq attack coverage and a 'Pakistan, Germany' item but no war item beyond the 27 Nov joint statement. APP homepage showed no war item in the part read. Flag: Dawn explicitly skipped per brief; no other restriction found."
+  },
+  {
+    "party": "India",
+    "outletsTried": [
+      {"url": "https://www.mea.gov.in/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.mea.gov.in", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": null,
+      "militaryInvolvement": null,
+      "basingAccess": null,
+      "diplomacy": {
+        "text": "Press release: India-United States of America meeting on counter-terrorism. Only the listing title was read; the body was not.",
+        "date": "2026-12-04",
+        "source": "https://www.mea.gov.in/",
+        "attribution": "Ministry of External Affairs, Government of India (press release listed on the MEA homepage, press-releases dtl/42023)"
+      },
+      "latestStatement": null
+    },
+    "notFound": ["statedPosition on the war", "militaryInvolvement", "basingAccess", "latestStatement about the war"],
+    "notes": "MEA homepage (captured 2026-12-07) lists press releases of 4-7 Dec 2026 (India-USA counter-terrorism meeting, India-Angola Joint Commission, PM visit to Czech Republic, Canada, USA and Belgium 10-17 Dec 2026). None is a statement on the war. The homepage 'Announcements' include 'Advisory for Indians travelling to Russia' (press release 41836), not a position on the war. A WebSearch result gave an MEA statement titled 'Statement on baseless allegations by Pakistan on the attack in Balochistan' (URL https://www.mea.gov.in/speeches-statements?dtl%2F42030%2FStatement_on_baseless_allegations_by_Pakistan_on_the_attack_in_Balochistan=), and a second title 'Statement on unwarranted remarks made by Pakistan regarding minorities in India' (about a day before the search, per the search result; date not shown). Neither body was read and no date was verified, so neither is used as a field. Note: the homepage shows a Modi quote on the Global South (18th BRICS Summit, 12 Sept 2026); not used because it is not about the war. The /speeches-statements listing was not scraped; a scrape of that page may give dated war-related statements."
+  },
+  {
+    "party": "Azerbaijan",
+    "outletsTried": [
+      {"url": "https://azertag.az/en", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://azertag.az/en/xeber/irans_charge_daffaires_summoned_to_azerbaijans_foreign_ministry_handed_note_of_protest-4538640", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://azertag.az (search results)", "result": "ok", "tool": "websearch"},
+      {"url": "https://www.mfa.gov.az (search results)", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Azerbaijan's Foreign Ministry issued a statement on drone attacks against the Nakhchivan Autonomous Republic from Iranian territory, summoned Iran's ambassador and said it reserves the right to take appropriate response measures.",
+        "date": "2026-03-05",
+        "source": "https://azertag.az/en/xeber/azerbaijans_foreign_ministry_issues_statement_on_drone_attacks_against_nakhchivan_summons_iranian_ambassador-4058359",
+        "attribution": "Azerbaijan Ministry of Foreign Affairs, as reported by AZERTAC (state news agency). Date and content from a WebSearch summary; the article was not opened."
+      },
+      "militaryInvolvement": null,
+      "basingAccess": null,
+      "diplomacy": {
+        "text": "Azerbaijan's Foreign Ministry summoned Iran's Chargé d'Affaires and handed a note of protest over remarks by Iranian parliament member Ali Khezrian (press statement dated 2 Dec 2026), describing them as insulting to Azerbaijan's statehood and sovereignty. Khezrian was declared persona non grata.",
+        "date": "2026-12-04",
+        "source": "https://azertag.az/en/xeber/irans_charge_daffaires_summoned_to_azerbaijans_foreign_ministry_handed_note_of_protest-4538640",
+        "attribution": "Azerbaijan Ministry of Foreign Affairs, as reported by AZERTAC (state news agency); the article gives the time 04.12.2026 20:55"
+      },
+      "latestStatement": {
+        "text": "Azerbaijan's Foreign Ministry summoned Iran's Chargé d'Affaires and handed a note of protest over remarks by an Iranian parliament member. It urged Iran to take measures to prevent similar incidents.",
+        "date": "2026-12-04",
+        "source": "https://azertag.az/en/xeber/irans_charge_daffaires_summoned_to_azerbaijans_foreign_ministry_handed_note_of_protest-4538640",
+        "attribution": "Azerbaijan Ministry of Foreign Affairs, as reported by AZERTAC"
+      }
+    },
+    "notFound": ["militaryInvolvement", "basingAccess (a June 2025 MFA denial that its airspace or territory was used against Iran appeared in a WebSearch summary; no article URL was seen, so it is not recorded)"],
+    "notes": "The 4 Dec 2026 item concerns a bilateral dispute over remarks by an Iranian MP, not the war itself; it is recorded as Azerbaijan's own stated diplomatic act. AZERTAC homepage (captured 2026-12-07) also lists 'Azerbaijani PM Ali Asadov meets with Iranian President Masoud Pezeshkian in Tehran' (article 4538784; date not shown on the listing, not opened) and 'President Ilham Aliyev ... review new developments in the defense industry' (article 4540248; not war-related). The Nakhchivan and drone items come from WebSearch summaries of AZERTAC and MFA pages; they were not opened. mfa.gov.az: WebSearch returned only March 2026 and older items, so the Ministry's December news page was not reached. Firecrawl: AZERTAC front page and article read successfully."
+  }
+]
