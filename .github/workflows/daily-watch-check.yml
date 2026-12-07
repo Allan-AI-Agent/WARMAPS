@@ -1,0 +1,20 @@
+# Dead-man's switch for the WARMAPS daily stakeholder status watch. Independent of Claude usage and Firecrawl credits.
+# Fails (and GitHub emails the repo owner) if the newest research/daily file is older than 36 hours or most parties failed.
+# Does nothing until the first daily file exists. Note: GitHub pauses scheduled workflows after 60 days without repo activity.
+name: daily-watch-check
+on:
+  schedule:
+    - cron: "37 19 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: node tools/check-daily-watch.js research/daily 36
