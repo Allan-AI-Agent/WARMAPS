@@ -68,7 +68,7 @@ const syncView = guard('the map', function (changed) {
 });
 function viewCtx(camera) {
   const s = S();
-  return { detail: WM.detail.LEVELS[s.detailLevel.level], camera, mapStyle: s.mapStyle, sat: s.sat, options: viewOptions(s),
+  return { detail: WM.detail.LEVELS[s.detailLevel.level], camera, mapStyle: s.mapStyle, sat: s.sat, options: viewOptions(s), aa: s.globeAA,
     colors: () => WM.theme.stageColors(S().mapStyle, S().viewMode === '3d' ? 'dark' : null), layerOn: id => !!S().layersOn[id], mapStyleNow: () => S().mapStyle, satNow: () => S().sat };
 }
 function bindView(v) {
@@ -82,9 +82,9 @@ function bindView(v) {
   v.on('stats', () => { if (WM.layout.whereIs('stats')) app.store.set({ viewStats: Date.now() }); });
   const meter = WM.detail.meter(); let pinnedDetent = null;
   v.on('movestart', () => { meter.start(); const s = S(), p = s.panels; if (s.layout.cls === 'phone-portrait' && p.slots.left.pinned && p.sheet !== 'peek' && !s.selection) { pinnedDetent = p.sheet; WM.layout.setP({ sheet: 'peek' }); } });
-  v.on('moveend', () => { const f = meter.stop(), s = S(); if (f != null && v.kind === '2d' && s.fps.d2 !== f && WM.layout.whereIs('settings')) app.store.set({ fps: Object.assign({}, s.fps, { d2: f }) }); else if (f != null && v.kind === '2d') s.fps.d2 = f;
+  v.on('moveend', () => { const f = meter.stop(), s = S(); if (f != null && v.kind === '2d' && s.fps.d2Move !== f && WM.layout.whereIs('settings')) app.store.set({ fps: Object.assign({}, s.fps, { d2Move: f }) }); else if (f != null && v.kind === '2d') s.fps.d2Move = f;     // hand movement is kept apart from the test result
     if (pinnedDetent) { const d = pinnedDetent; pinnedDetent = null; WM.layout.setP({ sheet: d }); } });
-  v.on('fps', f => { const s = S(); if (s.fps.d3 !== f) app.store.set({ fps: Object.assign({}, s.fps, { d3: f }) }); });
+  v.on('fpsMove', f => { const s = S(); if (s.fps.d3Move !== f) app.store.set({ fps: Object.assign({}, s.fps, { d3Move: f }) }); });     // hand movement only; the globe test is stored by app.fpsTest
   v.on('degraded', info => offerStepDown(info));
 }
 /* Sustained low frame rate: OFFER one step down, never switch by itself; at most one offer per level per session. */
@@ -163,8 +163,20 @@ app.retest = async function () {
 };
 app.fpsTest = async function (kind) {
   if (!app.view || app.view.kind !== kind) return toast(kind === '3d' ? 'Open the 3D view first.' : 'Open the 2D map first.');
-  toast('Moving the ' + (kind === '3d' ? 'globe' : 'map') + ' for three seconds…', null, 3200);
-  const f = await app.view.fpsTest(3000); app.store.set({ fps: Object.assign({}, S().fps, { [kind === '3d' ? 'd3' : 'd2']: f }) });
+  toast(kind === '3d' ? 'Waiting for the map to finish loading, then turning the globe for three seconds. Please do not touch it.' : 'Moving the map for three seconds…', null, 3200);
+  const r = await app.view.fpsTest(3000); if (r == null) return;
+  const f = typeof r === 'object' ? r.fps : r, s = S();
+  if (kind === '2d') return app.store.set({ fps: Object.assign({}, s.fps, { d2: f }) });
+  // the last three globe results under the same conditions (detail level, edge smoothing, map style)
+  const cond = s.detailLevel.level + '|' + s.globeAA + '|' + s.mapStyle, runs = s.fps.d3Cond === cond && s.fps.d3Runs ? s.fps.d3Runs : [];
+  app.store.set({ fps: Object.assign({}, s.fps, { d3: f, d3Cond: cond, d3Runs: runs.concat(f).slice(-3), d3Settled: !!r.settled, d3Diag: app.view.diag ? app.view.diag() : null }) });
+  toast('Globe test: ' + f + ' frames/s. Copy the numbers before touching the globe again.');
+};
+/* Globe edge smoothing test switch: remembered on this device; an open globe is reopened so the change takes effect. */
+app.setGlobeAA = async function (v) {
+  const aa = v === 'off' ? 'off' : 'default'; WM.detail.setGlobeAA(aa); app.store.set({ globeAA: aa });
+  if (S().viewMode === '3d') { await app.setView('2d'); await app.setView('3d'); }
+  toast('Globe edge smoothing: ' + (aa === 'off' ? 'off' : 'library default') + '.');
 };
 /* 2D <-> 3D: destroy one renderer, start the other, replay the store. The camera stays on the same place. */
 app.setView = async function (mode) {
@@ -235,6 +247,7 @@ function bindKeys() {
 async function boot() {
   if (T.isISO(qs.get('today'))) T.setToday(qs.get('today'));
   const today = T.today(), data = app.data = WM.buildSampleData(today), sel = app.sel = WM.createSelectors(data);
+  if (['off', 'default'].includes(qs.get('aa'))) WM.detail.setGlobeAA(qs.get('aa'));     // address flag for the globe edge-smoothing test switch
   await WM.theme.loadBuiltins();
   const p = disk.get(K_PREFS, {}) || {}, theme = WM.theme.initial(), dsaved = disk.get('wm2proto.detail.v1', null), L = WM.layout;
   const lvl = dsaved && WM.detail.ORDER.includes(dsaved.level) ? dsaved.level : 'standard', choice = dsaved && ['auto', 'lite', 'standard', 'full'].includes(dsaved.choice) ? dsaved.choice : 'auto';
@@ -248,7 +261,7 @@ async function boot() {
     theme: theme.id, mapStyle: p.mapStyleUser && WM.theme.MAP_STYLES[p.mapStyle] ? p.mapStyle : theme.mapStyle, mapStyleUser: !!p.mapStyleUser,
     sat: Object.assign({}, WM.theme.SAT_DEFAULT, p.sat && typeof p.sat === 'object' ? { dim: Math.max(0, Math.min(60, +p.sat.dim || 0)), sat: Math.max(40, Math.min(100, +p.sat.sat || 70)), labels: p.sat.labels !== false } : {}),
     detailLevel: { choice, auto: lvl, level: choice === 'auto' ? lvl : choice, testFps: dsaved ? dsaved.testFps : null, hints: dsaved ? dsaved.hints : null, measuredAt: dsaved ? dsaved.measuredAt : null },
-    cleanView: false, thinned: {}, fps: { d2: null, d3: null }, viewStats: 0,
+    cleanView: false, thinned: {}, fps: { d2: null, d3: null, d2Move: null, d3Move: null }, viewStats: 0, globeAA: WM.detail.globeAA(),
     motion: p.motion === 'calm' ? 'calm' : theme.motion, density: p.density === 'compact' ? 'compact' : null, phoneLandscapeView: p.phoneLandscapeView === '3d' ? '3d' : '2d',       // PROVISIONAL default: 2D
     options: { solidRule: ['ends', 'any-two', 'all-involved'].includes(opt.solidRule) ? opt.solidRule : 'ends', legacyLook: ['A', 'B', 'C'].includes(opt.legacyLook) ? opt.legacyLook : 'A', haloAll: !!opt.haloAll, badgeCount: !!opt.badgeCount },
     tourDone: !!p.tourDone

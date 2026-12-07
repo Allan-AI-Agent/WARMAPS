@@ -8,6 +8,7 @@ Headless checks for the prototype (not part of the page). Playwright is expected
     node origins.js                          # 21 checks on the Launch origins layer (Allan's rocket and drone icons)
     node shot.js name 360x700 touch          # one screenshot; optional: query, hash, script to run first
     node globe.js 780x320 name               # the globe, both theaters, links on
+    node globe-diag.js                       # 24 checks: globe test vs hand movement, About rows, edge-smoothing switch (proto-f1c-2)
 
 Timers run slowly in a headless page (a 250 ms timer can take over a second), so waits are long on purpose.
 Map tiles are answered with a blank pixel, so nothing here shows the map over real imagery.

@@ -58,6 +58,20 @@ author credit and the Launch origins layer (who named each point; no look, no gr
 and answers the nine questions in `REVIEW.md` section 7. Then decisions 6, 8, 9 and item d can be ruled, and F2 (the
 document review) can start from `NOTES_FOR_F2.md`.
 
+# proto-f1c-2 close-out (2026-12-04 ~02:00 MST; Opus 5.5; run after Allan's "yes")
+
+- Trigger: Allan's Fire HD 10 Plus tests and its chrome://gpu report. Record: `prototype/v2/DEVICE_TESTS.md`.
+- Built (prototype only, `index.html` and `warmaps-data.js` untouched): globe test waits for tiles and turns at a
+  fixed speed; test result kept apart from hand movement, last three runs listed; About rows for graphics chip,
+  globe drawing size and anti-aliasing, WebGL errors; "Globe edge smoothing" test switch (`?aa=off`); version
+  `proto-f1c-2`. Files: `js/core/detail.js`, `js/views/view3d.js`, `js/app.js`, `js/ui/panels.js`.
+- Checks: new `check/headless/globe-diag.js` 24 pass; functional, checks2, origins ALL OK; check.js 5,532 pass;
+  validate.js and test-timeline.js PASS.
+- Decision taken without asking: the switch defaults to the library's anti-aliasing, so nothing changes until Allan
+  flips it.
+- Charter check: nothing added grades truth (diagnostics and a drawing switch only).
+- Next: Allan merges, then runs `DEVICE_TESTS.md` section 4.
+
 # F1c sitting 1 close-out (2026-11-16 00:30 MST; Fable 5.2, high; run unattended after Allan's go)
 
 **Bottom line: the prototype is built and pushed. It is ready for a first look once served; the five-form-factor

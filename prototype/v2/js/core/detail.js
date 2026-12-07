@@ -6,7 +6,7 @@
 (function () {
 'use strict';
 const WM = window.WM = window.WM || {};
-const K = 'wm2proto.detail.v1', APP_VERSION = 'proto-f1c-1';
+const K = 'wm2proto.detail.v1', APP_VERSION = 'proto-f1c-2';
 
 /* The shape of v2/app/core/detail-levels.json. Every number is SPECULATION until measured on real devices. */
 const LEVELS = {
@@ -72,5 +72,25 @@ function meter() {
   };
 }
 
-WM.detail = { LEVELS, ORDER, drawTest, fromTest, applyHints, pick, save, meter, APP_VERSION };
+/* The graphics chip's name as the browser reports it: read once from a throwaway WebGL context, shown in the About
+ * numbers, sent nowhere. Added in proto-f1c-2 for the Fire tablet results (2026-12-04). */
+let gpu = null;
+function gpuName() {
+  if (gpu !== null) return gpu;
+  try {
+    const c = document.createElement('canvas'), gl = c.getContext('webgl');
+    if (!gl) return (gpu = 'no WebGL');
+    const ext = gl.getExtension('WEBGL_debug_renderer_info'), r = ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
+    const lose = gl.getExtension('WEBGL_lose_context'); if (lose) lose.loseContext();
+    gpu = String(r || 'not reported').slice(0, 80);
+  } catch (e) { gpu = 'not reported'; }
+  return gpu;
+}
+/* Globe edge smoothing, a prototype TEST SWITCH (2026-12-04): 'default' leaves the globe library's anti-aliasing as it
+ * is; 'off' turns it off. Remembered on this device; the address flag ?aa=off or ?aa=default sets it. */
+const K_AA = 'wm2proto.globeAA.v1';
+function globeAA() { return WM.dom.store.get(K_AA, 'default') === 'off' ? 'off' : 'default'; }
+function setGlobeAA(v) { WM.dom.store.set(K_AA, v === 'off' ? 'off' : 'default'); }
+
+WM.detail = { LEVELS, ORDER, drawTest, fromTest, applyHints, pick, save, meter, gpuName, globeAA, setGlobeAA, APP_VERSION };
 })();
