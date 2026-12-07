@@ -14,10 +14,14 @@ Today = the run date in America/Phoenix. Include every "daily" party; include "e
 "weekly" parties on Sundays. `partiesTotal` is the number included today.
 
 ## How to read
-- Firecrawl (mcp__Firecrawl__firecrawl_scrape): formats ["markdown"], proxy "basic", onlyMainContent true. 1 credit per page. NEVER the
-  "query" format. HARD CAP: 40 Firecrawl pages per run; stop reading and say so if you reach it. A saved-to-file result is read only
-  with Bash (jq or head, first 8,000 characters). Count every Firecrawl page you read (a 403 or 404 also costs a credit).
+- Scheduled sessions run WITHOUT connectors, so Firecrawl is normally NOT available. Read pages with WebFetch (free) on the outlets in
+  PARTIES.json. WebFetch only reaches hosts Allan has allowed in the environment's network settings: if a host is refused or does not
+  resolve, record that outlet as result "failed" with why "host not allowed" and move on; do not try to get round it.
+- If, and only if, a Firecrawl tool (mcp__Firecrawl__firecrawl_scrape) IS present in the session, you may use it as a fallback for an
+  outlet WebFetch cannot reach: formats ["markdown"], proxy "basic", onlyMainContent true, never the "query" format, never stealth or
+  enhanced proxies, hard cap 40 pages. A saved-to-file result is read only with Bash (jq or head, first 8,000 characters).
 - WebSearch (load with ToolSearch if deferred, mode "standard") is free: use it for the "websearch" parties and to date items.
+- Set "firecrawlPages" to the number of Firecrawl pages read (usually 0).
 - Per party fill five fields (each {text, date, source, attribution} or null): statedPosition, militaryInvolvement, basingAccess,
   diplomacy, latestStatement. For a daily run, latestStatement and anything new since yesterday matter most; carry nothing forward.
 
