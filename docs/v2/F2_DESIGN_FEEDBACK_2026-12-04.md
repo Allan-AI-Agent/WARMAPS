@@ -268,3 +268,39 @@ the war as it is, and revise the schema, the actors registry and the theatre lis
 conflicts inside this one, such as Yemen-Saudi, belong to the topic 2 deliberation); (4) report what changed and what
 is still thin. Sequencing: the design redesign does not wait on this, but the enrichment pass and any new theatre
 structure do.
+
+# 12. Rulings and the Firecrawl test (Allan, 2026-12-07)
+
+**Rulings**
+- **Iranian and other sanctioned-country outlets:** read them as journalistic reference, labelled as that side's own
+  account ("Iranian state media says..."). Allan: we are not engaged in any commerce with them. If an explicit
+  prohibition turns up, flag it to him and stop. He wants all sides, because a record without them becomes a
+  mouthpiece for one side.
+- **Firecrawl:** test it first (done, below); the allowlist route and the wider re-run follow. Scope: "see what we
+  can get, then we'll do the rest."
+- **Merge:** the unmerged notes and research files on the working branch go into `main` (this PR).
+
+**Firecrawl test (plain default mode, `proxy: basic`; never stealth; AP and Dawn skipped on purpose).** One home page
+per party, asked for the three newest headlines. OBSERVED, from Firecrawl's answers; not verified by me.
+| Outlet (party) | Result |
+|---|---|
+| Press TV (Iran, state broadcaster) | Read. Redirected to presstv.co.uk. Headlines such as a school-massacre lawsuit |
+| IRNA (Iran, state agency) | Not read: the page was a "transferring to another website" screen |
+| Tasnim (Iran, IRGC-linked) | Not read: Firecrawl could not resolve the domain |
+| Times of Israel | Read. Three live-blog headlines, one "Iran says four oil tankers hit mines, caught fire" |
+| CENTCOM press releases (US) | Read. Dec 6, Dec 4 and Nov 29 releases on the blockade and IRGC mine-laying drones |
+| Al-Masirah (Houthi-run) | Loaded, but no content extracted ("not on the page") |
+| Saudi Press Agency | Read. Relief, sport and Yemen aid items (no war items on the front page) |
+| Al-Manar English (Hezbollah-affiliated) | Read. Israeli action in southern Lebanon; "General Saree reports more Saudi attacks on Yemen" |
+| SANA (Syria, state agency) | Read. Dec 7 items on southern Syria and displacement |
+| TASS (Russia) | Read. Press reviews on Ukraine talks and G20 |
+| Xinhua (China) | Read. Dec 8 diplomacy items |
+| Anadolu (Turkey) | Read. Includes "Turkish foreign minister to visit Iraq on Dec. 7-8" |
+| Kurdistan24 | Read. Includes "JD Vance: No Major Combat Operations For Now" |
+| WAM (UAE) | Read. Business items |
+
+**Reading of the test.** 11 of 14 gave current content, mostly from Firecrawl's own cache from the last hours. Cost
+about 5 credits per page (query mode). The three that failed (IRNA, Tasnim, Al-Masirah) need another route
+(a direct article URL, an English or Arabic section, or the sites' RSS), not stealth. Home-page headlines are leads
+for the research agents, not events and not sources of truth. Whether Firecrawl identifies itself honestly to sites is
+still unknown; Allan has not ruled beyond "plain mode, test first".
