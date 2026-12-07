@@ -58,6 +58,23 @@ author credit and the Launch origins layer (who named each point; no look, no gr
 and answers the nine questions in `REVIEW.md` section 7. Then decisions 6, 8, 9 and item d can be ruled, and F2 (the
 document review) can start from `NOTES_FOR_F2.md`.
 
+# proto-f1c-3 close-out (2026-12-04 ~04:10 MST; Opus 5.5; built unattended after Allan's "that sounds good")
+
+- Trigger: Allan's six-run Fire test on proto-f1c-2 (`prototype/v2/DEVICE_TESTS.md` 2b).
+- Found: the globe drew 2.25 times the spec's pixels at every level on a ratio-1.5 screen (the globe library
+  multiplies `resolutionScale` by the device ratio). Fixed in `js/views/view3d.js`; About now shows
+  `at ratio R (target T)`; version `proto-f1c-3`. Prototype only; `index.html` and `warmaps-data.js` untouched.
+- Docs: `DEVICE_TESTS.md` v1.1 (results, fix, four-run re-test with predictions); `NOTES_FOR_F2.md` E3 cause, E4
+  WebGL errors, E5 smoothing gain; `STATE.md`.
+- Checks: `globe-diag.js` 34 pass (ratio per level at simulated device ratio 1.5 and 3); functional, checks2,
+  origins ALL OK; check.js 5,532 pass; validate.js and test-timeline.js PASS. Independent Haiku 5.5 check: all
+  eight points PASS; its minor points fixed (a wrong "about half" statement, the About label for old saved numbers,
+  test-script robustness). Known limit noted: device ratio is read when the globe opens or detail changes.
+- Decisions taken without asking: Lite now draws at ratio 1.0 as the spec says (softer on the tablet than before);
+  Allan judges by eye in the re-test.
+- Charter check: nothing added grades truth (rendering fix, test numbers and documents only).
+- Next: Allan merges, then `DEVICE_TESTS.md` section 4 (four pastes).
+
 # proto-f1c-2 close-out (2026-12-04 ~02:00 MST; Opus 5.5; run after Allan's "yes")
 
 - Trigger: Allan's Fire HD 10 Plus tests and its chrome://gpu report. Record: `prototype/v2/DEVICE_TESTS.md`.
