@@ -14,7 +14,7 @@
    "outlets": [
     {
      "url": "https://www.centcom.mil/MEDIA/PRESS-RELEASES/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -25,7 +25,7 @@
    "outlets": [
     {
      "url": "https://www.pmo.gov.il/en/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -36,7 +36,7 @@
    "outlets": [
     {
      "url": "https://en.mfa.ir/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -47,7 +47,7 @@
    "outlets": [
     {
      "url": "https://www.saba.ye/en/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -58,7 +58,7 @@
    "outlets": [
     {
      "url": "https://english.almanar.com.lb/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -69,7 +69,7 @@
    "outlets": [
     {
      "url": "https://www.spa.gov.sa/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -80,7 +80,7 @@
    "outlets": [
     {
      "url": "https://www.qna.org.qa/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -91,11 +91,11 @@
    "outlets": [
     {
      "url": "https://www.mfa.gov.tr/default.en.mfa",
-     "via": "firecrawl"
+     "via": "webfetch"
     },
     {
      "url": "https://www.aa.com.tr/en",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -106,7 +106,7 @@
    "outlets": [
     {
      "url": "https://mid.ru/en/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -117,7 +117,7 @@
    "outlets": [
     {
      "url": "https://www.fmprc.gov.cn/eng/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -128,7 +128,7 @@
    "outlets": [
     {
      "url": "https://petra.gov.jo/ar",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -139,7 +139,7 @@
    "outlets": [
     {
      "url": "https://ina.iq/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -150,7 +150,7 @@
    "outlets": [
     {
      "url": "https://www.kuna.net.kw/ar/Home",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -161,7 +161,7 @@
    "outlets": [
     {
      "url": "https://sana.sy/en/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -172,7 +172,7 @@
    "outlets": [
     {
      "url": "https://www.bna.bh",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -183,11 +183,11 @@
    "outlets": [
     {
      "url": "https://www.mofa.gov.pk/",
-     "via": "firecrawl"
+     "via": "webfetch"
     },
     {
      "url": "https://www.radio.gov.pk/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -198,7 +198,7 @@
    "outlets": [
     {
      "url": "https://www.mea.gov.in/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -209,7 +209,7 @@
    "outlets": [
     {
      "url": "https://azertag.az/en",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -220,7 +220,7 @@
    "outlets": [
     {
      "url": "https://www.sis.gov.eg/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -231,7 +231,7 @@
    "outlets": [
     {
      "url": "https://www.fm.gov.om/en/",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
@@ -242,7 +242,7 @@
    "outlets": [
     {
      "url": "https://www.nato.int/en/news-and-events/articles/news",
-     "via": "firecrawl"
+     "via": "webfetch"
     }
    ]
   },
