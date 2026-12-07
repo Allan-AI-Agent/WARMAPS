@@ -1,6 +1,6 @@
 # WARMAPS — STATE OF RECORD
 
-**Last updated:** 2026-12-04 (MST), **Day 280** (prototype proto-f1c-2: globe diagnostics and an edge-smoothing test switch after Allan's Fire tablet tests, branch `proto/f1c-2-globe-diagnostics`; the live app is unchanged. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version unchanged: **v01.09.03**. Events: **600** (IDs 1-600), latest event **Day 254 (Nov 8 2026)**.
+**Last updated:** 2026-12-04 04:10 (MST), **Day 280** (prototype proto-f1c-3: globe drawing-ratio fix and Allan's six-run Fire tablet results, branch `proto/f1c-3-globe-ratio`; the live app is unchanged. Earlier the same day: proto-f1c-2, globe diagnostics and an edge-smoothing test switch, PR #21 merged as `5b42f53`. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version unchanged: **v01.09.03**. Events: **600** (IDs 1-600), latest event **Day 254 (Nov 8 2026)**.
 **Verified by:** static validation + faked-clock behavioral test, run by an independent
 validator agent and re-run by the lead session (see "Validation evidence"). **Verified on-device 2026-11-02 (Day 248)** by Allan's Trap 12 cold read after merge (see below).
 **Update rule:** rewrite this file at every push. Trust it over memory, project
@@ -143,8 +143,20 @@ Branch `v2/f1-architecture`. **Documents only; `index.html` and `warmaps-data.js
   cause INFERRED: the globe's default anti-aliasing (4x MSAA plus browser AA, VERIFIED in Cesium 1.146) and WebGL
   errors on that path in the Mali driver (OBSERVED in chrome://gpu). **proto-f1c-2** on branch
   `proto/f1c-2-globe-diagnostics` adds a test switch and better About numbers. `prototype/v2/DEVICE_TESTS.md`.
-  Charter check: nothing added grades truth.
-- **Next:** Allan merges the proto-f1c-2 PR, then runs `DEVICE_TESTS.md` section 4 on the Fire; the S22 is still to be tried (`REVIEW.md` section 7). Decision 8 is open; the three
+  Charter check: nothing added grades truth. **PR #21 merged 2026-12-04 02:25 MST as `5b42f53`; live prototype
+  confirmed serving proto-f1c-2 by Allan.**
+- **Fire tablet six-run test 2026-12-04 02:50-03:30 MST (Allan, proto-f1c-2) and proto-f1c-3.** Results in
+  `DEVICE_TESTS.md` 2b. Smoothing off roughly doubles globe fps at every level (Lite 16 to 37, Standard 8 to 14,
+  Full 7 to 14; OBSERVED). A prototype bug made every level draw 2.25 times the spec's pixels on a ratio-1.5 screen
+  (VERIFIED: the globe library multiplies `resolutionScale` by the device ratio). WebGL errors do not follow
+  smoothing or fps (OBSERVED; earlier guess not confirmed). **proto-f1c-3** on branch `proto/f1c-3-globe-ratio`
+  fixes the ratio (`js/views/view3d.js`); checks: globe-diag 34 pass, functional/checks2/origins ALL OK, check.js
+  5,532, validate and test-timeline PASS; independent Haiku check PASS (minor points fixed). Charter check: nothing
+  added grades truth.
+- **Next:** Allan merges the proto-f1c-3 PR, then runs `DEVICE_TESTS.md` section 4 on the Fire (Lite and Standard,
+  smoothing default and off: four pastes). If Standard off reaches about 20+ fps, F2 sets smoothing off on
+  coarse-pointer devices at Lite and Standard (`NOTES_FOR_F2.md` E1, E5). The S22 is still to be tried
+  (`REVIEW.md` section 7), on proto-f1c-3 or later. Decision 8 is open; the three
   2026-11-12 rulings, decisions 6 and 9 and item d stay PROVISIONAL until Allan has tried the prototype.
 - KEY FIELDS table below corrected 2026-11-14 (it had said 385 events / Day 170).
 

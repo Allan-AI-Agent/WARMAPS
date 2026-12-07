@@ -20,7 +20,14 @@ WM.createView3D = function () {
   const colors = () => ctx.colors();
   const col = (hex, a) => C.Color.fromCssColorString(hex).withAlpha(a == null ? 1 : a);
   const pos = (lat, lng, h) => C.Cartesian3.fromDegrees(lng, lat, h || 0);
-  const kOf = () => Math.min(2, Math.max(1, Math.round(viewer.resolutionScale)));
+  /* proto-f1c-3: the globe library draws at devicePixelRatio x resolutionScale (useBrowserRecommendedResolution is off).
+     The detail table's globeScale is the target drawing ratio itself (ARCHITECTURE section on detail levels: Lite 1.0,
+     Standard 1.5, Full the device's own ratio up to 2.0), so divide by the device ratio. proto-f1c-2 and earlier set
+     resolutionScale = min(dpr, globeScale) and so drew dpr times too many pixels each way (2.25x on a ratio-1.5 tablet). */
+  const dprNow = () => window.devicePixelRatio || 1;
+  const drawRatio = row => Math.min(dprNow(), row.globeScale);
+  const scaleFor = row => drawRatio(row) / dprNow();
+  const kOf = () => Math.min(2, Math.max(1, Math.round(viewer.resolutionScale * dprNow())));
   // draw the SVG at k times its size so it stays sharp when the globe is drawn above device ratio 1
   const img = (svg, k) => M.dataUri(svg.html.replace(/width="(\d+)" height="(\d+)"/, (m, w, h) => `width="${w * k}" height="${h * k}"`));
 
@@ -52,7 +59,7 @@ WM.createView3D = function () {
     scene.globe.enableLighting = false; scene.globe.showGroundAtmosphere = false; scene.fog.enabled = false;
     if (scene.skyAtmosphere) { scene.skyAtmosphere.brightnessShift = -0.55; scene.skyAtmosphere.saturationShift = -0.5; }     // atmosphere at low intensity: a thin limb glow only
     scene.screenSpaceCameraController.minimumZoomDistance = 80000; scene.screenSpaceCameraController.maximumZoomDistance = 4.2e7;
-    viewer.useBrowserRecommendedResolution = false; viewer.resolutionScale = Math.min(window.devicePixelRatio || 1, detailRow.globeScale);
+    viewer.useBrowserRecommendedResolution = false; viewer.resolutionScale = scaleFor(detailRow);
     lines = scene.primitives.add(new C.PolylineCollection()); bbs = scene.primitives.add(new C.BillboardCollection({ scene })); groupBbs = scene.primitives.add(new C.BillboardCollection({ scene }));
     arcBbs = scene.primitives.add(new C.BillboardCollection({ scene })); trackBbs = scene.primitives.add(new C.BillboardCollection({ scene })); detailBbs = scene.primitives.add(new C.BillboardCollection({ scene })); labels = scene.primitives.add(new C.LabelCollection({ scene }));
     setStyle(ctx.mapStyle, ctx.sat);
@@ -255,11 +262,11 @@ WM.createView3D = function () {
   function diag() {
     if (!viewer) return null;
     const gl = scene.context && scene.context._gl, at = gl && gl.getContextAttributes ? gl.getContextAttributes() || {} : {}, pp = scene.postProcessStages;
-    return { w: scene.drawingBufferWidth, h: scene.drawingBufferHeight, scale: viewer.resolutionScale, msaa: scene.msaaSamples == null ? null : scene.msaaSamples, ctxAA: !!at.antialias,
+    return { w: scene.drawingBufferWidth, h: scene.drawingBufferHeight, scale: viewer.resolutionScale, ratio: +(viewer.resolutionScale * dprNow()).toFixed(2), target: drawRatio(detailRow), msaa: scene.msaaSamples == null ? null : scene.msaaSamples, ctxAA: !!at.antialias,
       fxaa: !!(pp && pp.fxaa && pp.fxaa.enabled), webgl2: !!(scene.context && scene.context.webgl2), aa: aaMode, tilesLoaded: !!scene.globe.tilesLoaded,
       err: { checks: glErr.checks, withError: glErr.withError, codes: Object.assign({}, glErr.codes), lost: glErr.lost } };
   }
-  function setDetail(row) { detailRow = row; if (!viewer) return; viewer.resolutionScale = Math.min(window.devicePixelRatio || 1, row.globeScale); if (scene.skyAtmosphere) scene.skyAtmosphere.show = !!row.atmosphere; redrawAll(); }
+  function setDetail(row) { detailRow = row; if (!viewer) return; viewer.resolutionScale = scaleFor(row); if (scene.skyAtmosphere) scene.skyAtmosphere.show = !!row.atmosphere; redrawAll(); }
   return { kind: '3d', load, init, destroy, setTheaters, setEvents, setEventDetail, setLinks, setTracks, setLayer, select, highlight: select, getCamera, setCamera, focus, resize, fpsTest, diag, setDetail, setStyle, redraw: redrawAll, stats: () => lastStats,
     on(name, fn) { (handlers[name] = handlers[name] || []).push(fn); }, setOptions(o) { Object.assign(opts, o); redrawAll(); },
     detail: { lite: 'device ratio 1.0, no atmosphere, 16-point arcs, 300 tracks, camera cuts', standard: 'ratio up to 1.5, atmosphere, 32-point arcs, 1,000 tracks', full: 'ratio up to 2.0, atmosphere, 64-point arcs, 5,000 tracks (terrain needs a keyless source: not built)' } };

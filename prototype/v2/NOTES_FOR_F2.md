@@ -60,9 +60,11 @@ panel (stub) · keyboard-open behaviour on phones · offline banner beyond a toa
 
 | # | Finding | What the documents need |
 |---|---|---|
-| E1 | Fire HD 10 Plus: 2D 56 fps; globe 3 to 14 fps. The globe library defaults to 4x MSAA plus browser anti-aliasing, and the Mali-G72 driver throws WebGL errors on the multisample path (OBSERVED; cause INFERRED until the switch test) | ARCHITECTURE 9.4 and the detail-level table: an anti-aliasing setting per level and per pointer type, decided after the switch test |
+| E1 | Fire HD 10 Plus: 2D 56 fps; globe 3 to 14 fps. The globe library defaults to 4x MSAA plus browser anti-aliasing, and the Mali-G72 driver throws WebGL errors on the multisample path (OBSERVED; cause of the slowness OBSERVED 2026-12-04: smoothing halves fps; the errors do not follow it, see E4/E5) | ARCHITECTURE 9.4 and the detail-level table: an anti-aliasing setting per level and per pointer type, decided after the switch test |
 | E2 | The auto pick's draw test is flat 2D and capped by the screen at 60; it cannot see globe cost | ARCHITECTURE 9.4: a short globe test when 3D first opens, or the step-down offer as the globe's only guard |
-| E3 | On a ratio-1.5 screen Full and Standard draw the globe at the same scale | The detail-level text: Full's globe gain needs ratio 2 or more |
+| E3 | On a ratio-1.5 screen Full and Standard drew the globe at the same scale. **Cause found 2026-12-04 (VERIFIED): a prototype bug, not the spec.** The globe library multiplies `resolutionScale` by the device ratio; the prototype set it to the target ratio, so every level drew device-ratio times too much each way (2.25x the pixels at ratio 1.5). Fixed in proto-f1c-3 (`DEVICE_TESTS.md` 3b) | ARCHITECTURE 9.4 / detail-level table: say that the scale is a drawing ratio in device pixels per layout pixel, and that S-slice code must convert it for the renderer. Add a test: drawing buffer width / canvas layout width equals the target ratio at each level. Full's gain over Standard still needs ratio 2 or more |
+| E4 | WebGL `INVALID_OPERATION` errors on the Fire (Mali-G72) appear at 20 to 35% of two-second checks with smoothing on or off, 64% at Full with smoothing on (OBSERVED, `DEVICE_TESTS.md` 2b). They do not follow frame rate. Source not identified (SPECULATION: texture or buffer uploads, per `chrome://gpu`) | Release plan: keep the WebGL error row in diagnostics; look at the error source once on a device before S-slice globe work; not a blocker |
+| E5 | Smoothing off on the Fire: 2.3x fps at Lite, 1.7x at Standard, 2.0x at Full (OBSERVED, `DEVICE_TESTS.md` 2b). The E1 decision now waits only on the proto-f1c-3 re-test of Standard | E1 |
 
 # D. Carried over from v1 at Allan's request (2026-11-16): requirements, not yet in the documents
 
