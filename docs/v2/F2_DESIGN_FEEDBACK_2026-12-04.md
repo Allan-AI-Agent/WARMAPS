@@ -304,3 +304,17 @@ about 5 credits per page (query mode). The three that failed (IRNA, Tasnim, Al-M
 (a direct article URL, an English or Arabic section, or the sites' RSS), not stealth. Home-page headlines are leads
 for the research agents, not events and not sources of truth. Whether Firecrawl identifies itself honestly to sites is
 still unknown; Allan has not ruled beyond "plain mode, test first".
+
+# 13. Theme recap and a new default (Allan, 2026-12-07)
+
+- Allan's own summary of the three themes: **Ops** is the former Classic, very dark, kept with the name Ops. **Parchment** is the
+  off-white take that replaces Paper (white was glaring and hard to see). The **third** theme is "somewhere in between: a little more
+  colourful, a little more cheery" because the subject is dreary and some people will not want a heavy look. NOTE FOR THE BUILD SESSION:
+  section 5 recorded the third theme as Gunmetal (steel, bronze, smoky grey, glass and metal textures). "More colourful and cheery"
+  is a different brief. Confirm with Allan which one he wants before building it.
+- **Default map: satellite**, so everyone starts on the real satellite view. The other themes stay available as alternatives, plus
+  the create-your-own option. (Record as an amendment to decision 8, which ruled the default theme as Ops; this is about the map style.)
+- Allan says he did every item on the device-test sheet, including the decisions he did not fully understand (6, 9, d); his answers
+  are in the chat where he gave them, not in the repo. To be re-collected in the build session if needed.
+- **Globe tests:** the six-run results are recorded in `DEVICE_TESTS.md` on branch `proto/f1c-3-globe-ratio` (PR #22, open since
+  Dec 4, waiting for Allan's merge). Next: four re-test runs on proto-f1c-3.
