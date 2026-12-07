@@ -1,0 +1,257 @@
+[
+  {
+    "party": "Iran (government, Foreign Ministry, IRGC)",
+    "outletsTried": [
+      {"url": "https://en.mfa.ir/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://mfa.ir/english", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.presstv.ir/", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.presstv.ir/", "result": "empty", "tool": "firecrawl"},
+      {"url": "https://en.irna.ir/", "result": "failed", "tool": "webfetch"},
+      {"url": "https://en.irna.ir/", "result": "empty", "tool": "firecrawl"},
+      {"url": "https://en.irna.ir/news", "result": "empty", "tool": "firecrawl"},
+      {"url": "https://www.farsnews.ir/en", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.sepahnews.com/", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.tasnimnews.ir/en", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.mehrnews.com/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://english.almanar.com.lb/article/160102/", "result": "ok", "tool": "firecrawl"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Foreign Ministry spokesman Esmail Baqaei is reported on the ministry site as saying Hormuz insecurity stems from US-Israeli aggression against Iran. Headline only; article text not opened.",
+        "date": "2026-12-05",
+        "source": "https://en.mfa.ir/portal/newsview/798865",
+        "attribution": "Iranian Ministry of Foreign Affairs (spokesman Esmail Baqaei), on its own website"
+      },
+      "militaryInvolvement": {
+        "text": "The IRGC claims it captured an 11th US MQM-170 drone in an electronic-warfare operation near Qeshm Island. Date is approximate: the Al-Manar homepage shows 'about 11 hours ago' on a snapshot taken 7 Dec 2026; article not opened.",
+        "date": "2026-12-07 (approximate)",
+        "source": "https://english.almanar.com.lb/article/160077/",
+        "attribution": "IRGC (claim), as reported by Al-Manar English (a Hezbollah-aligned outlet, not an Iranian official channel)"
+      },
+      "basingAccess": null,
+      "diplomacy": {
+        "text": "Foreign Minister Seyed Abbas Araghchi met Saudi Foreign Minister Prince Faisal bin Farhan on the sidelines of the Doha Forum, as part of his consultations.",
+        "date": "2026-12-05",
+        "source": "https://en.mfa.ir/portal/NewsView/798872",
+        "attribution": "Iranian Ministry of Foreign Affairs, on its own website (describing Araghchi's meeting)"
+      },
+      "latestStatement": {
+        "text": "Foreign Ministry spokesman Esmaeil Baghaei says Iran is 'now more determined, better equipped' and that a war's end 'does not necessarily remain in the hands of those who started it'. He also says Iran is not afraid of negotiation, and that Lebanon's sovereignty and the question of resistance weapons are an internal Lebanese matter.",
+        "date": "2026-12-07",
+        "source": "https://english.almanar.com.lb/article/160102/",
+        "attribution": "Esmaeil Baghaei, Iranian Foreign Ministry spokesman, as reported by Al-Manar English (article opened; embedded X posts dated 7 Dec 2026)"
+      }
+    },
+    "notFound": ["basingAccess"],
+    "notes": "Iranian own-channel coverage: the MFA English site (en.mfa.ir) worked and gave dated items for 5-6 Dec 2026. PressTV: presstv.ir did not resolve in WebFetch; the Firecrawl request was redirected to presstv.co.uk, whose homepage showed analysis and opinion pieces, not official statements. IRNA (en.irna.ir, /news): both Firecrawl results were a 'Transferring to the website' redirect shell, so nothing was extracted. Mehr (Persian, Firecrawl homepage) gave headlines only; no dated government statement was extracted from it. Tasnim, Farsnews, Sepah and mfa.ir (non-en) failed to resolve in WebFetch; not retried through another route. The brief named sepahnews.ir; the host tried was sepahnews.com. Other items seen but not recorded as fields: IRGC Navy commander says Hormuz 'effectively closed' (Al-Manar headline, about a day before 7 Dec); Iranian nuclear chief Mohammad Eslami says the Supreme Leader has not authorised nuclear talks, 7 Dec 2026 (https://www.kurdistan24.net/en/story/958421/irans-nuclear-chief-says-supreme-leader-has-not-authorized-nuclear-talks, relayed by Kurdistan24 from Iranian state TV; opened, date confirmed). Eslami is a candidate for diplomacy if a second item is wanted. The IRGC's own channels and the Iranian government's own Persian pages were not reachable with these tools."
+  },
+  {
+    "party": "Houthis (Ansar Allah / Yemeni armed forces, Sanaa authorities)",
+    "outletsTried": [
+      {"url": "https://www.saba.ye/en/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.saba.ye/en/", "result": "failed", "tool": "webfetch"},
+      {"url": "https://almasirah.net/", "result": "blocked", "tool": "webfetch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "The Yemeni government spokesperson praises the stances of Hezbollah's Secretary-General. Headline only; article text not opened.",
+        "date": "2026-12-06",
+        "source": "https://www.saba.ye/en/news3852358.htm",
+        "attribution": "Yemeni government spokesperson, as published by SABA (Sanaa-based state news agency)"
+      },
+      "militaryInvolvement": {
+        "text": "Yemeni Armed Forces spokesman Brig. Gen. Yahya Saree announces a 'precision strike' on the Al-Faisaliah Tower in Riyadh, which he says was in response to a Saudi attack on Sanaa the day before. This is the side's claim; the strike is not independently confirmed here.",
+        "date": "2026-12-06",
+        "source": "https://www.saba.ye/en/news3852344.htm",
+        "attribution": "Brig. Gen. Yahya Saree, Yemeni Armed Forces spokesman, as published by SABA (article opened; timestamp Sun, 06 Dec 2026 19:37 +0300)"
+      },
+      "basingAccess": null,
+      "diplomacy": null,
+      "latestStatement": {
+        "text": "Yemeni Armed Forces spokesman Brig. Gen. Yahya Saree announces a 'precision strike' on the Al-Faisaliah Tower in Riyadh, which he says was in response to a Saudi attack on Sanaa the day before.",
+        "date": "2026-12-06",
+        "source": "https://www.saba.ye/en/news3852344.htm",
+        "attribution": "Brig. Gen. Yahya Saree, Yemeni Armed Forces spokesman, as published by SABA"
+      }
+    },
+    "notFound": ["basingAccess", "diplomacy"],
+    "notes": "SABA homepage (Firecrawl) gave the dated items above and a Leader of the Revolution condolence statement on the killing of Al-Qassam chief of staff Nafez Sabih (news3852309); its date was not confirmed on the article, so it is not recorded as a field. SABA's homepage in WebFetch failed to resolve. almasirah.net: WebFetch returned 'unable to fetch' (treated as blocked); not retried through another route. Most SABA items are framed around 'Saudi aggression' and the outlet is the side's own account. No Saudi or other party's response was looked for."
+  },
+  {
+    "party": "Hezbollah",
+    "outletsTried": [
+      {"url": "https://english.almanar.com.lb/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://english.almanar.com.lb/article/160002/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://english.almanar.com.lb/", "result": "failed", "tool": "webfetch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Hezbollah condoles Hamas and the Al-Qassam Brigades on the killing of Chief of Staff Nafez Mahmoud Sabih ('Abu Jalal') and says the Israeli enemy 'understands only the language of force; there is no other way to confront it... except through resistance'.",
+        "date": "2026-12-07",
+        "source": "https://english.almanar.com.lb/article/160002/",
+        "attribution": "Hezbollah statement, as reported by Al-Manar English (article opened)"
+      },
+      "militaryInvolvement": null,
+      "basingAccess": null,
+      "diplomacy": null,
+      "latestStatement": {
+        "text": "Hezbollah condoles Hamas and the Al-Qassam Brigades on the killing of Chief of Staff Nafez Mahmoud Sabih ('Abu Jalal') and says the Israeli enemy 'understands only the language of force; there is no other way to confront it... except through resistance'.",
+        "date": "2026-12-07",
+        "source": "https://english.almanar.com.lb/article/160002/",
+        "attribution": "Hezbollah statement, as reported by Al-Manar English (article opened)"
+      }
+    },
+    "notFound": ["militaryInvolvement", "basingAccess", "diplomacy"],
+    "notes": "Only Al-Manar (Hezbollah-aligned TV) was reached. Hezbollah's own channels were not reached. Items seen on the Al-Manar homepage but not recorded as fields: Hezbollah MP Hussein Hajj Hasan says 'we are not in confrontation with any Lebanese component' and a second MP statement criticises Lebanese authorities (headlines only, date given only as 'a day ago'). Speaker Nabih Berri (Amal) and Iranian Speaker Ghalibaf held a phone call (Amal, not Hezbollah). A search-result summary (not opened) cites a Naim Qassem speech on 26 Nov 2026 (https://www.tasnimnews.ir/en/news/2026/11/26/3758431/hezbollah-chief-hails-iran-s-consistent-support-for-resistance/amp), reported by Tasnim, saying Tehran tied its understanding with Washington to a halt in fighting on all fronts including Lebanon. That is the latest Qassem item found and it is older than the 7 Dec statement, so it is not used as a field. Tasnim itself failed to resolve. PressTV carries a Hezbollah-related opinion piece (Strategic Analysis Desk, 6 Dec); not a Hezbollah statement, so excluded."
+  },
+  {
+    "party": "Iraqi government",
+    "outletsTried": [
+      {"url": "https://ina.iq/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.ina.iq/", "result": "failed", "tool": "webfetch"},
+      {"url": "https://english.almanar.com.lb/article/160157/", "result": "ok", "tool": "firecrawl"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "The Iraqi Foreign Minister warns of the risks of continuing a 'neither war nor peace' situation. Headline from the INA homepage (Arabic, translated for this record); article not opened and the day is not shown.",
+        "date": "2026-12 (day not shown)",
+        "source": "https://ina.iq/",
+        "attribution": "Iraqi Foreign Minister (Fuad Hussein, per Al-Manar's report of the same ministry), on the Iraqi News Agency (INA) homepage"
+      },
+      "militaryInvolvement": null,
+      "basingAccess": null,
+      "diplomacy": {
+        "text": "Foreign Minister Fuad Hussein announces an Iraqi initiative to send a delegation of regional foreign ministers to Tehran and Washington, to coordinate mediation and open dialogue channels. He met Saudi Foreign Minister Faisal bin Farhan at the Doha Forum.",
+        "date": "2026-12-07",
+        "source": "https://english.almanar.com.lb/article/160157/",
+        "attribution": "Fuad Hussein, Iraqi Foreign Minister, as reported by Al-Manar English, which cites Tasnim (article opened)"
+      },
+      "latestStatement": {
+        "text": "Foreign Minister Fuad Hussein announces an Iraqi initiative to send a delegation of regional foreign ministers to Tehran and Washington, to coordinate mediation and open dialogue channels. He met Saudi Foreign Minister Faisal bin Farhan at the Doha Forum.",
+        "date": "2026-12-07",
+        "source": "https://english.almanar.com.lb/article/160157/",
+        "attribution": "Fuad Hussein, Iraqi Foreign Minister, as reported by Al-Manar English, which cites Tasnim (article opened)"
+      }
+    },
+    "notFound": ["militaryInvolvement", "basingAccess"],
+    "notes": "INA (Iraqi News Agency) homepage worked through Firecrawl; WebFetch failed to resolve. INA headlines are in Arabic and are translated here; the INA homepage gives no full dates, so the statedPosition date is only 'Dec 2026'. Not searched: US or other foreign force presence in Iraq (basingAccess), and any Iraqi government military statement. Also seen: PM Ali Al-Zaidi says government measures have broad popular and political support (INA headline, 6 Dec image path, not about the war). Iranian MFA item of 5 Dec 2026 on Iraq-Iran FM talks (https://en.mfa.ir/portal/newsview/798870) is headline only, not recorded."
+  },
+  {
+    "party": "Kataib Hezbollah (Iraqi faction)",
+    "outletsTried": [
+      {"url": "https://shafaq.com/en/Iraq/Kataib-Hezbollah-reiterates-Iraq-operations-halt", "result": "ok", "tool": "websearch"},
+      {"url": "https://shafaq.com/en/Iraq/Kataib-Hezbollah-Dispute-with-Al-Zaidi-to-be-resolved-privately", "result": "ok", "tool": "websearch"},
+      {"url": "Kataib Hezbollah own Telegram channel", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": null,
+      "militaryInvolvement": {
+        "text": "Kataib Hezbollah reaffirms that the Islamic Resistance in Iraq has suspended military operations inside Iraq until further notice, and denies involvement in an aircraft-related incident.",
+        "date": "2026-11-03",
+        "source": "https://shafaq.com/en/Iraq/Kataib-Hezbollah-reiterates-Iraq-operations-halt",
+        "attribution": "Kataib Hezbollah, as reported by Shafaq News (search-result summary; article not opened)"
+      },
+      "basingAccess": null,
+      "diplomacy": null,
+      "latestStatement": {
+        "text": "The group's secretary-general instructs fighters to resume normal duties after a period of alert, and says the dispute with PM Ali Al-Zaidi over the Jurf al-Sakhr stronghold will be resolved through private channels.",
+        "date": "2026-11-19",
+        "source": "https://shafaq.com/en/Iraq/Kataib-Hezbollah-Dispute-with-Al-Zaidi-to-be-resolved-privately",
+        "attribution": "Kataib Hezbollah secretary-general, as reported by Shafaq News (search-result summary; article not opened)"
+      }
+    },
+    "notFound": ["statedPosition", "basingAccess", "diplomacy"],
+    "notes": "No Kataib Hezbollah statement dated December 2026 was found. Own channels (Telegram) were not reached with these tools, so the item list is only what search results showed; both items come from search-result summaries and should be opened before use. Other undated headlines seen in search results and not recorded as fields: 'Kataeb Hezbollah vows to keep arms as Iraq faces US pressure to disarm groups' (Dawn/Arab News); 'Kataib Hezbollah rejects a new timetable' (Rudaw, undated). Shafaq and Rudaw were reached only through search results; no direct fetch was attempted."
+  },
+  {
+    "party": "Syria (government)",
+    "outletsTried": [
+      {"url": "https://www.sana.sy/en/", "result": "failed", "tool": "webfetch"},
+      {"url": "https://sana.sy/en/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://sana.sy/en/politics/2365404/", "result": "ok", "tool": "firecrawl"}
+    ],
+    "status": {
+      "statedPosition": null,
+      "militaryInvolvement": null,
+      "basingAccess": null,
+      "diplomacy": {
+        "text": "Syrian Foreign Ministry official Qutaiba Kadish met UK Minister of State Stephen Doughty on the sidelines of the Doha Forum, to discuss cooperation and support for recovery and stability in Syria. This item is not about the regional war.",
+        "date": "2026-12-06",
+        "source": "https://sana.sy/en/politics/2365404/",
+        "attribution": "Syrian Ministry of Foreign Affairs and Expatriates official (Qutaiba Kadish), as reported by SANA (article opened)"
+      },
+      "latestStatement": null
+    },
+    "notFound": ["statedPosition", "militaryInvolvement", "basingAccess", "latestStatement"],
+    "notes": "SANA's homepage (Firecrawl) showed domestic and economic items, including an Interior Ministry military parade for National Day and a Foreign Ministry reception for Liberation Day; neither is about the war. No statement on the regional war from SANA was found. Search-result summaries (not opened, and older than this run, Aug to Sept 2026) report FM Shaibani's remarks on talks with Israel, solidarity with Gulf states, and condemnation of Iranian attacks on the Gulf; these are not recorded as fields because their dates are not confirmed on the record. Direct fetch of sana.sy failed in WebFetch and was retried through Firecrawl."
+  },
+  {
+    "party": "Komala (Iranian Kurdish party)",
+    "outletsTried": [
+      {"url": "https://www.rudaw.net/english/middleeast/iran", "result": "empty", "tool": "webfetch"},
+      {"url": "https://shafaq.com/en/Kurdistan/Drone-attack-targets-Iranian-Kurdish-opposition-group", "result": "ok", "tool": "websearch"},
+      {"url": "Komala own channels", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": null,
+      "militaryInvolvement": null,
+      "basingAccess": null,
+      "diplomacy": null,
+      "latestStatement": {
+        "text": "Komala blames Iran's Revolutionary Guards for a drone strike on one of its bases in Erbil province, causing minor material damage and no casualties. This is Komala's attribution, not a verified finding.",
+        "date": "2026-11-04",
+        "source": "https://shafaq.com/en/Kurdistan/Drone-attack-targets-Iranian-Kurdish-opposition-group",
+        "attribution": "Komala (its claim about the IRGC), as reported by Shafaq News (search-result summary; article not opened)"
+      }
+    },
+    "notFound": ["statedPosition", "militaryInvolvement", "basingAccess", "diplomacy"],
+    "notes": "Komala's own channels were not reached. A search-result summary (undated, not opened) says Komala's central committee warned against US and Israeli efforts to use Kurdish armed groups as ground forces; it is not recorded because no date is confirmed. Another search summary says Komala has been targeted more than 100 times since the war began; this is a claim reported in summaries and is not recorded. Rudaw (WebFetch, /english/middleeast/iran) returned navigation only. Kurdistan24 homepage (Firecrawl) carried no Kurdish party statement on the war; its Kurdish-party items were on KRG politics (Barzani-Baydemir meeting, 7 Dec)."
+  },
+  {
+    "party": "PDKI (Kurdistan Democratic Party of Iran)",
+    "outletsTried": [
+      {"url": "PDKI own channels", "result": "empty", "tool": "websearch"},
+      {"url": "https://www.rudaw.net/english/categories/kurdistan/1078196", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": null,
+      "militaryInvolvement": null,
+      "basingAccess": null,
+      "diplomacy": null,
+      "latestStatement": null
+    },
+    "notFound": ["statedPosition", "militaryInvolvement", "basingAccess", "diplomacy", "latestStatement"],
+    "notes": "No PDKI statement dated 2026-12 was found. PDKI's own website and channels were not reached. Search summaries (not opened) include a PDKI statement that a coalition statement 'does not represent the official position' of the party, and a claim of Iranian drone and missile attacks on PDKI bases. The summary's date and URL for the drone item conflict, so it is not recorded. Rudaw and Shafaq were reached through search results only."
+  },
+  {
+    "party": "PJAK (Kurdistan Free Life Party)",
+    "outletsTried": [
+      {"url": "PJAK own channels", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": null,
+      "militaryInvolvement": null,
+      "basingAccess": null,
+      "diplomacy": null,
+      "latestStatement": null
+    },
+    "notFound": ["statedPosition", "militaryInvolvement", "basingAccess", "diplomacy", "latestStatement"],
+    "notes": "No PJAK statement dated 2026-12 was found, and no PJAK channel was reached. A search summary (undated, not opened) says PJAK opposes the war and criticises both Israel and Iran; not recorded for lack of a date. Search summaries also reference 2025 PJAK statements, which are older than this run and are excluded."
+  },
+  {
+    "party": "Jaish al-Adl (Baluch group)",
+    "outletsTried": [
+      {"url": "https://jihadology.net/category/countries/iran/", "result": "failed", "tool": "webfetch"},
+      {"url": "Jaish al-Adl own Telegram channels", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": null,
+      "militaryInvolvement": null,
+      "basingAccess": null,
+      "diplomacy": null,
+      "latestStatement": null
+    },
+    "notFound": ["statedPosition", "militaryInvolvement", "basingAccess", "diplomacy", "latestStatement"],
+    "notes": "No Jaish al-Adl statement dated 2026 was found. The most recent dated attack claims in search results are from 2025 and are excluded. Jihadology (where statements are logged) failed to resolve in WebFetch. Not retried. Separate item, not recorded as Jaish al-Adl: Iran's MFA condemned a 'terrorist attack' on the Reko Diq mine in Pakistan's Balochistan province (6 Dec 2026, https://en.mfa.ir/portal/newsview/798924); the source does not name a perpetrator."
+  }
+]
