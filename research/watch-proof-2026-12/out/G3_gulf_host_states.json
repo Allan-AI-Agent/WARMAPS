@@ -1,0 +1,332 @@
+[
+  {
+    "party": "Jordan",
+    "outletsTried": [
+      {"url": "https://petra.gov.jo/ar", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://petra.gov.jo", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.ynetnews.com/article/hyj6kuduwe", "result": "ok", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Per an unnamed source quoted by Ynet, Amman confirms it will not allow its territory to be used for any attack, which Ynet describes as a neutrality line. A search summary also attributes to the Jordanian army the statement that it will not allow any violation of Jordanian airspace from any party. The army quote is undated and its original page was not opened.",
+        "date": "not found",
+        "source": "https://www.ynetnews.com/article/hyj6kuduwe",
+        "attribution": "Unnamed source quoted by Ynet (territory line); Jordanian army as cited in a search summary (airspace line, original not opened)"
+      },
+      "militaryInvolvement": {
+        "text": "Jordan's military reports shooting down Iranian projectiles, including a report of 20 missiles intercepted toward the Al-Azraq area. Iran's IRGC has claimed strikes on the base, which Jordan's reports do not confirm.",
+        "date": "2026-06-11 to 2026-07-19 (range in the Shafaq News page title)",
+        "source": "https://shafaq.com/en/Middle-East/Jordan-intercepts-20-Iranian-missiles-targeting-Al-Azraq-Base",
+        "attribution": "Jordanian military, as reported by Shafaq News; Iran's IRGC claims reported by other outlets"
+      },
+      "basingAccess": {
+        "text": "Muwaffaq Salti Air Base (Al-Azraq, Jordan) hosts US forces; US Air Force, Jordanian host. Reports say the base was a logistics hub for US C-17 transports and about 60 combat aircraft before the war, and that US assets were moved there from damaged Gulf bases in July. Egypt's foreign ministry, in its 12 July statement, says missiles landed inside Jordanian territory during the attacks it condemned.",
+        "date": "2026-07 (relocation reports); 2026-06 to 2026-09 (strikes on base)",
+        "source": "https://www.aljazeera.com/news/2026/9/9/what-is-jordans-al-azraq-base-and-why-is-iran-targeting-it",
+        "attribution": "Al Jazeera and other outlets reporting; a Washington Institute fellow quoted in a search summary on the base's size; Iran's IRGC for strike claims; Egypt's Ministry of Foreign Affairs for the missile landings (https://english.ahram.org.eg/News/572685.aspx)"
+      },
+      "diplomacy": {
+        "text": "Jordan hosted the international conference on 'Safeguarding Humanity in War' in Amman, opened under the King's patronage. It is a humanitarian-law conference and not specifically about the Iran war.",
+        "date": "2026-12-07",
+        "source": "https://petra.gov.jo/ar/news/%D8%A8%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%AA%D9%86%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%B1%D9%81%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%AD%D9%88%D9%84-%D8%B5%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+        "attribution": "PETRA (Jordan's state news agency), headline on the conference opening"
+      },
+      "latestStatement": {
+        "text": "At the 'Safeguarding Humanity in War' conference, the King said a world that gives no value to international humanitarian law has no peace in its future. The statement is general and does not name the Iran war.",
+        "date": "2026-12-07",
+        "source": "https://petra.gov.jo/ar/news/%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%85%D9%86-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%B5%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B0%D9%8A-%D9%84%D8%A7-%D9%8A%D8%B9%D8%B7%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A-%D9%82%D9%8A%D9%85%D8%A9-%D9%8A%D8%AE%D9%84%D9%88-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%87-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85",
+        "attribution": "King of Jordan, per PETRA headline (translated from the Arabic headline)"
+      }
+    },
+    "notFound": ["statedPosition (no on-record official Jordanian government position on the war found on PETRA; the territory line is from an unnamed source)", "militaryInvolvement (dated figures not confirmed on a primary page)"],
+    "notes": "PETRA homepage read via Firecrawl; WebFetch failed (host not resolvable from this session). The base name and operator come from news reports, not a Jordanian government statement; no government statement on basing was found. Search summaries gave conflicting casualty figures for Muwaffaq Salti (3 killed vs none) and were not used. Dawn results appeared in searches and were not used (brief says skip Dawn)."
+  },
+  {
+    "party": "Kuwait",
+    "outletsTried": [
+      {"url": "https://www.kuna.net.kw/ar/Home", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://kuna.net.kw", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.khaleejtimes.com/world/gulf/kuwait-intercept-missile-drone-attacks-may-28", "result": "ok", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": null,
+      "militaryInvolvement": {
+        "text": "Kuwait says its air defences are intercepting hostile missile and drone attacks. Kuwait's civil aviation authority later announced a temporary airspace closure after air defences engaged hostile targets.",
+        "date": "2026-05-28 (per URL); airspace closure reported for 2026-06-11",
+        "source": "https://www.khaleejtimes.com/world/gulf/kuwait-intercept-missile-drone-attacks-may-28",
+        "attribution": "Kuwaiti government (air defences) as reported by Khaleej Times; civil aviation authority as cited in a search summary (not opened)"
+      },
+      "basingAccess": {
+        "text": "US forces are reported in Kuwait at Ali Al Salem Air Base and Camps Arifjan and Buehring, about 13,500 personnel by Al-Monitor's estimate; another report lists Camp Patriot and Camp Spearhead. Kuwait's government has not been found to state its position on US basing.",
+        "date": "2026-08 (article date in URL)",
+        "source": "https://al-monitor.com/originals/2026/08/once-its-saviour-us-puts-kuwait-irans-crosshairs",
+        "attribution": "Al-Monitor estimate (outlet's own reporting); IRGC claims of strikes on Arifjan reported by others and not verified"
+      },
+      "diplomacy": {
+        "text": "Kuwait's foreign minister met US Secretary of State Rubio in Washington after the Iranian attack; Rubio reiterated US commitment to Kuwait's security.",
+        "date": "2026-06-04",
+        "source": "https://www.al-monitor.com/originals/2026/06/aftermath-iran-attack-rubio-hosts-kuwait-fm-what-know",
+        "attribution": "US Secretary of State Rubio, as reported by Al-Monitor"
+      },
+      "latestStatement": null
+    },
+    "notFound": ["statedPosition (no Kuwaiti government statement on the war found on KUNA)", "latestStatement (no Kuwaiti government statement on the war found)", "government statement on US basing or airspace use (not found; KUNA headlines were unrelated)"],
+    "notes": "KUNA homepage read via Firecrawl; it showed the Kuwaiti delegation to the Amman humanitarian-law conference (led by the Amir's representative, the Prime Minister, dated 2026-12-06) but no war statement. WebFetch failed (host not resolvable). The Khaleej Times and Al-Monitor items were not all opened as pages; some figures are from search summaries and are flagged as such."
+  },
+  {
+    "party": "Bahrain",
+    "outletsTried": [
+      {"url": "https://www.bna.bh", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.bna.bh", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.khaleejtimes.com/world/gulf/bahrain-targeted-iranian-drone-june-27-strongly-condemns-attack?amp=1", "result": "ok", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Bahrain's Ministry of Foreign Affairs condemns Iranian drone attacks as a criminal act of aggression, and says they came while regional efforts were focused on de-escalation.",
+        "date": "2026-06-27",
+        "source": "https://www.khaleejtimes.com/world/gulf/bahrain-targeted-iranian-drone-june-27-strongly-condemns-attack?amp=1",
+        "attribution": "Bahrain Ministry of Foreign Affairs, as reported by Khaleej Times"
+      },
+      "militaryInvolvement": {
+        "text": "Bahrain's army General Command says its units are at the highest readiness after Iranian missile and drone attacks on the kingdom. Bahrain's air defences are reported to have intercepted Iranian aerial attacks, and its civil aviation body reported drones targeting air navigation systems.",
+        "date": "2026-06-27 (drone attack); the army and air-defence statements are undated in the search result",
+        "source": "https://www.tribuneindia.com/news/world/bahraini-army-slams-irans-heinous-attacks-qatar-uae-condemn-strikes-on-gulf-states/",
+        "attribution": "Bahraini army General Command and Bahrain's air defences, as reported in a search result; the July 20 civil aviation item is from a search summary and its page was not opened"
+      },
+      "basingAccess": {
+        "text": "The US Navy Fifth Fleet headquarters is in Bahrain (US Navy, operator). Iran reportedly targeted the Fifth Fleet in its initial strikes on 28 February 2026. The IRGC claimed a drone attack on the Fifth Fleet, which Bahrain's statements do not confirm. Bahrain's government has not been found to state its own position on US basing or airspace use.",
+        "date": "2026-02-28 (initial strikes, as reported)",
+        "source": "https://www.csmonitor.com/USA/Military/2026/0929/iran-war-middle-east-military-bases?icid=rss%2F",
+        "attribution": "Reporting in search results (Christian Science Monitor and analysis pieces); Iran's IRGC claim as reported by others"
+      },
+      "diplomacy": null,
+      "latestStatement": {
+        "text": "Bahrain's Ministry of Foreign Affairs condemns Iran's drone attack of 27 June 2026 and calls it a criminal act of aggression, in the context of a US-Iran memorandum of understanding signed about ten days earlier.",
+        "date": "2026-06-27",
+        "source": "https://www.khaleejtimes.com/world/gulf/bahrain-targeted-iranian-drone-june-27-strongly-condemns-attack?amp=1",
+        "attribution": "Bahrain Ministry of Foreign Affairs, as reported by Khaleej Times"
+      }
+    },
+    "notFound": ["diplomacy (no Bahraini talks, votes, visits or sanctions on the war found in the BNA homepage)", "basingAccess government position on US forces (not found)"],
+    "notes": "BNA homepage read via Firecrawl; it showed only local news (7 Dec 2026), with no war statement. WebFetch failed (host not resolvable). Bahrain's MoFA condemnation of 6 June 2026 appeared in a search summary only and is not included. The July 20 items are from a search summary; their source pages were not opened. Dawn results appeared in searches and were not used."
+  },
+  {
+    "party": "Qatar",
+    "outletsTried": [
+      {"url": "https://www.qna.org.qa", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.qna.org.qa", "result": "failed", "tool": "webfetch"},
+      {"url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/03/24/advisor-to-prime-minister--qatar-not-engaged-in-us-iran-mediation--backs-diplomatic-efforts-to-end-war", "result": "ok", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Qatar says it is not engaged in US-Iran mediation but backs diplomatic efforts to end the war. Qatar has not held unilateral talks with Tehran since the war began, according to its foreign ministry spokesman.",
+        "date": "2026-03-24 (statement); no unilateral talks since the war began, per April statements",
+        "source": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/03/24/advisor-to-prime-minister--qatar-not-engaged-in-us-iran-mediation--backs-diplomatic-efforts-to-end-war",
+        "attribution": "Qatar Ministry of Foreign Affairs; advisor to the Prime Minister and spokesman Majed al-Ansari (as named in search summaries)"
+      },
+      "militaryInvolvement": {
+        "text": "Qatar says its military thwarted attacks on Hamad International Airport and that Iranian jets were shot down after entering Qatari airspace. Qatar also says Iran did not warn of its missile attacks.",
+        "date": "2026-03-03",
+        "source": "https://www.aljazeera.com/news/2026/3/3/qatar-says-iran-didnt-warn-of-missile-attacks-no-comms-with-tehran",
+        "attribution": "Qatari foreign ministry spokesman al-Ansari, as reported by Al Jazeera (article seen in search result; summary used)"
+      },
+      "basingAccess": {
+        "text": "Qatar says no US combat or logistical operations against Iran were launched from Al Udeid Air Base, and rejects Iranian claims that Qatar had provided evidence of US military use of its territory. Al Udeid is reported to host the US Central Command regional headquarters, with reports of damage early in the war.",
+        "date": "2026-04-10 (Qatari statement, per search summary)",
+        "source": "https://saudigazette.com.sa/article/660436/world/qatar-denies-al-udeid-role-in-iran-strikes-says-90-of-attacks-repelled",
+        "attribution": "Qatar (al-Ansari), as reported by Saudi Gazette and a search summary; base hosting and CENTCOM role as reported by others (Stimson and other analysis, search results)"
+      },
+      "diplomacy": {
+        "text": "Qatar's foreign minister and prime minister says Doha has not held unilateral talks with Tehran since the war began and that it rejects claims of side deals with Iran, calling for a regional solution.",
+        "date": "2026-04-14",
+        "source": "https://euronews.com/2026/04/14/qatar-rejects-claims-of-side-deals-with-iran-and-calls-for-regional-solution-to-war",
+        "attribution": "Qatari government (Euronews reporting)"
+      },
+      "latestStatement": {
+        "text": "Qatar strongly condemns the Houthi attack on a power station on Farasan Island and an office tower in Riyadh.",
+        "date": "2026-12-07",
+        "source": "https://qna.org.qa/",
+        "attribution": "Qatar News Agency (state news agency), headline on the QNA homepage; the Houthi attribution is in the headline as read"
+      }
+    },
+    "notFound": ["militaryInvolvement from mid-2026 onward (no current Qatari statement on its own military action found)"],
+    "notes": "QNA homepage read via Firecrawl; WebFetch failed (host not resolvable). Qatari statements came from search summaries of mofa.gov.qa and other outlets, mostly from March and April 2026; no Qatari statements from mid-2026 onward were found, so the Al Udeid position may be out of date. The 2025 Al Udeid condemnation is excluded as outside the period. The latestStatement concerns a Houthi attack, not the Iran war, and is included only as Qatar's most recent war-adjacent statement."
+  },
+  {
+    "party": "United Arab Emirates",
+    "outletsTried": [
+      {"url": "https://www.wam.ae", "result": "failed", "tool": "firecrawl"},
+      {"url": "https://www.wam.ae", "result": "failed", "tool": "webfetch"},
+      {"url": "https://english.ahram.org.eg/News/572685.aspx", "result": "ok", "tool": "firecrawl"}
+    ],
+    "status": {
+      "statedPosition": null,
+      "militaryInvolvement": {
+        "text": "The UAE says it intercepted Iranian missiles and drones during Iranian attacks on the UAE, Qatar, Kuwait and Bahrain on Sunday.",
+        "date": "2026-07-12",
+        "source": "https://english.ahram.org.eg/News/572685.aspx",
+        "attribution": "UAE (statement as reported by Ahram Online, which cites Egypt's Ministry of Foreign Affairs statement)"
+      },
+      "basingAccess": {
+        "text": "Al Dhafra Air Base in the UAE hosts US forces, including the 380th Air Expeditionary Wing, as reported in search results. The UAE government has not been found to state its own position on US basing.",
+        "date": "not found",
+        "source": "https://www.stimson.org/2026/the-future-of-us-basing-in-the-persian-gulf-after-the-2026-iran-war/",
+        "attribution": "Stimson analysis and search summary (outlet reporting, not a UAE government statement)"
+      },
+      "diplomacy": null,
+      "latestStatement": null
+    },
+    "notFound": ["statedPosition (no UAE government statement on the war found)", "diplomacy (no UAE talks or statements found)", "latestStatement (no UAE government statement found)", "UAE government position on airspace use (not found; a Saudi and UAE airspace refusal appears only in unattributed reporting)"],
+    "notes": "WAM (wam.ae) could not be read: Firecrawl returned 'all scraping engines failed' and WebFetch returned a DNS failure. The brief's note that wam.ae previously worked did not hold in this run. The UAE item came from Ahram Online. Reports that the UAE and Saudi Arabia refused US use of airspace for attacks on Iran are from search results (themedialine, turkiyetoday) and are not attributed to an official UAE statement. Note for the daily watch: WAM needs a different route or host allowlisting."
+  },
+  {
+    "party": "Saudi Arabia",
+    "outletsTried": [
+      {"url": "https://www.spa.gov.sa/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.spa.gov.sa", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.turkiyetoday.com/region/saudi-arabia-denies-opening-airspace-for-offensive-operations-3219579", "result": "ok", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "An unnamed Saudi source told Al-Hadath that the kingdom did not allow the use of its airspace to support offensive military operations. Riyadh's public line, as reported, is that it does not allow its territory or airspace to be used for attacks on Iran.",
+        "date": "2026-05-08 (report date per search summary)",
+        "source": "https://www.turkiyetoday.com/region/saudi-arabia-denies-opening-airspace-for-offensive-operations-3219579",
+        "attribution": "Unnamed Saudi source to Al-Hadath (Saudi broadcaster), as reported by Turkiye Today; reports conflict (a WSJ account says restrictions were lifted)"
+      },
+      "militaryInvolvement": null,
+      "basingAccess": {
+        "text": "Prince Sultan Air Base hosts US forces; US troop and fighter-jet presence at the base was reported as expanded. A reported Iranian strike on 27 March wounded US personnel and damaged aircraft. Fox News, citing the WSJ, reported Saudi Arabia agreed to let US forces use King Fahd Air Base; the Pentagon and the Saudi embassy declined to comment.",
+        "date": "2026-03-27 (strike); reports of expansion undated",
+        "source": "https://wjla.com/news/nation-world/us-expands-troop-fighter-jet-presence-at-saudi-base",
+        "attribution": "Reports from US and other outlets, citing people familiar and the WSJ; Iranian FM Araghchi called on Saudi Arabia to 'eject' US forces (Iran's statement)"
+      },
+      "diplomacy": null,
+      "latestStatement": null
+    },
+    "notFound": ["statedPosition on the war on the record (only an unnamed source found)", "militaryInvolvement (no Saudi government statement on its own military action found; SPA homepage showed no war items)", "diplomacy (no Saudi government talks or statements found)", "latestStatement (no Saudi government statement on the war found on SPA)", "basing government position (Saudi and Pentagon declined to comment per reports)"],
+    "notes": "SPA homepage read via Firecrawl (cached 7 Dec 2026): only features and reports, no war statement. WebFetch failed (host not resolvable). The statedPosition and basing items conflict across reports and are not resolved; the most recent item found is May 2026. Flag: Saudi official statements on basing could not be verified from an official source."
+  },
+  {
+    "party": "Oman",
+    "outletsTried": [
+      {"url": "https://www.ona.om", "result": "failed", "tool": "firecrawl"},
+      {"url": "https://www.ona.om", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.fm.gov.om/en/41661/", "result": "ok", "tool": "firecrawl"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Oman's foreign ministry welcomed the announced ceasefire between Iran and the United States, commended Pakistan's efforts, and called for a lasting end to the war and for addressing its root causes.",
+        "date": "2026-04-08",
+        "source": "https://www.fm.gov.om/en/41661/",
+        "attribution": "Oman Ministry of Foreign Affairs"
+      },
+      "militaryInvolvement": {
+        "text": "Egypt's foreign ministry says sites in Oman were targeted in the July 2026 Iranian missile and drone attacks on Gulf states. Oman's own statements on this are not found. A search summary reports drones hitting Duqm commercial port on 1 March 2026, with a foreign worker injured; that source page was not opened.",
+        "date": "2026-07-12 (Egyptian statement); 2026-03-01 (Duqm, search summary)",
+        "source": "https://english.ahram.org.eg/News/572685.aspx",
+        "attribution": "Egypt Ministry of Foreign Affairs (as reported by Ahram Online) for the sites-targeted claim; Duqm drone attack as reported in a search summary"
+      },
+      "basingAccess": {
+        "text": "Oman's government has not been found to state its own position on foreign forces or base access. The 2019 Strategic Framework Agreement with the US is reported to give US Navy ships formal access to the ports of Duqm and Salalah. Al Jazeera, as summarised in search results, says Oman does not host US forces. These two accounts conflict and no source resolves the conflict. Thumrait is not mentioned in any source found.",
+        "date": "2019 (agreement); presence claim undated",
+        "source": "https://arabcenterdc.org/resource/oman-and-the-iran-war-neutrality-under-strain/",
+        "attribution": "Arab Center Washington DC analysis (access under the 2019 agreement); Al Jazeera as cited in a search summary (no US forces hosted)"
+      },
+      "diplomacy": {
+        "text": "Oman hosted direct and indirect meetings and contacts in Muscat on a Saturday in July 2026, which Egypt's foreign minister discussed with Oman's foreign minister to revive US-Iran talks. Oman's foreign minister said in March that diplomatic off-ramps were available.",
+        "date": "2026-07-11 (Muscat meetings, per Egyptian statement of 12 July); 2026-03-03 (off-ramps)",
+        "source": "https://english.ahram.org.eg/News/572685.aspx",
+        "attribution": "Egypt's Ministry of Foreign Affairs (Ahram Online) for the Muscat meetings; Oman's foreign minister (Al Jazeera, 3 March) for the off-ramps line"
+      },
+      "latestStatement": {
+        "text": "Oman condemns attacks on Kuwait. The title is the most recent war-related Omani statement seen in the foreign ministry's listing; its text was not opened.",
+        "date": "2026-11-27",
+        "source": "https://www.fm.gov.om/en/66488/",
+        "attribution": "Oman Ministry of Foreign Affairs (title seen in listing; page not opened)"
+      }
+    },
+    "notFound": ["Oman's own position on its military involvement (none found)", "Thumrait (no source mentions it)", "Oman's own government statement on basing (not found)"],
+    "notes": "ona.om failed on both Firecrawl (DNS resolution failed) and WebFetch (DNS failure), so the official Omani news agency could not be read. The fm.gov.om foreign ministry site was read via Firecrawl and worked. Its statements list is the only Omani official source in this run; the Nov 27 item was seen in its list, not opened."
+  },
+  {
+    "party": "Turkey",
+    "outletsTried": [
+      {"url": "https://www.mfa.gov.tr/default.en.mfa", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.mfa.gov.tr", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.aa.com.tr/en", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.aljazeera.com/news/2026/3/18/turkiye-says-nato-bringing-in-more-defences-after-missile-interceptions", "result": "ok", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Turkey's foreign ministry rejected claims that Washington asked to use Turkish bases for operations against Iran. Its sources said no such request had been made and no talks were under way on parliamentary authorisation for base use. Ankara wants to avoid being drawn into the war, according to President Erdogan.",
+        "date": "2026-03-13 (Erdogan quote); base-request denial dated March 2026 (day not confirmed)",
+        "source": "https://www.aljazeera.com/news/2026/3/18/turkiye-says-nato-bringing-in-more-defences-after-missile-interceptions",
+        "attribution": "Turkish foreign ministry (sources and statement as reported in search results); President Recep Tayyip Erdogan"
+      },
+      "militaryInvolvement": {
+        "text": "Turkey's defence ministry says NATO air defences shot down a ballistic missile from Iran over Turkish airspace on 13 March 2026, with a second missile entering Turkish airspace. Turkey says Iran's denials do not match the evidence.",
+        "date": "2026-03-13",
+        "source": "https://app.al-monitor.com/originals/2026/03/turkey-confirms-third-ballistic-missile-iran-shot-down",
+        "attribution": "Turkish defence ministry, as reported by Al-Monitor; foreign minister Hakan Fidan on Iran's denials"
+      },
+      "basingAccess": {
+        "text": "Incirlik Air Base (Adana) is a NATO facility where US troops are present; NATO sent another Patriot unit there, announced by the Turkish defence ministry on 18 March 2026. US troops are also reported to man an early-warning radar at Kurecik (Malatya). Turkey's foreign ministry has not been found to state any position on allied airspace access.",
+        "date": "2026-03-13 (Incirlik sirens); 2026-03-18 (Patriot announcement)",
+        "source": "https://www.aljazeera.com/news/2026/3/18/turkiye-says-nato-bringing-in-more-defences-after-missile-interceptions",
+        "attribution": "Turkish defence ministry (Patriot announcement, as reported by Al Jazeera); Al Arabiya reporting on Incirlik with US troops present (https://english.alarabiya.net/News/middle-east/2026/03/13/sirens-heard-at-turkey-s-incirlik-air-base-key-nato-facility-with-us-troops-present); Kurecik radar per a search summary (not opened)"
+      },
+      "diplomacy": {
+        "text": "Foreign Minister Hakan Fidan attended the NATO foreign ministers' meeting in Brussels. No Turkish statement from the listing ties this to the Iran war.",
+        "date": "2026-12-02",
+        "source": "https://www.mfa.gov.tr/sayin-bakanimizin-nato-disisleri-bakanlari-toplantisi-na-katilimi-2-aralik-2026-bruksel.en.mfa",
+        "attribution": "Turkish Ministry of Foreign Affairs press listing"
+      },
+      "latestStatement": {
+        "text": "Turkish foreign ministry press release No. 240 concerns Fidan's visit to Iraq on 7-8 December 2026. It has no war content in the listing read.",
+        "date": "2026-12-07",
+        "source": "https://www.mfa.gov.tr/no_-240_-sayin-bakanimizin-irak-i-ziyareti-hk.en.mfa",
+        "attribution": "Turkish Ministry of Foreign Affairs"
+      }
+    },
+    "notFound": ["statedPosition dated and sourced to an official Turkish MFA page (the base-request denial is from a search summary; the primary page was not opened)", "militaryInvolvement after March 2026 (none found)", "Turkish government statement on Kurecik radar (not found)", "war-related statement in the MFA listing for December 2026 (none)"],
+    "notes": "The MFA site (English) and the AA homepage were read via Firecrawl; WebFetch failed on both (host not resolvable). The MFA listing read shows no war statement from December 2026; the latestStatement is therefore a routine release, flagged as not war-related. Search results for March 2026 give conflicting incident counts; the count is not used. AA homepage (7 Dec 2026) had no basing item; it did carry a headline quoting a CIA chief on the IRGC, which is not a Turkish statement and is not used."
+  },
+  {
+    "party": "Egypt",
+    "outletsTried": [
+      {"url": "https://www.sis.gov.eg/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.sis.gov.eg", "result": "failed", "tool": "webfetch"},
+      {"url": "https://english.ahram.org.eg/News/572685.aspx", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.thenationalnews.com/news/mena/2026/03/18/gulf-arab-states-have-not-sought-cairos-help-to-fend-off-iranian-attacks-egyptian-minister-says/", "result": "ok", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Egypt's foreign ministry condemned the Iranian missile and drone attacks on the UAE, Qatar, Kuwait, Bahrain, Jordan and Oman as a blatant violation of sovereignty, and called for an immediate halt to escalation and a revival of US-Iran talks.",
+        "date": "2026-07-12",
+        "source": "https://english.ahram.org.eg/News/572685.aspx",
+        "attribution": "Egypt Ministry of Foreign Affairs, as reported by Ahram Online"
+      },
+      "militaryInvolvement": {
+        "text": "Egypt's foreign minister says Arab states have not asked Cairo to intervene militarily to help them fend off Iranian attacks.",
+        "date": "2026-03-18",
+        "source": "https://www.thenationalnews.com/news/mena/2026/03/18/gulf-arab-states-have-not-sought-cairos-help-to-fend-off-iranian-attacks-egyptian-minister-says/",
+        "attribution": "Egyptian minister (Foreign Minister Badr Abdelatty, per search summary), as reported by The National"
+      },
+      "basingAccess": null,
+      "diplomacy": {
+        "text": "Egypt's foreign minister held separate calls with Qatar's prime minister and foreign minister and with Oman's foreign minister on 11 July 2026 about containing the escalation and reviving US-Iran negotiations, including a call on Strait of Hormuz navigation.",
+        "date": "2026-07-11",
+        "source": "https://english.ahram.org.eg/News/572685.aspx",
+        "attribution": "Egypt Ministry of Foreign Affairs, as reported by Ahram Online"
+      },
+      "latestStatement": {
+        "text": "Egypt's foreign minister stresses that there are no military solutions to regional conflicts, in calls with US and Greek officials. The headline was read in the Ahram listing; the body was not opened.",
+        "date": "2026-12-07",
+        "source": "https://english.ahram.org.eg/News/585315.aspx",
+        "attribution": "Egypt Ministry of Foreign Affairs (Ahram Online headline)"
+      }
+    },
+    "notFound": ["basingAccess (no foreign base or force presence in Egypt found; no government statement on foreign use of airspace or Suez found)", "Egyptian government statement on Suez Canal or airspace use for military flights (not found)"],
+    "notes": "SIS homepage read via Firecrawl; it showed the Egyptian PM's speech at the Amman humanitarian-law conference (not war status) and nothing on the Iran war. Ahram's 'Egypt affirms airspace and airports safe, operational' item appeared in search results, undated and about civil aviation, so it is not used as a basing statement. Egypt's MFA statement of 12 July is the strongest on-record item found."
+  }
+]
