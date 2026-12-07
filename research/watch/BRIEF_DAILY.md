@@ -25,6 +25,12 @@ Today = the run date in America/Phoenix. Include every "daily" party; include "e
 - Per party fill five fields (each {text, date, source, attribution} or null): statedPosition, militaryInvolvement, basingAccess,
   diplomacy, latestStatement. For a daily run, latestStatement and anything new since yesterday matter most; carry nothing forward.
 
+
+## Monitors (daily): ISW and UKMTO
+`monitors` in PARTIES.json are organisations that publish assessments or incident reports, not parties. For each, record up to 5 newest
+items as {title or summary, date, url, attribution "ISW assesses..." / "UKMTO reports..."} under a top-level "monitors" array in the
+daily file, with "monitorsTotal" and "monitorsRead". They are that organisation's own assessments, never ours; do not grade them.
+
 ## Output
 Write `research/daily/YYYY-MM-DD.json` (date in America/Phoenix):
 { "date":"", "generatedAt":"<UTC ISO>", "theater":"iran-war", "partiesTotal":N, "partiesRead":M, "firecrawlPages":K,

@@ -188,6 +188,10 @@
     {
      "url": "https://www.radio.gov.pk/",
      "via": "webfetch"
+    },
+    {
+     "url": "https://www.dawn.com/feeds/home",
+     "via": "webfetch"
     }
    ]
   },
@@ -311,6 +315,32 @@
      "via": "websearch"
     }
    ]
+  }
+ ],
+ "monitors": [
+  {
+   "name": "ISW (Institute for the Study of War)",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://understandingwar.org/",
+     "via": "webfetch"
+    }
+   ],
+   "record": "newest 3 assessments or updates on Iran and the region: title, date, URL; attribute as 'ISW assesses...'"
+  },
+  {
+   "name": "UKMTO (UK Maritime Trade Operations)",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.ukmto.org/recent-incidents",
+     "via": "webfetch"
+    }
+   ],
+   "record": "incidents dated within the last 3 days: date, position, description, UKMTO reference; attribute as 'UKMTO reports...'"
   }
  ]
 }
