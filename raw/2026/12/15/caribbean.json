@@ -1,129 +1,264 @@
 [
  {
+  "when": "2026-12-16T04:49:01+00:00",
+  "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+  "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+  "summary": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
+  "source": "Al Jazeera",
+  "origin": "intl-broadcaster (Qatar)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-16T03:48:34+00:00",
+  "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+  "link": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
+  "summary": "Suspect involved in Venezuelan leader's abduction accused of using insider knowledge to win $400,000.",
+  "source": "Al Jazeera",
+  "origin": "intl-broadcaster (Qatar)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-16T02:31:28+00:00",
+  "title": "Bomberos heridos en incendio de La Habana Vieja siguen ingresados en el CIMEQ, hospital de referencia de la cúpula del régimen cubano",
+  "link": "https://www.cibercuba.com/noticias/2026-12-16-u1-e199894-s27061-nid348292-bomberos-heridos-incendio-habana-vieja-siguen",
+  "summary": "",
+  "source": "CiberCuba",
+  "origin": "cuba-independent-exile (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-16T02:28:49+00:00",
+  "title": "Trump celebra indulto de presos políticos en Venezuela: «Nadie pensaba que eso fuera posible»",
+  "link": "https://www.cibercuba.com/noticias/2026-12-16-u1-e199291-s27061-nid348280-trump-celebra-indulto-presos-politicos-venezuela",
+  "summary": "",
+  "source": "CiberCuba",
+  "origin": "cuba-independent-exile (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-16T01:31:26+00:00",
+  "title": "Trump y los indultos en Venezuela: “Nadie pensaba que fuese posible”",
+  "link": "https://efectococuyo.com/internacionales/trump-indultos-nadie-pensaba-fuese-posible/",
+  "summary": "El mandatario estadounidense declaró en la rueda de prensa de clausura de la cumbre del G20, en Miami.",
+  "source": "Efecto Cocuyo",
+  "origin": "venezuela-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-16T00:27:47+00:00",
+  "title": "El régimen cubano anuncia la excarcelación de 709 presos",
+  "link": "https://www.14ymedio.com/cuba/regimen-cubano-anuncia-excarcelacion-709_1_1134551.html",
+  "summary": "El indulto se lleva a cabo “sobre la base de los procedimientos de indulgencia previstos en nuestra legislación”",
+  "source": "14ymedio",
+  "origin": "cuba-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-16T00:27:20+00:00",
+  "title": "Trump sobre indulto a presos políticos en Venezuela: «Nadie pensaba que eso fuera posible»",
+  "link": "https://elpitazo.net/politica/trump-sobre-indulto-a-presos-politicos-en-venezuela-nadie-pensaba-que-eso-fuera-posible/",
+  "summary": "El presidente de Estados Unidos, Donald Trump, aseguró este martes 15 de diciembre que los indultos otorgados por la encargada de la administración de Venezuela, Delcy Rodríguez, sería para liberar a todos los presos políticos. «Me...",
+  "source": "El Pitazo",
+  "origin": "venezuela-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T23:57:41+00:00",
+  "title": "Claves | Indultos a militares: estas son las 5 causas que involucraron a la Fuerza Armada",
+  "link": "https://elpitazo.net/politica/claves-indultos-a-militares-estas-son-las-5-causas-que-involucraron-a-la-fuerza-armada/",
+  "summary": "Caracas.- Los militares son uno de los principales beneficiados del indulto anunciado este lunes 14 de diciembre por Delcy Rodríguez, muchos de ellos fueron acusados de participar en operaciones que supuestamente pretendían derrocar a...",
+  "source": "El Pitazo",
+  "origin": "venezuela-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T23:24:51+00:00",
+  "title": "Qué pasa cuándo un preso político recibe un indulto: así lo explican las ONG",
+  "link": "https://elpitazo.net/politica/que-pasa-cuando-un-preso-politico-recibe-un-indulto-asi-lo-explican-las-ong/",
+  "summary": "Acceso a la Justicia y Justicia, Encuentro y Perdón exigen transparencia, publicación de lista y se explique si van a ser de verdad todos indultados La entrada Qué pasa cuándo un preso político recibe un indulto: así lo explican las ONG...",
+  "source": "El Pitazo",
+  "origin": "venezuela-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T22:28:11+00:00",
+  "title": "Amnistía Internacional exige al Estado venezolano permitir verificar las excarcelaciones por indultos",
+  "link": "https://elpitazo.net/politica/amnistia-internacional-exige-al-estado-venezolano-permitir-verificar-las-excarcelaciones-por-indultos/",
+  "summary": "Caracas.- La organización Amnistía Internacional exigió este martes 15 de diciembre al Estado venezolano permitir la verificación de las excarcelaciones por medio del indulto presidencial y pidió la «liberación inmediata y plena» de todas...",
+  "source": "El Pitazo",
+  "origin": "venezuela-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T21:58:33+00:00",
+  "title": "Lavrov says he discussed Cuba with Rubio on G20 summit sidelines",
+  "link": "https://tass.com/politics/2235839",
+  "summary": "Sergey Lavrov went on to say that he reminded Marco Rubio of a document adopted in Shenzhen by Vladimir Putin, Donald Trump and Xi Jinping, which contained \"a call for free access for all countries to energy resources\"",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "caribbean",
+  "also": [
+   "east-asia",
+   "russia-ukraine"
+  ]
+ },
+ {
+  "when": "2026-12-15T21:52:39+00:00",
+  "title": "Jorge Rodríguez sobre indultos: Vamos a perdonar y los perdonamos, pero deben comprometerse a no repetir",
+  "link": "https://efectococuyo.com/politica/jorge-rodriguez-indultos-perdonar-comprometerse-a-no-repetir/",
+  "summary": "Jefe de la AN fustigó a Alberto Núñez Feijóo y a Cayetana Álvarez de Toledo por presionar con el levantamiento de sanciones a cambio de liberaciones de presos políticos",
+  "source": "Efecto Cocuyo",
+  "origin": "venezuela-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T21:00:16+00:00",
+  "title": "Muere padre del ex preso político Alberto Salazar Cabañas pocas horas después de su indulto",
+  "link": "https://efectococuyo.com/la-humanidad/muere-padre-del-ex-preso-politico-alberto-salazar-cabanas-pocas-horas-despues-de-su-indulto/",
+  "summary": "No alcanzó a hablar con él ni a reencontrarse tras ocho años de cárcel y separación",
+  "source": "Efecto Cocuyo",
+  "origin": "venezuela-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T20:30:19+00:00",
+  "title": "Delcy Rodríguez cita a embajador de la UE en Venezuela para exigir levantamiento de sanciones",
+  "link": "https://elpitazo.net/politica/delcy-rodriguez-cita-a-embajador-de-la-ue-en-venezuela-para-exigir-levantamiento-de-sanciones/",
+  "summary": "Caracas.- La encargada de la administración de Venezuela, Delcy Rodríguez, ordenó este martes 15 de diciembre citar al embajador de la Unión Europea (UE), Gilles Bertrand, para pedir que se retire las sanciones del bloque en su contra y...",
+  "source": "El Pitazo",
+  "origin": "venezuela-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T20:14:15+00:00",
+  "title": "La Ofac autoriza inversiones de EE UU para reactivar los proyectos mineros de Antilles Gold en Cuba",
+  "link": "https://www.14ymedio.com/cuba/ofac-autoriza-antilles-negociar-con-estadounidenses_1_1134542.html",
+  "summary": "El grupo GEM prevé aportar 18 millones de dólares por el 25% de la filial australiana en Minera La Victoria, pese a las sanciones de Washington",
+  "source": "14ymedio",
+  "origin": "cuba-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T19:15:52+00:00",
+  "title": "España y Portugal, las puertas de entrada de un \"tsunami de cocaína\" en Europa",
+  "link": "https://www.14ymedio.com/internacional/espana-portugal-entrada-tsunami-cocaina-europa_1_1134540.html",
+  "summary": "El Centro de Análisis y Operaciones Marítimas contra el Narcotráfico (Maoc-N) alerta de una crisis de seguridad y del Estado de derecho en el continente",
+  "source": "14ymedio",
+  "origin": "cuba-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T19:04:00+00:00",
+  "title": "Lavrov says Rubio assured him US has no plans of power change in Cuba",
+  "link": "https://tass.com/politics/2235721",
+  "summary": "The Russian top diplomat quoted Rubio as replying that Washington wants \"to work politically and diplomatically\" with Havana",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "caribbean",
+  "also": [
+   "russia-ukraine"
+  ]
+ },
+ {
+  "when": "2026-12-15T17:32:27+00:00",
+  "title": "UN decries Haiti raids that killed nearly 300 people",
+  "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+  "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+  "source": "BBC World",
+  "origin": "intl-broadcaster (UK)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T17:32:13+00:00",
+  "title": "Cuba ha perdido desde principios de año el 80% de sus gallinas",
+  "link": "https://www.14ymedio.com/economia/cuba-perdido-80-porciento-gallinas_1_1134531.html",
+  "summary": "El ‘New York Times’ se deja seducir por la propaganda del régimen sobre el embargo El diario retrata al dueño de la única casa de cambio privada autorizada, con sus joyas doradas y su lujoso Mercedes",
+  "source": "14ymedio",
+  "origin": "cuba-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T16:22:11+00:00",
+  "title": "Colombia busca trasladar varios hipopótamos de Escobar a zoológicos de Ecuador y Venezuela",
+  "link": "https://www.14ymedio.com/internacional/colombia-busca-trasladar-hipopotamos-escobar-zoologicos-ecuador-venezuela_1_1134528.html",
+  "summary": "Un ataque con drones deja al menos 52 heridos, en su mayoría jóvenes, durante unas fiestas en el Cauca",
+  "source": "14ymedio",
+  "origin": "cuba-independent (es)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T13:59:12+00:00",
+  "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+  "link": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+  "summary": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal...",
+  "source": "The Guardian World",
+  "origin": "europe (UK press)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T13:52:00+00:00",
+  "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+  "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+  "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. Delcy Rodríguez had...",
+  "source": "The Guardian World",
+  "origin": "europe (UK press)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T12:00:00+00:00",
+  "title": "Cuba facing its ‘most difficult year’ in decades",
+  "link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+  "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
+  "source": "UN News",
+  "origin": "ngo-igo",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T11:21:45+00:00",
+  "title": "Venezuela pardons more than 1,000 people detained over political protests",
+  "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+  "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+  "source": "BBC World",
+  "origin": "intl-broadcaster (UK)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
+  "when": "2026-12-15T11:00:07+00:00",
+  "title": "The killings began in Guatemala’s rural areas. Now the whole country is paying for ignoring them",
+  "link": "https://www.theguardian.com/global-development/2026/dec/15/the-killings-began-in-guatemalas-rural-areas-now-the-whole-country-is-paying-for-ignoring-them",
+  "summary": "Ahead of June’s polls, environmentalists and Indigenous communities say years of warnings are coming true amid assassinations, narco-violence and a broken legal system Marco Zuleta was a firefighter and forest ranger who led tree-planting...",
+  "source": "The Guardian Americas",
+  "origin": "europe (UK press)",
+  "theater": "caribbean",
+  "also": []
+ },
+ {
   "when": "2026-12-15T08:58:13+00:00",
-  "title": "Un centenar de presos políticos en libertad tras el anuncio del \"mayor indulto\" en Venezuela",
+  "title": "Más de 180 presos políticos en libertad tras el anuncio del \"mayor indulto\" en Venezuela",
   "link": "https://www.14ymedio.com/internacional/centenar-presos-politicos-libertad-anuncio_1_1134514.html",
-  "summary": "Delcy Rodríguez indulta a más de 1.000 personas \"vinculadas al conflicto político\"",
-  "source": "14ymedio",
-  "origin": "cuba-independent (es)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-15T07:29:30+00:00",
-  "title": "Venezuelan political prisoners freed after mass pardon",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
-  "summary": "There have been emotional reunions in Venezuela after the government freed hundreds of political detainees.",
-  "source": "Al Jazeera",
-  "origin": "intl-broadcaster (Qatar)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-15T06:15:15+00:00",
-  "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-  "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
-  "summary": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.",
-  "source": "Al Jazeera",
-  "origin": "intl-broadcaster (Qatar)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-15T04:33:19+00:00",
-  "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
-  "link": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
-  "summary": "De la Espriella fulfils a campaign promise to cut ties with Cuba and Nicaragua as he expels their diplomats.",
-  "source": "Al Jazeera",
-  "origin": "intl-broadcaster (Qatar)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-15T02:45:47+00:00",
-  "title": "Marco Rubio celebra «liberación de todos los presos políticos en Venezuela»",
-  "link": "https://elpitazo.net/politica/marco-rubio-celebra-liberacion-de-todos-los-presos-politicos-en-venezuela/",
-  "summary": "El funcionario estadounidense dijo que \"en vísperas de la Navidad, este es un paso importante hacia una paz duradera y la reconciliación de todos los venezolanos\" La entrada Marco Rubio celebra «liberación de todos los presos políticos en...",
-  "source": "El Pitazo",
-  "origin": "venezuela-independent (es)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-15T02:29:23+00:00",
-  "title": "Colombia rompe formalmente relaciones diplomáticas con Cuba y Nicaragua",
-  "link": "https://www.14ymedio.com/internacional/colombia-rompe-formalmente-relaciones-diplomaticas_1_1134512.html",
-  "summary": "En el caso del régimen de La Habana, mencionó las detenciones arbitrarias, la persecución de opositores, periodistas y defensores de derechos humanos, así como el exilio forzado",
-  "source": "14ymedio",
-  "origin": "cuba-independent (es)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-15T01:53:04+00:00",
-  "title": "Josnars Baduel está en libertad: «la peor tortura fue ver morir a mi padre»",
-  "link": "https://elpitazo.net/politica/josnars-baduel-esta-en-libertad-tras-mas-de-seis-anos-detenido/",
-  "summary": "El preso político Josnars Adolfo Baduel quedó en libertad durante la noche de este lunes 14 de diciembre, luego de permanecer más de seis años preso. La información fue confirmada por su hermana, la defensora de derechos humanos y...",
-  "source": "El Pitazo",
-  "origin": "venezuela-independent (es)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-15T01:18:45+00:00",
-  "title": "Estos son algunos de los presos políticos liberados este 14 de diciembre",
-  "link": "https://elpitazo.net/politica/estos-son-algunos-de-los-presos-politicos-liberados-este-14-de-diciembre/",
-  "summary": "Perkins Rocha, César Omaña, Richard Alemán Castellanos, Igbert Marín Chaparro y el capitán Juan Carlos Caguaripano son algunos de ellos La entrada Estos son algunos de los presos políticos liberados este 14 de diciembre se publicó primero...",
-  "source": "El Pitazo",
-  "origin": "venezuela-independent (es)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-15T01:10:54+00:00",
-  "title": "Oposición exige que decreto de indultos garantice la libertad plena de todos los presos políticos",
-  "link": "https://elpitazo.net/politica/oposicion-exige-que-decreto-de-indultos-garantice-la-libertad-plena-de-todos-los-presos-politicos/",
-  "summary": "Caracas.- Dirigentes de la oposición venezolana reaccionaron este lunes 14 de diciembre al anuncio de indultos realizado por Delcy Rodríguez. Edmundo González Urrutia, Delsa Solórzano y Dinorah Figuera coincidieron en exigir que la medida...",
-  "source": "El Pitazo",
-  "origin": "venezuela-independent (es)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-15T00:14:07+00:00",
-  "title": "Provea tras indultos anunciados por Delcy Rodríguez: la libertad es un derecho, no un regalo",
-  "link": "https://elpitazo.net/politica/provea-tras-indultos-anunciados-por-delcy-rodriguez-la-libertad-es-un-derecho-no-un-regalo/",
-  "summary": "Oscar Murillo, coordinador general de la ONG, dijo que se debe conceder de inmediato la libertad a los beneficiarios de estos indultos otorgados por el régimen chavista La entrada Provea tras indultos anunciados por Delcy Rodríguez: la...",
-  "source": "El Pitazo",
-  "origin": "venezuela-independent (es)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-14T19:09:27+00:00",
-  "title": "Golpean al preso político Yosvany Rosell García por órdenes de la Seguridad del Estado, denuncia su esposa",
-  "link": "https://www.14ymedio.com/cuba/golpean-preso-politico-yosvany-rosell_1_1134508.html",
-  "summary": "Las autoridades penitenciarias atribuyen la agresión a un conflicto entre presos y amenazan con abrir una nueva causa penal contra el manifestante del 11J",
-  "source": "14ymedio",
-  "origin": "cuba-independent (es)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-14T16:12:39+00:00",
-  "title": "Piden a los líderes del G20 que exijan la liberación de los presos políticos en Cuba",
-  "link": "https://www.14ymedio.com/cuba/piden-lideres-g20-exijan-liberacion_1_1134497.html",
-  "summary": "El Movimiento Democracia y el Movimiento Opositores por una Nueva República reclaman también internet libre para la Isla y el respaldo internacional a una transición democrática",
-  "source": "14ymedio",
-  "origin": "cuba-independent (es)",
-  "theater": "caribbean",
-  "also": []
- },
- {
-  "when": "2026-12-14T13:38:57+00:00",
-  "title": "Silvio Rodríguez descubre que Cuba “ya no es un país libre”",
-  "link": "https://www.14ymedio.com/cuba/silvio-rodriguez-descubre-cuba-no_1_1134490.html",
-  "summary": "El cantautor denuncia el \"trabajo de exterminio\" de EE UU y el \"bloqueo interno\" impuesto por el modelo soviético en las altas esferas del régimen, pero exculpa a Fidel Castro",
+  "summary": "La ONG Foro Penal confirma la excarcelación del cubano Alejandro Pruna Rodríguez, mientras la OEA, Human Right Watch y Amnistía Internacional celebran la medida y piden más",
   "source": "14ymedio",
   "origin": "cuba-independent (es)",
   "theater": "caribbean",

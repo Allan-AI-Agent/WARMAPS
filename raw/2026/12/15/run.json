@@ -1,21 +1,21 @@
 {
- "run_utc": "2026-12-15T10:47:57+00:00",
- "run_mst": "2026-12-15 03:47",
+ "run_utc": "2026-12-16T06:33:07+00:00",
+ "run_mst": "2026-12-15 23:33",
  "war_day": 291,
  "window_hours": 24,
  "counts": {
-  "iran-war": 63,
-  "russia-ukraine": 116,
-  "east-asia": 46,
-  "caribbean": 13,
-  "global": 48
+  "iran-war": 45,
+  "russia-ukraine": 158,
+  "east-asia": 45,
+  "caribbean": 26,
+  "global": 54
  },
  "stats": {
-  "entries": 1489,
+  "entries": 1611,
   "undated": 0,
-  "old": 846,
-  "notconflict": 347,
-  "dupes": 10
+  "old": 867,
+  "notconflict": 403,
+  "dupes": 13
  },
  "feeds": [
   {
@@ -26,17 +26,17 @@
   {
    "source": "BBC World",
    "origin": "intl-broadcaster (UK)",
-   "status": "ok (24 entries)"
+   "status": "ok (31 entries)"
   },
   {
    "source": "BBC Middle East",
    "origin": "intl-broadcaster (UK)",
-   "status": "ok (27 entries)"
+   "status": "ok (28 entries)"
   },
   {
    "source": "BBC Europe",
    "origin": "intl-broadcaster (UK)",
-   "status": "ok (24 entries)"
+   "status": "ok (27 entries)"
   },
   {
    "source": "BBC Asia",
@@ -121,7 +121,7 @@
   {
    "source": "Dawn (Pakistan)",
    "origin": "pakistan",
-   "status": "ok (28 entries)"
+   "status": "ok (26 entries)"
   },
   {
    "source": "Kyiv Independent",
@@ -141,7 +141,7 @@
   {
    "source": "TASS",
    "origin": "russia-state",
-   "status": "SKIPPED (robots-unreachable:TimeoutError)"
+   "status": "ok (100 entries)"
   },
   {
    "source": "Meduza",
@@ -156,7 +156,7 @@
   {
    "source": "Yonhap",
    "origin": "south-korea (state-funded wire)",
-   "status": "ok (95 entries)"
+   "status": "ok (102 entries)"
   },
   {
    "source": "NK News",
@@ -171,7 +171,7 @@
   {
    "source": "Taipei Times",
    "origin": "taiwan-independent",
-   "status": "ok (53 entries)"
+   "status": "ok (47 entries)"
   },
   {
    "source": "SCMP",
@@ -191,12 +191,12 @@
   {
    "source": "14ymedio",
    "origin": "cuba-independent (es)",
-   "status": "ok (133 entries)"
+   "status": "ok (135 entries)"
   },
   {
    "source": "Efecto Cocuyo",
    "origin": "venezuela-independent (es)",
-   "status": "SKIPPED (robots-403)"
+   "status": "ok (10 entries)"
   },
   {
    "source": "El Pitazo",
