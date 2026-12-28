@@ -1,0 +1,995 @@
+[
+ {
+  "when": "2026-12-28T23:00:00+00:00",
+  "title": "Ukraine War News Today - Top Stories and Breaking Updates from Kyiv Post",
+  "link": "https://www.kyivpost.com/thread/94127",
+  "summary": "Stay informed with the most important Ukraine breaking news today. This page compiles the top headlines and critical updates from across Ukraine, offering a real-time snapshot of key developments. Whether it’s military updates, political...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T22:37:00+00:00",
+  "title": "Russia testing new youth policy methods in occupied Zaporizhzhia region",
+  "link": "https://www.ukrinform.net/rubric-society/4199477-russia-testing-new-youth-policy-methods-in-occupied-zaporizhzhia-region.html",
+  "summary": "Russia has recruited more than 20,000 residents of the temporarily occupied areas of the Zaporizhzhia region into Putin’s Movement of the First youth organization.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T22:01:56+00:00",
+  "title": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says",
+  "link": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/",
+  "summary": "According to Ukraine's military, Russia may be attempting to threaten and coerce detained civilians in an effort to cover up the humanitarian crisis caused by the Russian occupation of the narrow Black Sea peninsula.",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T21:41:12+00:00",
+  "title": "Russian Drone Hits Shelter Entrance in Shostka as Strikes Kill 3",
+  "link": "https://www.kyivpost.com/post/94126",
+  "summary": "Russian drone strikes on Shostka in Ukraine’s Sumy region killed three civilians on Monday, Dec. 28, regional head Oleh Hryhorov said. One drone hit directly in front of a shelter entrance at a civilian infrastructure site, killing a...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T21:33:00+00:00",
+  "title": "Russia attacks Vinnytsia, damaging railway infrastructure and civilian business premises",
+  "link": "https://www.ukrinform.net/rubric-ato/4199758-russia-attacks-vinnytsia-damageing-railway-infrastructure-and-civilian-business-premises.html",
+  "summary": "A series of explosions rocked Vinnytsia, damaging railway infrastructure and the premises of a civilian enterprise, Mayor Serhii Morhunov said.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T21:25:04+00:00",
+  "title": "War update: 156 clashes along front line, nearly 40 on Pokrovsk axis",
+  "link": "https://www.ukrinform.net/rubric-ato/4199756-war-update-156-clashes-along-front-line-nearly-40-on-pokrovsk-axis.html",
+  "summary": "A total of 156 combat engagements were recorded along the front line, including 37 on the Pokrovsk axis, where Russian forces suffered nearly 80 casualties.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T20:49:20+00:00",
+  "title": "Death toll from Russian drone attacks on Shostka rises to three",
+  "link": "https://www.ukrinform.net/rubric-ato/4199753-death-toll-from-russian-drone-attacks-on-shostka-rises-to-three.html",
+  "summary": "Three people have been killed in Russian drone strikes at two locations in Shostka, Sumy region, on December 28.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T20:34:07+00:00",
+  "title": "Ukraine becomes 13th country worldwide and second in Europe with ballistic missile capabilities – Zelensky",
+  "link": "https://www.ukrinform.net/rubric-society/4199750-ukraine-becomes-13th-country-worldwide-and-second-in-europe-with-ballistic-missile-capabilities-zelensky.html",
+  "summary": "President Volodymyr Zelensky met with representatives of regional youth congresses to discuss technological development, IT startups, and defense technologies.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T20:18:20+00:00",
+  "title": "UN Security Council to hold emergency session on Cuba on December 29 — Russian mission",
+  "link": "https://tass.com/world/2242491",
+  "summary": "The meeting will take place at the request of Russia and China",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean",
+   "east-asia"
+  ]
+ },
+ {
+  "when": "2026-12-28T20:12:58+00:00",
+  "title": "3 killed after Russian drone strikes entrance to shelter in Shostka, officials say",
+  "link": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/",
+  "summary": "According to Sumy Oblast Governor Oleh Hryhorov, two civilians, a woman and a man, were killed in the strike. Hours later, the body of another man was recovered from under rubble at the site of the attack. The woman was 52, and the two...",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T20:04:00+00:00",
+  "title": "Kiev troops attacked Kherson Region’s Alyoshki over 1,200 times",
+  "link": "https://tass.com/emergencies/2242487",
+  "summary": "A total of six civilians were wounded as a result of these attacks over the past week",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T19:33:00+00:00",
+  "title": "Ukraine’s Defense Ministry analyzes how Russia exploited Christmas ceasefire",
+  "link": "https://www.ukrinform.net/rubric-ato/4199738-ukraines-defense-ministry-analyzes-how-russia-exploited-christmas-ceasefire.html",
+  "summary": "Russia spent ten days stockpiling missiles ahead of the ceasefire announced on the evening of December 23, preparing a massive attack on Ukraine’s energy infrastructure, Kyiv’s water supply, bridges across the Dnipro River, and the dam of...",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T19:21:00+00:00",
+  "title": "At least 3,459 Russian troops from Crimea-based units killed in Ukraine war",
+  "link": "https://www.ukrinform.net/rubric-ato/4199735-at-least-3459-russian-troops-from-crimeabased-units-killed-in-ukraine-war.html",
+  "summary": "At least 3,459 Russian service members from military units stationed in occupied Crimea have been killed since Russia launched its full-scale invasion of Ukraine. Of these, 1,606 are believed to have been Ukrainian citizens.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T19:17:30+00:00",
+  "title": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president",
+  "link": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/",
+  "summary": "Key developments on Dec. 28: Putin tells Finnish president Russian missile entered its airspace by mistake 700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says Ukraine strikes Russian aerospace plant in Smolensk,...",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T19:14:07+00:00",
+  "title": "Putin held meeting with standing Security Council members",
+  "link": "https://tass.com/politics/2242441",
+  "summary": "The head of state expressed confidence that Russia will win",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T19:12:29+00:00",
+  "title": "Finnish president describes call with Putin as serious, professional — newspaper",
+  "link": "https://tass.com/world/2242479",
+  "summary": "Finnish Foreign Minister Elina Valtonen and Border Guard Chief Markku Hassinen also sat in on the call",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T19:10:00+00:00",
+  "title": "Zelensky announces further measures to bolster Zaporizhzhia’s defense",
+  "link": "https://www.ukrinform.net/rubric-ato/4199734-zelensky-announces-further-measures-to-bolster-zaporizhzhias-defense.html",
+  "summary": "Ukraine has already taken additional steps to bolster Zaporizhzhia’s defenses, with further decisions and measures to come, President Volodymyr Zelensky has said.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T19:09:12+00:00",
+  "title": "European leaders condemn US attack on Cuba, Ukraine highlights Havana's support for Russia",
+  "link": "https://kyivindependent.com/european-leaders-condemn-us-attack-on-cuba-ukraine-highlights-havanas-support-for-russia/",
+  "summary": "European leaders condemned the U.S. military attack on Cuba on Dec. 28, with several questioning its legality under international law. Ukraine, however, refrained from directly criticizing Washington, instead highlighting Havana's support...",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2026-12-28T18:59:00+00:00",
+  "title": "Russian attacks kill two, injure five in Dnipropetrovsk region",
+  "link": "https://www.ukrinform.net/rubric-ato/4199707-russian-attacks-kill-two-injure-five-in-dnipropetrovsk-region.html",
+  "summary": "Russian forces attacked the Dnipropetrovsk region with artillery, drones, aerial bombs and FPV drones, killing two people and injuring five others.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T18:59:00+00:00",
+  "title": "Zelensky: air defense interceptor deliveries delayed, particularly NASAMS missile shipment",
+  "link": "https://www.ukrinform.net/rubric-polytics/4199731-zelensky-air-defense-interceptor-deliveries-delayed-particularly-nasams-missile-shipment.html",
+  "summary": "Ukraine has evidence of delays in the delivery of air defense interceptors, particularly a large package of NASAMS missiles that had been promised and approved for Ukraine, President Volodymyr Zelensky has said.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T18:56:27+00:00",
+  "title": "Analysis: The year Russia's war hit a dead end on the battlefield",
+  "link": "https://kyivindependent.com/analysis-the-year-russias-war-hit-a-dead-end-on-the-battlefield/",
+  "summary": "Over the fifth year of Russia's full-scale war against Ukraine, amid worsening relations with the U.S. and bubbling domestic issues, the battlefield has been a relatively bright spot for Kyiv in 2026 The clearest objective indicator of...",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T18:53:51+00:00",
+  "title": "Ukraine Strikes Pantsir-S2 Near Adler, Drone Port in Occupied Donetsk",
+  "link": "https://www.kyivpost.com/post/94122",
+  "summary": "Ukraine’s Defense Forces struck a Russian Pantsir-S2 air defense system near Adler in Russia’s Krasnodar region, a drone port in the occupied city of Donetsk and a concentration of Russian military personnel near Rublene in the occupied...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T18:53:02+00:00",
+  "title": "Filmmaker Nikita Mikhalkov told Putin that Russia’s army deserves a saint of its own, just like the navy. A day later, the church canonized 18th-century general Alexander Suvorov.",
+  "link": "https://meduza.io/en/feature/2026/12/28/filmmaker-nikita-mikhalkov-told-putin-that-russia-s-army-deserves-a-saint-of-its-own-just-like-the-navy-a-day-later-the-church-canonized-18th-century-general-alexander-suvorov",
+  "summary": "The Russian Orthodox Church has canonized military commander Alexander Suvorov as one of the Righteous for veneration throughout the church, according to the Moscow Patriarchate’s website.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T18:40:00+00:00",
+  "title": "Ukraine strikes Russian Pantsir-S2 system near Adler, drone hub in Donetsk",
+  "link": "https://www.ukrinform.net/rubric-ato/4199704-ukraine-strikes-russian-pantsirs2-system-near-adler-drone-hub-in-donetsk.html",
+  "summary": "Ukraine's Defense Forces struck several key Russian military targets overnight on December 28 in Russia's Krasnodar Krai and in temporarily occupied parts of the Donetsk and Kharkiv regions.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T18:20:00+00:00",
+  "title": "Russia uses Christmas ceasefire to forcibly remove over 30 Ukrainians from Kinburn Spit",
+  "link": "https://www.ukrinform.net/rubric-ato/4199701-russia-uses-christmas-ceasefire-to-forcefully-remove-over-30-ukrainians-from-kinburn-spit.html",
+  "summary": "Russian forces have forcibly removed more than 30 Ukrainian citizens from the temporarily occupied Kinburn Spit.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T18:15:48+00:00",
+  "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+  "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+  "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+  "source": "Al Jazeera",
+  "origin": "intl-broadcaster (Qatar)",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T18:07:09+00:00",
+  "title": "The Wall Street Journal analyzed 43 explosions and fires in Europe that officials link to Russia. More than a third happened in the same 90-minute window before dawn.",
+  "link": "https://meduza.io/en/feature/2026/12/28/the-wall-street-journal-analyzed-43-explosions-and-fires-in-europe-that-officials-link-to-russia-more-than-a-third-happened-in-the-same-90-minute-window-before-dawn",
+  "summary": "A third of the explosions and arson attacks in Europe in which Russia is suspected of involvement took place between about 3 and 4:30 a.m., The Wall Street Journal reported, citing its own analysis.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T18:03:55+00:00",
+  "title": "Downing Kh-101 over Finland by Russian military would have had worse consequences — Putin",
+  "link": "https://tass.com/politics/2242457",
+  "summary": "The Russian president emphasized that there was an attempt to take down the missile over the Russian territory, but military specialists did not have enough time for any effective action to destroy it",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T18:00:00+00:00",
+  "title": "Germany approves record arms exports in 2026, with Ukraine as top recipient",
+  "link": "https://www.ukrinform.net/rubric-defense/4199694-germany-approves-record-arms-exports-in-2026-with-ukraine-as-top-recipient.html",
+  "summary": "The German government approved arms exports worth a record €20.7 billion in 2026, far exceeding the previous annual high.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T17:54:05+00:00",
+  "title": "Putin says he asked Stubb to tell Poland Russian drone was not headed there",
+  "link": "https://tass.com/politics/2242453",
+  "summary": "The unmanned aerial vehicle in question could not have been flying toward Poland, as its target was located 135 kilometers away from the border, the Russian president noted",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T17:44:01+00:00",
+  "title": "700 Ukrainian POWs to Return Home on Dec. 30 as Swap Lists Agreed",
+  "link": "https://www.kyivpost.com/post/94121",
+  "summary": "Ukraine and Russia will carry out another prisoner of war (POW) exchange on Wednesday, Dec. 30, bringing 700 more Ukrainian nationals home ahead of the New Year. Ukrainian negotiator and Servant of the People faction head David Arakhamia...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T17:18:00+00:00",
+  "title": "Putin tells Stubb Russian missile entered Finnish airspace due to technical malfunction",
+  "link": "https://www.ukrinform.net/rubric-polytics/4199683-putin-tells-stubb-russian-missile-entered-finnish-airspace-due-to-technical-malfunction.html",
+  "summary": "Finnish President Alexander Stubb held a telephone conversation with Russian leader Vladimir Putin on Monday, December 28.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T17:16:22+00:00",
+  "title": "700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says",
+  "link": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/",
+  "summary": "\"Another 700 heroes will be able to spend New Year's at home,\" said Servant of the People party head David Arakhamia on Dec. 28.",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T17:13:22+00:00",
+  "title": "Russian Missile Entered Finland, Putin Says, Citing ‘Technical Malfunction’",
+  "link": "https://www.kyivpost.com/post/94119",
+  "summary": "Russian President Vladimir Putin admitted that the cruise missile shot down over Finland on Dec. 23 was Russian, attributing its flight into Finnish airspace to a technical fault, Finland’s presidential office announced on Monday, Dec....",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T16:58:00+00:00",
+  "title": "Four people killed in Russian strike on Kharkiv region",
+  "link": "https://www.ukrinform.net/rubric-ato/4199679-four-people-killed-in-russian-strike-on-kharkiv-region.html",
+  "summary": "Four people were killed in a Russian strike on the town of Barvinkove in the Kharkiv region on December 28.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T16:45:20+00:00",
+  "title": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+  "link": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/",
+  "summary": "Russian President Vladimir Putin acknowledged that a Russian missile entered Finnish airspace due to a technical malfunction during a phone call with Finnish President Alexander Stubb.",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T16:34:36+00:00",
+  "title": "Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland",
+  "link": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
+  "summary": "Finnish President Alexander Stubb said on Monday that Russian counterpart Vladimir Putin told him a Russian cruise missile downed over Finland last week had entered the Nordic country’s airspace due to a “technical malfunction”. Stubb...",
+  "source": "SCMP",
+  "origin": "hong-kong (Alibaba-owned)",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T16:21:00+00:00",
+  "title": "Ukraine-Russia POW swap set for December 30, 700 defenders to return home – Arakhamia",
+  "link": "https://www.ukrinform.net/rubric-society/4199667-ukrainerussia-pow-swap-set-for-december-30-700-defenders-to-return-home-arakhamia.html",
+  "summary": "A new prisoner exchange between Ukraine and Russia will take place on December 30, with another 700 Ukrainian Defense Forces service members set to return home.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T16:12:50+00:00",
+  "title": "In wartime Kyiv, used to sudden death, a road rage killing strikes a nerve",
+  "link": "https://kyivindependent.com/man-beaten-by-suv-driver-while-crossing-street-in-kyiv-dies-in-hospital-sparking-public-outcry/",
+  "summary": "According to the ongoing investigation, a verbal conflict broke out when 44-year-old Volodymyr Yereschenko was nearly hit by a car while crossing a road with his dogs. The SUV driver then struck Yereschenko six times in the head and torso.",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T16:09:55+00:00",
+  "title": "Home for Christmas: Inside Ukraine’s largest POW exchange",
+  "link": "https://kyivindependent.com/home-for-christmas-inside-ukraines-largest-pow-exchange/",
+  "summary": "The Kyiv Independent’s Asami Terajima witnessed the historic 78th exchange and met the families waiting for their loved ones near the Ukrainian border.",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T16:09:50+00:00",
+  "title": "Putin called Finnish President Alexander Stubb about a Russian missile shot down in Finland and blamed the incident on a ‘technical malfunction,’ Helsinki says",
+  "link": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says",
+  "summary": "Finnish President Alexander Stubb spoke by phone with Russian President Vladimir Putin, Stubb’s office said.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T16:02:36+00:00",
+  "title": "Satirical website where Russians jokingly sign up to be executed on January 1 could be declared ‘extremist,’ its developer says",
+  "link": "https://meduza.io/en/feature/2026/12/28/satirical-website-where-russians-jokingly-sign-up-to-be-executed-on-january-1-could-be-declared-extremist-its-developer-says",
+  "summary": "The satirical website Gosrasstrel (roughly, “State Execution”), where Russians jokingly join an online queue to be “shot on January 1,” could be declared an “extremist platform,” according to its developer, Danil Belyatsky.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T15:59:00+00:00",
+  "title": "Russian attack on Kropyvnytskyi injures one person",
+  "link": "https://www.ukrinform.net/rubric-ato/4199664-russian-attack-on-kropyvnytskyi-injures-one-person.html",
+  "summary": "One person has been injured in Kropyvnytskyi as a result of a Russian attack.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T15:52:49+00:00",
+  "title": "Vladimir Putin says Kremlin staff urged him not to add his own line to Russia’s national anthem because it seemed ‘too harsh’",
+  "link": "https://meduza.io/en/feature/2026/12/28/vladimir-putin-says-kremlin-staff-urged-him-not-to-add-his-own-line-to-russia-s-national-anthem-because-it-seemed-too-harsh",
+  "summary": "While wrapping up his answer to the final question of his “Direct Line” call-in show, Vladimir Putin forgot a line from the third verse of Russia’s national anthem. He was silent for more than 10 seconds, then misquoted it.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T15:48:00+00:00",
+  "title": "Le Pen, Meloni, Tusk — a guide to 2027 elections that will shape Europe's future and its support for Ukraine",
+  "link": "https://kyivindependent.com/le-pen-meloni-tusk-key-european-elections-to-watch-in-2027/",
+  "summary": "From Estonia and Poland to Italy and France, Europe faces a high-stakes election year that could reshape the continent's political landscape. Voters across the continent will help determine Europe's political direction amid an escalating...",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T15:42:37+00:00",
+  "title": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say",
+  "link": "https://meduza.io/en/feature/2026/12/28/russian-strikes-kill-four-people-in-ukraine-as-ukrainian-drones-injure-15-in-southern-russia-officials-say",
+  "summary": "Ukraine regularly strikes targets in Russia with long-range Flamingo missiles. Ukraine used the missiles in its latest attacks on the Crimean Bridge. You can read more about Flamingo missiles here. The photos below show the launch of a...",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T15:38:32+00:00",
+  "title": "Azerbaijan frees Russian student Dmitry Fedorov, sentenced to three years on drug charges after his arrest during a crisis with Moscow, says Kremlin human rights council member",
+  "link": "https://meduza.io/en/news/2026/12/28/azerbaijan-frees-russian-student-dmitry-fedorov-sentenced-to-three-years-on-drug-charges-after-his-arrest-during-a-crisis-with-moscow-says-kremlin-human-rights-council-member",
+  "summary": "Dmitry Fedorov, a 23-year-old Russian student convicted of drug possession in Azerbaijan, has been released from prison in Baku, according to Eva Merkacheva, a member of Russia’s Presidential Human Rights Council.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T15:32:00+00:00",
+  "title": "General Staff confirms strike on Smolensk aircraft factory producing missiles used to attack Ukraine",
+  "link": "https://www.ukrinform.net/rubric-ato/4199653-general-staff-confirms-strike-on-smolensk-aircraft-factory-producing-missiles-used-to-attack-ukraine.html",
+  "summary": "On the night of 28 December, the Ukrainian Defence Forces struck the Smolensk Aviation Plant, which manufactures missiles – including the Kh-59 and Kh-101 – used in attacks on Ukraine.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T15:25:33+00:00",
+  "title": "Deliveries under state defense order grew to $100 bln in 2026 — Russia’s First Deputy PM",
+  "link": "https://tass.com/defense/2242361",
+  "summary": "The focus was on production and supplies of items that are in particular demand for needs of the Special Military Operation, Denis Manturov said",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T15:23:05+00:00",
+  "title": "Ukraine reports Starshield disruptions on Zaporizhzhia front, Russian electronic warfare suspected",
+  "link": "https://kyivindependent.com/ukraine-reports-starshield-disruptions-on-zaporizhzhia-front-russian-electronic-warfare-suspected/",
+  "summary": "\"When a drone approaches a target, pilots periodically encounter connectivity issues,\" the 7th Air Assault Corps said.",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T15:12:32+00:00",
+  "title": "Molniya drone can down any Ukrainian UAV, including Hornet — UAV operator",
+  "link": "https://tass.com/defense/2242349",
+  "summary": "Artificial intelligence is integrated into the drones’ firmware, which enables a single operator to control multiple drones simultaneously while hunting one or more targets",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T14:59:11+00:00",
+  "title": "SPK-64150 self-propelled floating crane commissioned into Russian Navy",
+  "link": "https://tass.com/defense/2242335",
+  "summary": "The vessel will serve with the Pacific Fleet",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T14:48:40+00:00",
+  "title": "Russia to retain status as key energy supplier to India — ambassador",
+  "link": "https://tass.com/politics/2242327",
+  "summary": "Despite sanctions pressure, Russia is the largest supplier of oil to India with a market share exceeding 30%, Denis Alipov stressed",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T14:36:59+00:00",
+  "title": "Russian Strikes Could Leave Ukraine Without Steel Production in 2027",
+  "link": "https://www.kyivpost.com/post/94118",
+  "summary": "Russian strikes have brought Ukraine’s steel industry to a near standstill, and an EBRD economist warns the country may produce no steel in 2027. Blast furnaces in Kryvyi Rih went cold in the fall, and annual steel and iron ore exports...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T14:32:04+00:00",
+  "title": "Russia, India preparing package of agreements for annual bilateral summit — ambassador",
+  "link": "https://tass.com/politics/2242289",
+  "summary": "The sides are currently working on specific dates for this next centerpiece event in Russia-India relations, Russian Ambassador to New Delhi Denis Alipov said",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T14:31:00+00:00",
+  "title": "Ukraine officially warns partners that Russia is preparing new large-scale attack",
+  "link": "https://www.ukrinform.net/rubric-polytics/4199628-ukraine-officially-warns-partners-that-russia-is-preparing-new-largescale-attack.html",
+  "summary": "Ukraine has officially warned its international partners that Russia is preparing a new large-scale attack and has called on them to summon the Russian ambassadors today to demand an end to the attacks.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T14:17:15+00:00",
+  "title": "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches",
+  "link": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+  "summary": "\"The massive Russian strikes with which Putin 'frames' these ceasefire phases represent a blatant mockery of diplomacy and of the sincere desire shared by all decent forces worldwide to bring this war to an end,\" Zelensky said.",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T14:11:23+00:00",
+  "title": "Situation in Havana remains fully under control following US strike — Russian ambassador",
+  "link": "https://tass.com/politics/2242269",
+  "summary": "The Russian Embassy and Consulate General are operating as usual",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2026-12-28T13:59:00+00:00",
+  "title": "Ukraine’s MFA expresses solidarity with Cuban people after US strikes",
+  "link": "https://www.ukrinform.net/rubric-polytics/4199625-ukraines-mfa-expresses-solidarity-with-cuban-people-after-us-strikes.html",
+  "summary": "The Ukrainian Ministry of Foreign Affairs has expressed solidarity with the Cuban people in their aspiration for development free from authoritarian coercion following the US strikes, and has reiterated the country’s leadership’s support...",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2026-12-28T13:34:31+00:00",
+  "title": "Zelensky Warns Russia Preparing Massive Strike With Around 70 Missiles",
+  "link": "https://www.kyivpost.com/post/94113",
+  "summary": "President Volodymyr Zelensky said Russia is preparing another massive attack that could involve around 70 missiles. Military intelligence says energy, water and transport infrastructure are the likely targets. The warning comes days after...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T13:08:57+00:00",
+  "title": "Ukraine attacks Energodar one hour after city got heat running again — governor",
+  "link": "https://tass.com/politics/2242249",
+  "summary": "Yevgeny Balitsky emphasized that \"enormous resources are being mobilized to stabilize the situation as quickly as possible\"",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T12:55:00+00:00",
+  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+  "link": "https://tass.com/politics/2242243",
+  "summary": "Vyacheslav Volodin said that all issues must be resolved through political and diplomatic means",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2026-12-28T12:50:00+00:00",
+  "title": "Ukrainian Navy strikes Russian Pantsir-S1 air defense system in Sevastopol",
+  "link": "https://www.ukrinform.net/rubric-ato/4199607-ukrainian-navy-strikes-russian-pantsirs1-air-defense-system-in-sevastopol.html",
+  "summary": "The Ukrainian Navy has struck a Russian Pantsir-S1 air defense missile-and-gun system at Cape Khersones in temporarily occupied Sevastopol.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T12:35:24+00:00",
+  "title": "New Year Ceasefire Between Ukraine and Russia Set to Begin Dec. 30",
+  "link": "https://www.kyivpost.com/post/94109",
+  "summary": "A 48-hour New Year ceasefire is scheduled to begin at 11:01 p.m. Kyiv time on Dec. 30. It follows a Christmas truce that both sides accused each other of breaking. Russia attacked Kyiv about an hour after that pause ended, leaving...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T12:24:37+00:00",
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "link": "https://tass.com/politics/2242225",
+  "summary": "The Ukrainian army lost roughly 1,045 troops in battles with Russian forces in all the frontline areas over the past 24 hours",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T12:20:34+00:00",
+  "title": "Russia’s Father Frost gives military equipment to soldiers on the front lines and visits Russian mercenaries in Africa",
+  "link": "https://meduza.io/en/feature/2026/12/28/russia-s-father-frost-gives-military-equipment-to-soldiers-on-the-front-lines-and-visits-russian-mercenaries-in-africa",
+  "summary": "In early December, Russia’s official Ded Moroz, or Father Frost, (yes, Russia really does have one) from Veliky Ustyug set off on his first tour of Africa.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T12:13:14+00:00",
+  "title": "New guided projectile developed for Russian artillery — Rostec CEO",
+  "link": "https://tass.com/defense/2242221",
+  "summary": "The Malva and Giatsint-K wheeled artillery systems have been upgraded with enhanced protection at the request of the military, Sergey Chemezov, CEO of the state corporation Rostec, said",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T12:10:00+00:00",
+  "title": "Russia preparing missile attack with about 70 missiles, Zelensky warns",
+  "link": "https://www.ukrinform.net/rubric-ato/4199592-russia-preparing-missile-attack-with-about-70-missiles-zelensky-warns.html",
+  "summary": "Ukrainian President Volodymyr Zelensky said intelligence indicates that Russia is preparing a new large-scale attack involving about 70 missiles of various types, with energy, water supply, and transport infrastructure among the main...",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T12:00:00+00:00",
+  "title": "Russian drone damages homes, power lines in Poltava region",
+  "link": "https://www.ukrinform.net/rubric-ato/4199588-russian-drone-damages-homes-power-lines-in-poltava-region.html",
+  "summary": "A Russian drone crashed in an open area in the Poltava region’s Reshetylivka community, damaging windows in nearby private homes and power lines.",
+  "source": "Ukrinform",
+  "origin": "ukraine-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T11:31:16+00:00",
+  "title": "Ruble’s share in Russian export settlements reaches 64% — Deputy PM Novak",
+  "link": "https://tass.com/economy/2242203",
+  "summary": "Alexander Novak noted that shifting to settlements in national currencies helps maintain foreign trade ties amid Western sanctions",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T11:29:50+00:00",
+  "title": "Russia enters new level of energy infrastructure security — Deputy PM Novak",
+  "link": "https://tass.com/economy/2242201",
+  "summary": "The attacks have not stopped, but companies are working very actively and quickly to restore the affected plants and infrastructure, Alexander Novak said",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T11:27:10+00:00",
+  "title": "Slovakia’s Fico Meets Putin in Kremlin, Criticizes EU Ban on Russian Energy",
+  "link": "https://www.kyivpost.com/post/94103",
+  "summary": "Slovak Prime Minister Robert Fico met Russian President Vladimir Putin in the Kremlin, their fifth meeting since Russia’s full-scale invasion of Ukraine. Fico told Putin he did not consider the EU’s decision to stop buying Russian energy...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T11:23:25+00:00",
+  "title": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
+  "link": "https://tass.com/politics/2242197",
+  "summary": "Andrey Marochko added that during the ceasefire, Ukrainian and Western media outlets were operating along the entire line of contact, accompanied by staff from Ukraine’s special operations forces’ Psychological and Information Warfare...",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T11:20:48+00:00",
+  "title": "Russia categorically condemns unlawful use of force by US against Cuba — Foreign Ministry",
+  "link": "https://tass.com/politics/2242185",
+  "summary": "Moscow calls for an immediate return to political and diplomatic efforts to avoid further escalation",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2026-12-28T11:14:55+00:00",
+  "title": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region",
+  "link": "https://tass.com/politics/2242179",
+  "summary": "The target was located in a residential area, no significant damage was caused to surrounding buildings",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T11:06:21+00:00",
+  "title": "Putin discusses prospects of reviving Russia-EU relations at Moscow talks with Slovak PM",
+  "link": "https://tass.com/politics/2242169",
+  "summary": "Restoring relations between Russia and the EU will depend on Europe, as Moscow was not the side that scaled them back, the Russian president stressed",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T10:52:03+00:00",
+  "title": "Kremlin aide comments on US attack on Cuba, Putin’s meeting with Slovak PM",
+  "link": "https://tass.com/politics/2242147",
+  "summary": "Russia will decide how to respond to the US strikes on Cuba after its relevant agencies assess the situation, Yury Ushakov said",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2026-12-28T10:49:55+00:00",
+  "title": "Putin hosts Slovak Prime Minister Robert Fico at Kremlin during his second visit to Russia this year",
+  "link": "https://meduza.io/en/news/2026/12/28/putin-hosts-slovak-prime-minister-robert-fico-at-kremlin-during-his-second-visit-to-russia-this-year",
+  "summary": "Russian President Vladimir Putin met with Slovak Prime Minister Robert Fico at the Kremlin, Fico’s second visit to Russia in 2026.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T10:41:22+00:00",
+  "title": "Transneft pumps oil to refineries, for exports on schedule",
+  "link": "https://tass.com/economy/2242137",
+  "summary": "Coordination with relevant authorities helped to overcome within the shortest possible term the situation evolved in the fuel market several months ago due to Ukrainian attacks against Russian refineries, company CEO Nikolay Tokarev noted",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T10:38:34+00:00",
+  "title": "Russian Foreign Ministry ‘categorically condemns’ U.S. strike on Cuba",
+  "link": "https://meduza.io/en/news/2026/12/28/russian-foreign-ministry-categorically-condemns-u-s-strike-on-cuba",
+  "summary": "Moscow called the U.S. strike on Cuba “a premeditated and absolutely unprovoked unlawful use of force.”",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2026-12-28T10:30:28+00:00",
+  "title": "US seeks to change Cuba’s ruling regime to pro-American — Russian lawmaker",
+  "link": "https://tass.com/politics/2242133",
+  "summary": "The United States is hardly concealing its main goal, Leonid Slutsky said",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2026-12-28T10:19:53+00:00",
+  "title": "Kremlin spokesman doesn’t get viral joke about Russians being executed on January 1 — but praises their ‘wonderful sense of self-irony’",
+  "link": "https://meduza.io/en/news/2026/12/28/kremlin-says-it-didn-t-understand-execution-meme-but-praised-russians-wonderful-self-irony",
+  "summary": "Kremlin spokesperson Dmitry Peskov told reporters he did not understand the meme about the “January 1 execution.”",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T10:07:08+00:00",
+  "title": "Poland, Romania as Germany’s shield, Russia’s possible response to NATO: SVR’s remarks",
+  "link": "https://tass.com/politics/2242113",
+  "summary": "According to the SVR, Russia will launch its first retaliatory strikes against radar stations planned for deployment in Poland and Romania if NATO launches direct aggression against Moscow",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T10:05:06+00:00",
+  "title": "Putin, Fico to discuss Russia-EU relations — Kremlin aide",
+  "link": "https://tass.com/politics/2242115",
+  "summary": "Whether the Slovak PM plans to play any mediating role between Russia and the European Union is a question for the Slovak guest himself, Yury Ushakov stressed",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T10:03:46+00:00",
+  "title": "Putin, Fico to discuss conflict in Ukraine in all details — Kremlin aide",
+  "link": "https://tass.com/politics/2242109",
+  "summary": "Yury Ushakov did not disclose whether the EU's participation in talks on Ukraine would be discussed at the meeting",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T09:57:03+00:00",
+  "title": "Russian Embassy in Cuba urges citizens to stock up on food and water and stay away from military sites",
+  "link": "https://meduza.io/en/news/2026/12/28/russian-embassy-in-cuba-urges-citizens-to-stock-up-on-food-and-water-and-stay-away-from-military-sites",
+  "summary": "The Russian Embassy in Cuba has urged Russian citizens on the island to stay away from military and government facilities and to follow official statements and guidance from the embassy and local authorities.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2026-12-28T09:56:45+00:00",
+  "title": "Russia Denounces U.S. Strike on Cuba as ‘Unprovoked Act of Aggression’",
+  "link": "https://www.themoscowtimes.com/2026/12/28/russia-denounces-us-strike-on-cuba-as-unprovoked-act-of-aggression-a812626",
+  "summary": "“It's an act of unprovoked aggression,” Kremlin foreign policy aide Yuri Ushakov told reporters. “We condemn it and we condemn it in the most definitive manner.”",
+  "source": "The Moscow Times",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2026-12-28T09:46:47+00:00",
+  "title": "Anti-Graft Agency Demands Security Service Find Who Leaked Staff Data",
+  "link": "https://www.kyivpost.com/post/94091",
+  "summary": "Ukraine’s National Anti-Corruption Bureau (NABU) has asked the Security Service of Ukraine (SBU) to investigate a leak of its employees’ personal data. Addresses and phone numbers of staff and relatives, including some in occupied...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T09:45:21+00:00",
+  "title": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
+  "link": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
+  "summary": "Authorities said it would take time to analyze the components, and final results were not expected immediately.",
+  "source": "The Moscow Times",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T09:44:03+00:00",
+  "title": "Serbia elects Student List candidate Radomir Saičić as president. He opposes sanctions against Russia.",
+  "link": "https://meduza.io/en/news/2026/12/28/serbia-elects-student-list-candidate-radomir-saicic-as-president-he-opposes-sanctions-against-russia",
+  "summary": "Radomir Saičić, a representative of Serbia’s Student List movement, won the first round of the country’s presidential election with 84.75% of the vote, with almost 98% of ballots counted.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T09:06:49+00:00",
+  "title": "Russia Won't Agree to Permanent Ceasefire, Lavrov Tells TASS",
+  "link": "https://www.themoscowtimes.com/2026/12/28/russia-wont-agree-to-permanent-ceasefire-lavrov-tells-tass-a812624",
+  "summary": "Lavrov told TASS he believed Ukraine was calling for the permanent truce “to regroup and restore” its military.",
+  "source": "The Moscow Times",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T08:59:35+00:00",
+  "title": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
+  "link": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted",
+  "summary": "Ukrainian drones attacked several Russian regions overnight on December 28.",
+  "source": "Meduza",
+  "origin": "russia-independent-exile",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T05:49:20+00:00",
+  "title": "Russian Drones Hit Kyiv Overnight, No Casualties",
+  "link": "https://www.kyivpost.com/post/94073",
+  "summary": "Russian drones struck Kyiv overnight on Monday, hitting a non-residential building and a road, Ukraine’s State Emergency Service said. A drone partly destroyed the building in the Dnipro district and set it on fire. Another fire broke out...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T05:43:18+00:00",
+  "title": "Russia’s Smolensk Aircraft Plant Burns After Reported Missile Strike",
+  "link": "https://www.kyivpost.com/post/94072",
+  "summary": "A missile reportedly struck the Smolensk Aviation Plant in western Russia late on Sunday, starting a large fire, according to local Russian Telegram channels. The local governor had warned of a drone and missile threat. The plant, founded...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T02:41:00+00:00",
+  "title": "Russia resumes Ukraine attacks after two-day Christmas truce",
+  "link": "https://www.japantimes.co.jp/news/2026/12/28/world/russia-ukraine-resume-attacks/",
+  "summary": "The main target was Ukraine's energy infrastructure, including thermal power plants and high-voltage substations.",
+  "source": "Japan Times",
+  "origin": "japan-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T02:12:43+00:00",
+  "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+  "link": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+  "summary": "President says domestically built cruise and ballistic missiles used in electronics factory attack; 11 killed across Ukraine. What we know on day 1,769 Ukrainian president Volodymyr Zelenskyy has hailed an “important” strike inside Russia...",
+  "source": "The Guardian Ukraine",
+  "origin": "europe (UK press)",
+  "theater": "russia-ukraine",
+  "also": []
+ },
+ {
+  "when": "2026-12-28T00:00:23+00:00",
+  "title": "Ukraine strikes Russian aerospace plant in Smolensk, General Staff confirms",
+  "link": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/",
+  "summary": "A massive fire broke out at the site that produces missiles, drones, and aircraft after it was hit by a missile in a Ukrainian attack, monitoring channels reported.",
+  "source": "Kyiv Independent",
+  "origin": "ukraine-independent",
+  "theater": "russia-ukraine",
+  "also": []
+ }
+]
