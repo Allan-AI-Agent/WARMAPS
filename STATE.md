@@ -1,10 +1,39 @@
 # WARMAPS — STATE OF RECORD
 
-**Last updated:** 2026-12-04 04:10 (MST), **Day 280** (prototype proto-f1c-3: globe drawing-ratio fix and Allan's six-run Fire tablet results, branch `proto/f1c-3-globe-ratio`; the live app is unchanged. Earlier the same day: proto-f1c-2, globe diagnostics and an edge-smoothing test switch, PR #21 merged as `5b42f53`. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version unchanged: **v01.09.03**. Events: **600** (IDs 1-600), latest event **Day 254 (Nov 8 2026)**.
+**Last updated:** 2026-12-29 (MST), **Day 305** (status only: restart after the Dec 7 stall, see "STATUS 2026-12-29" below; the live app is unchanged. Before that, 2026-12-04 04:10, Day 280: prototype proto-f1c-3: globe drawing-ratio fix and Allan's six-run Fire tablet results, branch `proto/f1c-3-globe-ratio`; the live app is unchanged. Earlier the same day: proto-f1c-2, globe diagnostics and an edge-smoothing test switch, PR #21 merged as `5b42f53`. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version unchanged: **v01.09.03**. Events: **600** (IDs 1-600), latest event **Day 254 (Nov 8 2026)**.
 **Verified by:** static validation + faked-clock behavioral test, run by an independent
 validator agent and re-run by the lead session (see "Validation evidence"). **Verified on-device 2026-11-02 (Day 248)** by Allan's Trap 12 cold read after merge (see below).
 **Update rule:** rewrite this file at every push. Trust it over memory, project
 instructions, or Drive documents. If they disagree, this file wins.
+
+## STATUS 2026-12-29 (Day 305): RESTART AFTER THE DEC 7 STALL
+No code or data was merged between Dec 7 (`ba98c19`, PR #27) and this update. Live: **v01.09.03, 600 events, latest Day 254 (Nov 8)**.
+
+- **Waiting on Allan's merge:** PR #19 (v01.09.04, charter wording on the live stats, ship and launch popups; then the
+  phone cold read) and **PR #28 (backfill, 114 events, IDs 601-714, Days 255-300 / Nov 9 - Dec 24)**. PR #28 was
+  researched and checked on 2026-12-24 (79 pass, 35 fixed, 0 dropped; 69 fog); audit trail in
+  `research/backfill-days255-300/`. When it merges, the live data reaches **714 events, latest Day 300 (Dec 24)**.
+  Old PR #1 is still open; Allan to close it or say why not.
+- **Daily stakeholder watch has never saved a file.** No `watch-data` branch exists. Cause (VERIFIED from the run
+  logs and the routine settings, 2026-12-24): the scheduled runs had no repository attached, so the git proxy
+  refused every push with 403 ("not in this session's authorised repository set"). It was never a token problem.
+  Both watch routines (06:43 status watch, 11:17 check) were **paused 2026-12-24 on Allan's yes**. Fix (option A,
+  recommended): recreate the 06:43 routine from a session that has this repo attached with push, fire it once, and
+  confirm `research/daily/<date>.json` lands on `watch-data`; then turn both routines back on. Not done yet.
+- **Blind spot:** `.github/workflows/daily-watch-check.yml` stays green while `watch-data` is missing, so it never
+  caught the failure. Make it fail when the branch is missing, in the same PR as the watch fix (doing it earlier
+  would send a failure email every day while the watch is paused).
+- **Firecrawl:** Allan's API key exists (created 2026-10-04); he set its credit limit to **600 a month** on
+  2026-12-28. It is not yet stored as a session secret for `api.firecrawl.dev`, and `research/watch/BRIEF_DAILY.md`
+  does not yet call the REST API. Do both in the watch-fix session; Allan enters the key only in the secure card.
+- **GEV spike weekly reminder: retired 2026-12-28 by Allan** (paused, not deleted). The globe work now lives in v2
+  (slice S5; Nov 9 ruling: copy selected GEV parts into this repo, not a fork).
+- **Credentials:** Allan removed his fine-grained GitHub token on 2026-12-28. Sessions push through the linked
+  GitHub connection (PR #28 was pushed that way). Never ask Allan for a token.
+- **Still working:** the nightly news intake (GitHub Actions) commits to `intake-data` daily.
+- **Next, in order:** (1) a Claude Code session, Opus 5.6 High, for the watch fix, the check workflow and the
+  Firecrawl key; the paste-ready prompt is in Allan's status doc of 2026-12-24 (rev Dec 29). (2) v2 slice S1 from
+  `docs/v2/SESSION_PROMPT_S1_shell.md`. Cutover (S8) only on Allan's word.
 
 ### Trap 12 cold read, 2026-11-02 (Day 248): PASSED
 PR #2 merged as `4ab6e46`. The live site served the new `index.html` (same sha256) within ~40 s
@@ -480,13 +509,13 @@ F-001 has **two variants** and they need different defences:
 - **[NEW 2026-11-02] Timeline slider handles (OBSERVED by Allan on phone):** the drag circles
   are very large and sit below the track line. INFERRED: probably default range-input styling on
   Android Chrome, never custom-styled for touch. Undiagnosed; group with the layout collisions.
-- **Backfill Day 171 (Aug 17) through today (Nov 2): about 11 weeks, not researched.** Pass 2 starts at
+- **[DONE: Days 171-254 by pass 2, PR #6, 2026-11-09; Days 255-300 in PR #28, awaiting merge] Backfill Day 171 (Aug 17) through today (Nov 2): about 11 weeks, not researched.** Pass 2 starts at
   Day 171. The brief already carries 3 items for it: *Minoan Dignity* overnight Aug 17-18; the
   *AMARA* seizure Aug 17 (likely milestone, verify); and the Iran-Oman temporary route (Aug 26).
   Chunk into 2-3 week passes. **No maxDay bump is needed any more.**
 - **Re-check the 11 fog-of-war items** (342 ... 385), which the brief scheduled for "Oct 5 with
   pass 2". That date has passed; do it with pass 2.
-- **Stat-box refresh** (`statPerspectives[]`), not touched. The pass-1 brief has a ready table:
+- **[DONE: PR #8, 2026-11-09, latest sourced figures] Stat-box refresh** (`statPerspectives[]`), not touched. The pass-1 brief has a ready table:
   - US KIA 18.
   - US wounded: **687 (GlobalSecurity, as of Aug 7)**. Allan's ruling 2026-11-02: use the
     later-dated figure (the other was 624, CNN, Jul 26). Show the as-of date with it.
@@ -507,7 +536,7 @@ F-001 has **two variants** and they need different defences:
 - **Context Cost & Session Hygiene process doc** (committed 2026-09-09): **still not written.**
   Carried a third time; flagged, not dropped.
 - **v2 plan files on Drive:** not reviewed or reconciled with this file this session. Open.
-- **SESSION_BOOTSTRAP.md is stale** on push mechanics: STEP 4 still describes the PAT flow.
+- **[DONE: PR #4; STEP 4 checked 2026-12-29, it describes the linked-account flow] SESSION_BOOTSTRAP.md is stale** on push mechanics: STEP 4 still describes the PAT flow.
   Cloud sessions linked to `Allan-AI-Agent` now push directly. Update it next session.
 - **`p0-access-check` branch** can be deleted after merge.
 
