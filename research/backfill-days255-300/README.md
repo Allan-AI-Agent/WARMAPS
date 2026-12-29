@@ -1,6 +1,6 @@
-# Backfill pass 3 records (Days 255-300, Nov 9 - Dec 24 2026)
+# Backfill records (Days 255-300, Nov 9 - Dec 24 2026)
 
-Audit trail for the pass-3 backfill PR (event IDs 601-714). Data in `warmaps-data.js` is the published form;
+Audit trail for PR #28 (event IDs 601-714). Data in `warmaps-data.js` is the published form;
 these files keep what the v1 schema cannot yet hold (tier, claimedBy / deniedBy / carriedBy, missing sides,
 full source list with publish dates, checker verdicts).
 
@@ -19,3 +19,8 @@ How the v1 fields were filled: `misc` = fog line (when flagged), the summary, Cl
 Carried by, any "Not heard from" sides, notes, then `Source:` outlet + link. `weaponCap` = N/A;
 `launchOrigin` = N/A for statements, otherwise "Not stated in sources". Events are sorted by date, then
 research order. Converted by script, not by hand.
+
+Not the "pass 3" in `docs/v2/SESSION_PROMPT_E1_backfill3_enrichment.md`: that one covers the thin stretch,
+Days 57-140, and is still open. Version: `index.html` is untouched, so the badge stays v01.09.03, as with
+pass 2 (PR #6). PR #19 (v01.09.04) is still open; whether a data-only change gets its own version number is
+Allan's call.
