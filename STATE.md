@@ -1,6 +1,6 @@
 # WARMAPS — STATE OF RECORD
 
-**Last updated:** 2026-12-30 (MST), **Day 306** (v01.09.04: charter wording on the live stats, ship and launch popups, PR #19 merged on Allan's word after he read the before and after wording; see "STATUS 2026-11-14: v01.09.04". Before that, 2026-12-29, Day 305: status only, restart after the Dec 7 stall, see "STATUS 2026-12-29" below; the live app is unchanged. Before that, 2026-12-04 04:10, Day 280: prototype proto-f1c-3: globe drawing-ratio fix and Allan's six-run Fire tablet results, branch `proto/f1c-3-globe-ratio`; the live app is unchanged. Earlier the same day: proto-f1c-2, globe diagnostics and an edge-smoothing test switch, PR #21 merged as `5b42f53`. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version: **v01.09.04**. Events: **714** (IDs 1-714), latest event **Day 300 (Dec 24 2026)**.
+**Last updated:** 2026-12-30 (MST), **Day 306** (watch-restart prep: Firecrawl REST fallback in the brief, check workflow, restart steps in research/watch/README.md; nothing switched on. Earlier the same day, v01.09.04: charter wording on the live stats, ship and launch popups, PR #19 merged on Allan's word after he read the before and after wording; see "STATUS 2026-11-14: v01.09.04". Before that, 2026-12-29, Day 305: status only, restart after the Dec 7 stall, see "STATUS 2026-12-29" below; the live app is unchanged. Before that, 2026-12-04 04:10, Day 280: prototype proto-f1c-3: globe drawing-ratio fix and Allan's six-run Fire tablet results, branch `proto/f1c-3-globe-ratio`; the live app is unchanged. Earlier the same day: proto-f1c-2, globe diagnostics and an edge-smoothing test switch, PR #21 merged as `5b42f53`. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version: **v01.09.04**. Events: **714** (IDs 1-714), latest event **Day 300 (Dec 24 2026)**.
 **Verified by:** static validation + faked-clock behavioral test, run by an independent
 validator agent and re-run by the lead session (see "Validation evidence"). **Verified on-device 2026-11-02 (Day 248)** by Allan's Trap 12 cold read after merge (see below).
 **Update rule:** rewrite this file at every push. Trust it over memory, project
@@ -12,7 +12,8 @@ No code or data was merged between Dec 7 (`ba98c19`, PR #27) and Dec 30. Live: *
 - **Backfill Days 255-300 merged 2026-12-30 on Allan's ask (PR #28):** 114 events, IDs 601-714 (Nov 9 - Dec 24),
   researched and checked on 2026-12-24 (79 pass, 35 fixed, 0 dropped; 69 fog); audit trail in
   `research/backfill-days255-300/`. Allan's phone cold read is still to do.
-- **PR #19 (v01.09.04, charter wording) merged 2026-12-30** on Allan's word; his phone cold read of v01.09.04 is still to do.
+- **PR #19 (v01.09.04, charter wording) merged 2026-12-30** on Allan's word. Allan's phone cold read the same day: badge
+  v01.09.04, timeline last day 306, both as computed (deployed 03:42 MST). He did not read the ship or launch popups.
   Allan's cold read of the backfill on 2026-12-30: badge v01.09.03, timeline last day 306, both as computed.
   Old PR #1 is still open; Allan to close it or say why not.
 - **Daily stakeholder watch has never saved a file.** No `watch-data` branch exists. Cause (VERIFIED from the run
@@ -21,12 +22,13 @@ No code or data was merged between Dec 7 (`ba98c19`, PR #27) and Dec 30. Live: *
   Both watch routines (06:43 status watch, 11:17 check) were **paused 2026-12-24 on Allan's yes**. Fix (option A,
   recommended): recreate the 06:43 routine from a session that has this repo attached with push, fire it once, and
   confirm `research/daily/<date>.json` lands on `watch-data`; then turn both routines back on. Not done yet.
-- **Blind spot:** `.github/workflows/daily-watch-check.yml` stays green while `watch-data` is missing, so it never
-  caught the failure. Make it fail when the branch is missing, in the same PR as the watch fix (doing it earlier
-  would send a failure email every day while the watch is paused).
+- **Blind spot (fixed 2026-12-30, watch-prep PR):** `.github/workflows/daily-watch-check.yml` stayed green while `watch-data`
+  was missing. It now fails on a missing branch while `research/watch/ACTIVE` exists on main; add that file when the watch
+  routines are switched back on (adding it earlier would send a failure email every day while the watch is paused).
 - **Firecrawl:** Allan's API key exists (created 2026-10-04); he set its credit limit to **600 a month** on
-  2026-12-28. It is not yet stored as a session secret for `api.firecrawl.dev`, and `research/watch/BRIEF_DAILY.md`
-  does not yet call the REST API. Do both in the watch-fix session; Allan enters the key only in the secure card.
+  2026-12-28. `research/watch/BRIEF_DAILY.md` v2 (2026-12-30) calls the REST API (`/v2/scrape`, proxy basic, cap 20
+  pages a run). The key is not yet stored as a network secret for `api.firecrawl.dev`; Allan enters it only in the
+  secure card or the environment settings. Restart steps: `research/watch/README.md`.
 - **GEV spike weekly reminder: retired 2026-12-28 by Allan** (paused, not deleted). The globe work now lives in v2
   (slice S5; Nov 9 ruling: copy selected GEV parts into this repo, not a fork).
 - **Credentials:** Allan removed his fine-grained GitHub token on 2026-12-28. Sessions push through the linked
@@ -508,7 +510,7 @@ F-001 has **two variants** and they need different defences:
 
 ## OPEN ITEMS
 
-- **[DONE: PR #19, merged 2026-12-30; cold read of v01.09.04 still to do] Reword the live v1 stats under the charter.** Allan chose option B: the stat label, the naval Verified/Unverified line and colour split, and the launch CONFIDENCE row. About 20 other "confirmed"/"verified" wordings in v1 were left alone (listed in the PR's STATE.md status). Original note: His words: "We should include
+- **[DONE: PR #19, merged 2026-12-30; cold read 2026-12-30: badge v01.09.04, Day 306; popups not read] Reword the live v1 stats under the charter.** Allan chose option B: the stat label, the naval Verified/Unverified line and colour split, and the launch CONFIDENCE row. About 20 other "confirmed"/"verified" wordings in v1 were left alone (listed in the PR's STATE.md status). Original note: His words: "We should include
   updating the live v1 site stats wording." A small v1 change on its own branch and PR (version bump, validators,
   cold read): the stat label "Confirmed Dead (Iran Military)" (`index.html` line 1666) and any stat label that
   grades, reworded to say who reports the figure and as of when. **Not done yet. Ask Allan first** whether the

@@ -1,4 +1,4 @@
-# WARMAPS daily stakeholder status watch: run instructions (Iran-war theater), v1 2026-12-07
+# WARMAPS daily stakeholder status watch: run instructions (Iran-war theater), v2 2026-12-30
 Written by Claude for Allan. Read `research/watch/PARTIES.json` (on main) for the party list, tiers and outlets.
 
 ## Rules (charter, binding)
@@ -17,11 +17,22 @@ Today = the run date in America/Phoenix. Include every "daily" party; include "e
 - Scheduled sessions run WITHOUT connectors, so Firecrawl is normally NOT available. Read pages with WebFetch (free) on the outlets in
   PARTIES.json. WebFetch only reaches hosts Allan has allowed in the environment's network settings: if a host is refused or does not
   resolve, record that outlet as result "failed" with why "host not allowed" and move on; do not try to get round it.
-- If, and only if, a Firecrawl tool (mcp__Firecrawl__firecrawl_scrape) IS present in the session, you may use it as a fallback for an
-  outlet WebFetch cannot reach: formats ["markdown"], proxy "basic", onlyMainContent true, never the "query" format, never stealth or
-  enhanced proxies, hard cap 40 pages. A saved-to-file result is read only with Bash (jq or head, first 8,000 characters).
+- Firecrawl fallback (REST API, no connector needed): for an outlet WebFetch cannot reach (refused, 403, empty, or a page that needs
+  scripts), you may fetch it once through the Firecrawl REST API with curl in Bash. The real API key is held by the environment as a
+  network secret for `api.firecrawl.dev` and added by the proxy; never print, echo, log or write any key, and never ask Allan for one.
+
+      curl -sS --max-time 90 -X POST https://api.firecrawl.dev/v2/scrape \
+        -H "Authorization: Bearer ${FIRECRAWL_API_KEY:-placeholder}" -H "Content-Type: application/json" \
+        -d '{"url":"<outlet URL>","formats":["markdown"],"onlyMainContent":true,"proxy":"basic","maxAge":0,"timeout":60000}' \
+        -o /tmp/fc.json -w "%{http_code}\n"
+
+  Read only `data.markdown`, with jq or head (first 8,000 characters). Rules: proxy "basic" only (never "enhanced" or "auto", never
+  stealth); no other formats; **hard cap 20 pages a run** (Allan's key is limited to 600 credits a month; a refused or 404 page still
+  costs one). If the API answers 401 or 402, or the host is refused, record the outlet as "failed" with why "Firecrawl unavailable"
+  and make no more Firecrawl calls this run. A site that blocks Firecrawl too is not retried. Count every call in "firecrawlPages".
+- If a Firecrawl connector tool (mcp__Firecrawl__firecrawl_scrape) is present instead, the same rules and the same cap apply.
 - WebSearch (load with ToolSearch if deferred, mode "standard") is free: use it for the "websearch" parties and to date items.
-- Set "firecrawlPages" to the number of Firecrawl pages read (usually 0).
+- Set "firecrawlPages" to the number of Firecrawl calls made (at most 20).
 - Per party fill five fields (each {text, date, source, attribution} or null): statedPosition, militaryInvolvement, basingAccess,
   diplomacy, latestStatement. For a daily run, latestStatement and anything new since yesterday matter most; carry nothing forward.
 
