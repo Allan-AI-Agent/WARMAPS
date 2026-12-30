@@ -1,6 +1,7 @@
 # Dead-man's switch for the WARMAPS daily stakeholder status watch. Independent of Claude usage and Firecrawl credits.
 # The daily watch publishes research/daily/YYYY-MM-DD.json to the `watch-data` branch. This job fails (GitHub emails the repo owner)
-# if the newest file is older than 36 hours or most parties failed. It does nothing until that branch exists.
+# if the newest file is older than 36 hours or most parties failed. While research/watch/ACTIVE exists on main (the watch routines
+# are switched on), a missing watch-data branch is also a failure; without that file a missing branch is only reported.
 # Note: GitHub pauses scheduled workflows after 60 days without repo activity.
 name: daily-watch-check
 on:
@@ -23,7 +24,10 @@ jobs:
           if git ls-remote --exit-code --heads origin watch-data >/dev/null 2>&1; then
             git fetch --depth=1 origin watch-data
             git checkout FETCH_HEAD -- research/daily
+          elif [ -f research/watch/ACTIVE ]; then
+            echo "FAIL: research/watch/ACTIVE says the watch is on, but the watch-data branch does not exist, so no daily file has been saved." >&2
+            exit 1
           else
-            echo "watch-data branch not created yet."
+            echo "watch-data branch not created yet, and the watch is not marked active (no research/watch/ACTIVE)."
           fi
       - run: node tools/check-daily-watch.js research/daily 36
