@@ -1,19 +1,19 @@
 # WARMAPS — STATE OF RECORD
 
-**Last updated:** 2026-12-29 (MST), **Day 305** (status only: restart after the Dec 7 stall, see "STATUS 2026-12-29" below; the live app is unchanged. Before that, 2026-12-04 04:10, Day 280: prototype proto-f1c-3: globe drawing-ratio fix and Allan's six-run Fire tablet results, branch `proto/f1c-3-globe-ratio`; the live app is unchanged. Earlier the same day: proto-f1c-2, globe diagnostics and an edge-smoothing test switch, PR #21 merged as `5b42f53`. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version unchanged: **v01.09.03**. Events: **600** (IDs 1-600), latest event **Day 254 (Nov 8 2026)**.
+**Last updated:** 2026-12-29 (MST), **Day 305** (status only: restart after the Dec 7 stall, see "STATUS 2026-12-29" below; the live app is unchanged. Before that, 2026-12-04 04:10, Day 280: prototype proto-f1c-3: globe drawing-ratio fix and Allan's six-run Fire tablet results, branch `proto/f1c-3-globe-ratio`; the live app is unchanged. Earlier the same day: proto-f1c-2, globe diagnostics and an edge-smoothing test switch, PR #21 merged as `5b42f53`. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version unchanged: **v01.09.03**. Events: **714** (IDs 1-714), latest event **Day 300 (Dec 24 2026)**.
 **Verified by:** static validation + faked-clock behavioral test, run by an independent
 validator agent and re-run by the lead session (see "Validation evidence"). **Verified on-device 2026-11-02 (Day 248)** by Allan's Trap 12 cold read after merge (see below).
 **Update rule:** rewrite this file at every push. Trust it over memory, project
 instructions, or Drive documents. If they disagree, this file wins.
 
 ## STATUS 2026-12-29 (Day 305): RESTART AFTER THE DEC 7 STALL
-No code or data was merged between Dec 7 (`ba98c19`, PR #27) and this update. Live: **v01.09.03, 600 events, latest Day 254 (Nov 8)**.
+No code or data was merged between Dec 7 (`ba98c19`, PR #27) and Dec 30. Live: **v01.09.03, 714 events, latest Day 300 (Dec 24)**, since PR #28 merged 2026-12-30 (`1a0d545`).
 
-- **Waiting on Allan's merge:** PR #19 (v01.09.04, charter wording on the live stats, ship and launch popups; then the
-  phone cold read) and **PR #28 (backfill, 114 events, IDs 601-714, Days 255-300 / Nov 9 - Dec 24)**. PR #28 was
+- **Backfill Days 255-300 merged 2026-12-30 on Allan's ask (PR #28):** 114 events, IDs 601-714 (Nov 9 - Dec 24),
   researched and checked on 2026-12-24 (79 pass, 35 fixed, 0 dropped; 69 fog); audit trail in
-  `research/backfill-days255-300/`. When it merges, the live data reaches **714 events, latest Day 300 (Dec 24)**.
-  Old PR #1 is still open; Allan to close it or say why not.
+  `research/backfill-days255-300/`. Allan's phone cold read is still to do.
+- **Waiting on Allan's merge:** PR #19 (v01.09.04, charter wording on the live stats, ship and launch popups; then the
+  phone cold read). Old PR #1 is still open; Allan to close it or say why not.
 - **Daily stakeholder watch has never saved a file.** No `watch-data` branch exists. Cause (VERIFIED from the run
   logs and the routine settings, 2026-12-24): the scheduled runs had no repository attached, so the git proxy
   refused every push with 403 ("not in this session's authorised repository set"). It was never a token problem.
@@ -509,7 +509,7 @@ F-001 has **two variants** and they need different defences:
 - **[NEW 2026-11-02] Timeline slider handles (OBSERVED by Allan on phone):** the drag circles
   are very large and sit below the track line. INFERRED: probably default range-input styling on
   Android Chrome, never custom-styled for touch. Undiagnosed; group with the layout collisions.
-- **[DONE: Days 171-254 by pass 2, PR #6, 2026-11-09; Days 255-300 in PR #28, awaiting merge] Backfill Day 171 (Aug 17) through today (Nov 2): about 11 weeks, not researched.** Pass 2 starts at
+- **[DONE: Days 171-254 by pass 2, PR #6, 2026-11-09; Days 255-300 by PR #28, merged 2026-12-30] Backfill Day 171 (Aug 17) through today (Nov 2): about 11 weeks, not researched.** Pass 2 starts at
   Day 171. The brief already carries 3 items for it: *Minoan Dignity* overnight Aug 17-18; the
   *AMARA* seizure Aug 17 (likely milestone, verify); and the Iran-Oman temporary route (Aug 26).
   Chunk into 2-3 week passes. **No maxDay bump is needed any more.**
