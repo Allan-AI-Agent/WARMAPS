@@ -1,6 +1,6 @@
 # WARMAPS — STATE OF RECORD
 
-**Last updated:** 2026-12-29 (MST), **Day 305** (status only: restart after the Dec 7 stall, see "STATUS 2026-12-29" below; the live app is unchanged. Before that, 2026-12-04 04:10, Day 280: prototype proto-f1c-3: globe drawing-ratio fix and Allan's six-run Fire tablet results, branch `proto/f1c-3-globe-ratio`; the live app is unchanged. Earlier the same day: proto-f1c-2, globe diagnostics and an edge-smoothing test switch, PR #21 merged as `5b42f53`. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version unchanged: **v01.09.03**. Events: **714** (IDs 1-714), latest event **Day 300 (Dec 24 2026)**.
+**Last updated:** 2026-12-30 (MST), **Day 306** (v01.09.04: charter wording on the live stats, ship and launch popups, PR #19 merged on Allan's word after he read the before and after wording; see "STATUS 2026-11-14: v01.09.04". Before that, 2026-12-29, Day 305: status only, restart after the Dec 7 stall, see "STATUS 2026-12-29" below; the live app is unchanged. Before that, 2026-12-04 04:10, Day 280: prototype proto-f1c-3: globe drawing-ratio fix and Allan's six-run Fire tablet results, branch `proto/f1c-3-globe-ratio`; the live app is unchanged. Earlier the same day: proto-f1c-2, globe diagnostics and an edge-smoothing test switch, PR #21 merged as `5b42f53`. Before that, 2026-11-16, Day 262: v2 prototype self-reviewed at five form factors, session F1c sitting 2; the live app is unchanged. Earlier the same day: prototype built, sitting 1. Before that, 2026-11-15, Day 261: v2 design documents: themes, detail levels and screen size written in, session F1b-2; documents only. Before that, 2026-11-14: rewritten under the editorial charter, session F1b-1). Version: **v01.09.04**. Events: **714** (IDs 1-714), latest event **Day 300 (Dec 24 2026)**.
 **Verified by:** static validation + faked-clock behavioral test, run by an independent
 validator agent and re-run by the lead session (see "Validation evidence"). **Verified on-device 2026-11-02 (Day 248)** by Allan's Trap 12 cold read after merge (see below).
 **Update rule:** rewrite this file at every push. Trust it over memory, project
@@ -12,8 +12,9 @@ No code or data was merged between Dec 7 (`ba98c19`, PR #27) and Dec 30. Live: *
 - **Backfill Days 255-300 merged 2026-12-30 on Allan's ask (PR #28):** 114 events, IDs 601-714 (Nov 9 - Dec 24),
   researched and checked on 2026-12-24 (79 pass, 35 fixed, 0 dropped; 69 fog); audit trail in
   `research/backfill-days255-300/`. Allan's phone cold read is still to do.
-- **Waiting on Allan's merge:** PR #19 (v01.09.04, charter wording on the live stats, ship and launch popups; then the
-  phone cold read). Old PR #1 is still open; Allan to close it or say why not.
+- **PR #19 (v01.09.04, charter wording) merged 2026-12-30** on Allan's word; his phone cold read of v01.09.04 is still to do.
+  Allan's cold read of the backfill on 2026-12-30: badge v01.09.03, timeline last day 306, both as computed.
+  Old PR #1 is still open; Allan to close it or say why not.
 - **Daily stakeholder watch has never saved a file.** No `watch-data` branch exists. Cause (VERIFIED from the run
   logs and the routine settings, 2026-12-24): the scheduled runs had no repository attached, so the git proxy
   refused every push with 403 ("not in this session's authorised repository set"). It was never a token problem.
@@ -77,7 +78,7 @@ never been the intent.
   confidence, no tripwire `confirmed`, no independence test), `DESIGN_SYSTEM_v1.md` v1.1, `LAYOUT_ENGINE_SPEC_v1.md`
   v1.1, `RELEASE_PLAN_v1.md` v1.2, `F1_DECISIONS_FOR_ALLAN.md` v1.2. Charter check result: see the F1b-1 status
   line below and `docs/v2/F1_PROGRESS.md`.
-- **Still conflicting, by design until Allan rules: the live v1 site.** It shows truth grades (naval assets
+- **Resolved for the stats, ship and launch popups by v01.09.04 (PR #19, merged 2026-12-30); about 20 other wordings remain (see the v01.09.04 status). Previously: the live v1 site.** It shows truth grades (naval assets
   "Verified / Unverified", the stat label "Confirmed Dead (Iran Military)", the launch-origin value from
   `originKnown`). Allan ruled 2026-11-13 that the stats wording be updated; see OPEN ITEMS.
 - **Copy for other AIs:** Drive `WARMAPS/_RULES/_WARMAPS_EDITORIAL_CHARTER_v1.0.md` (id `1lwpZUu_Qc9GTTtwqCa3W5xZ8Gmr2-Xne`).
@@ -85,6 +86,16 @@ never been the intent.
 - **Drift is a known failure:** `KNOWN_FAILURES.md` F-010. **Enforced by a test:** the v2 validator rejects
   truth-grade fields and values (`docs/v2/SESSION_PROMPT_S1_shell.md`). **Every v2 session ends with a charter
   check** (`docs/v2/V2_SESSION_COMMON.md`).
+
+## STATUS 2026-11-14: v01.09.04 — v1 WORDING UNDER THE EDITORIAL CHARTER (PR #19, merged 2026-12-30 on Allan's word)
+Ruled by Allan 2026-11-13 (stats wording) and 2026-11-14 (option B: also the naval and launch popups). **No event data changed.**
+The editorial charter itself is in STATE.md on branch `v2/f1-architecture` (ruled 2026-11-12).
+- Stat label "Confirmed Dead (Iran Military)" -> "Iran Military Dead (Hengaw, Mar 18)" (the 4,800+ figure is Hengaw's, per event text). The figure is stale; the stat-box refresh in OPEN ITEMS is separate.
+- Naval popups: the "Verified / Unverified" line and the grey/red marker colouring by a verified flag are removed; markers colour by side and damage/withdrawn status; the popup shows the source string already on all 36 position records. "UNVERIFIED DMG" -> "DAMAGE REPORTED, SEE SOURCE".
+- Launch popups: the CONFIDENCE row (from `originKnown`) -> "ORIGIN BASIS" (location per event sources / approximate location / not stated).
+- `warmaps-data.js`: seven naval source/note strings reworded to attribution ("confirmed" -> "reported"; the Ford rumour note without its "treat as unverified" instruction). The `verified` flags stay in the data, unused by the display.
+- **Not changed (outside the ruling):** about 20 other "confirmed"/"verified" wordings in v1: missile-base popup notes, Help text "multi-source verified", "Iranian Ships Destroyed", "Targets Struck".
+- Validators: validate.js PASS, test-timeline.js PASS. **Cold read by Allan needed after merge (Trap 12):** read the badge (expect v01.09.04), open one ship popup and one launch popup.
 
 ## RULING 2026-11-10 11:18 (Allan): SOURCING AND ACCESS RULE v2 (replaces "never bypass blocks")
 WARMAPS is a journalistic endeavor and follows ethical-journalism practice: get the information and get it out,
@@ -497,7 +508,7 @@ F-001 has **two variants** and they need different defences:
 
 ## OPEN ITEMS
 
-- **[DONE 2026-11-14, PR #19, branch `v01.09.04`, awaiting Allan's merge and cold read] Reword the live v1 stats under the charter.** Allan chose option B: the stat label, the naval Verified/Unverified line and colour split, and the launch CONFIDENCE row. About 20 other "confirmed"/"verified" wordings in v1 were left alone (listed in the PR's STATE.md status). Original note: His words: "We should include
+- **[DONE: PR #19, merged 2026-12-30; cold read of v01.09.04 still to do] Reword the live v1 stats under the charter.** Allan chose option B: the stat label, the naval Verified/Unverified line and colour split, and the launch CONFIDENCE row. About 20 other "confirmed"/"verified" wordings in v1 were left alone (listed in the PR's STATE.md status). Original note: His words: "We should include
   updating the live v1 site stats wording." A small v1 change on its own branch and PR (version bump, validators,
   cold read): the stat label "Confirmed Dead (Iran Military)" (`index.html` line 1666) and any stat label that
   grades, reworded to say who reports the figure and as of when. **Not done yet. Ask Allan first** whether the
