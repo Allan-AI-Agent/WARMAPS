@@ -1,0 +1,247 @@
+[
+ {
+  "cid": 0,
+  "verdict": "PASS",
+  "note": "The National and MEE support Trump quotes (Truth Social + briefing room, Nov 9) and Rezaei X post late Nov 9.",
+  "fix": {}
+ },
+ {
+  "cid": 2,
+  "verdict": "PASS",
+  "note": "JPost (Barrot, Paris prosecutor, Shahid Kaveh, Oct 11, 50C) and MEE (Araghchi on X, Nov 10) match.",
+  "fix": {}
+ },
+ {
+  "cid": 3,
+  "verdict": "FIX",
+  "note": "TASS reports IRGC said a 'third tanker' hit a mine and is on fire (one ship described), not three tankers on fire; MEE is not a source of this event.",
+  "fix": {
+   "summary": "The IRGC Navy said on Telegram that a third tanker hit a mine and caught fire in the eastern Strait of Hormuz on the afternoon of Nov 10, saying the ship used a route not authorized by Iran, according to TASS. Separately, Adnoc Logistics and Services said one of its ships was attacked and damaged in UAE territorial waters that afternoon, without saying what hit it or giving casualty details, according to The National.",
+   "structuralDmg": "IRGC says the third tanker to hit a mine is on fire (via TASS); Adnoc says its ship was damaged, extent not disclosed (via The National)"
+  }
+ },
+ {
+  "cid": 4,
+  "verdict": "PASS",
+  "note": "MEE matches: Rubio at G7 in Paris Nov 10 ('absurd', 'not serious', 'working so well', 80-85%); Rezaei TV interview.",
+  "fix": {}
+ },
+ {
+  "cid": 5,
+  "verdict": "PASS",
+  "note": "MEE (Al Mayadeen interview, 'single speck', ships/subs) and TASS (European bases quote) match, Nov 11.",
+  "fix": {}
+ },
+ {
+  "cid": 7,
+  "verdict": "FIX",
+  "note": "The National gives no source for the six-dead toll (medics only identified the surgeon to Reuters); JPost reports hospital director told AP no warning came.",
+  "fix": {
+   "summary": "An overnight Israeli strike hit Nasser Medical Complex in Khan Younis, killing at least six including surgeon Dr Rezik Abushira, The National reports; medics identified the surgeon to Reuters. The IDF and Shin Bet said the hospital was used as a Hamas command centre and that they targeted Khan Yunis Brigade commander Muhammad Abu Ismail after warning hospital officials, according to the Jerusalem Post, which says the IDF had not confirmed his death. The hospital director told AP that no warning came before the attack, the Jerusalem Post reports.",
+   "humanCasualties": "At least 6 killed incl. surgeon Dr Rezik Abushira, about 20 wounded (The National, Nov 12); 6 killed, 28+ wounded (Hamas-linked Gazan media via Jerusalem Post)",
+   "deniedBy": [
+    "Nasser hospital director to AP: 'No warning came before the attack' (via Jerusalem Post)"
+   ]
+  }
+ },
+ {
+  "cid": 8,
+  "verdict": "PASS",
+  "note": "MEE matches Trump post Nov 12, Vance/Rezaei outreach and Iran's denial of scheduled talks.",
+  "fix": {}
+ },
+ {
+  "cid": 10,
+  "verdict": "FIX",
+  "note": "'Two drones' is only in Iran International; The National reports CENTCOM said no injuries or damage without a drone count.",
+  "fix": {
+   "summary": "The IRGC said it launched drones at Bahrain and destroyed a US early-warning radar, according to Iran International. The US military said it shot down two drones and that nothing was damaged, according to Iran International; The National reports a CENTCOM statement saying there were no injuries or damage."
+  }
+ },
+ {
+  "cid": 15,
+  "verdict": "PASS",
+  "note": "The National (six drones, Al Rifaa, BDF wording, first alerts since September, Saudi condemnation) and MEE (telecoms tower reason) match; US absent, fog=true correct.",
+  "fix": {}
+ },
+ {
+  "cid": 16,
+  "verdict": "FIX",
+  "note": "JPost (Nov 16) gives no arrival date for the carrier; event date is the report date, which misc should say.",
+  "fix": {
+   "misc": "Arrival date not stated; Jerusalem Post reported it on Nov 16. Carrier position not stated; coordinates are a placeholder for the Arabian Sea."
+  }
+ },
+ {
+  "cid": 18,
+  "verdict": "PASS",
+  "note": "The National (unnamed US official, self-defence, Nov 17; CENTCOM intercepts; Mehr no casualties) and TASS (Nafisi quote) match.",
+  "fix": {}
+ },
+ {
+  "cid": 19,
+  "verdict": "PASS",
+  "note": "The National matches: Adnoc L&S ship Tuesday Nov 17 evening, 1 missing 11 injured; Tara Gas Panama-flagged, India MFA 2 hospitalised 1 unaccounted; no attacker named.",
+  "fix": {}
+ },
+ {
+  "cid": 22,
+  "verdict": "PASS",
+  "note": "TASS (IDF/ISA 'targeted' op, ceasefire wording, Nov 18) and JPost (tanks near Nuseirat, 3 killed, Hamas quotes) match.",
+  "fix": {}
+ },
+ {
+  "cid": 23,
+  "verdict": "FIX",
+  "note": "Iran claims hits on US Patriot systems at Ali Al Salem; source has no US statement, so a directly involved side is unheard.",
+  "fix": {
+   "fog": true,
+   "missingSides": [
+    "United States (no statement in source on the claimed hits at Ali Al Salem)"
+   ]
+  }
+ },
+ {
+  "cid": 25,
+  "verdict": "PASS",
+  "note": "JPost matches: Senate 51-48 Nov 19, House had passed it, Collins/Murkowski/Paul for, Fetterman against, Kaine quote.",
+  "fix": {}
+ },
+ {
+  "cid": 26,
+  "verdict": "PASS",
+  "note": "The National matches: Saree claim, Saudi Civil Defence damage to PIF tower floors, falling-debris assessment, 'terrorist', no injuries, Nov 19.",
+  "fix": {}
+ },
+ {
+  "cid": 28,
+  "verdict": "PASS",
+  "note": "MEE matches: al-Malki 'special operation' at Hodeidah, Sanaa sites, Saada/Taiz; Houthis 41 killed; two missiles over Jizan; Nov 20.",
+  "fix": {}
+ },
+ {
+  "cid": 31,
+  "verdict": "PASS",
+  "note": "MEE matches: entry Fri Nov 20, Shia leaders' compromise, Qaani in Baghdad, unnamed officials on oil smuggling, KH source to AFP.",
+  "fix": {}
+ },
+ {
+  "cid": 32,
+  "verdict": "FIX",
+  "note": "Facts match The National (attack Sat Nov 21, Sitra, 2 injured, IRGC Riffa/Awali claim, Article 51); IRGC says US radars were targeted but no US statement in source.",
+  "fix": {
+   "fog": true,
+   "missingSides": [
+    "United States (no statement in source on the claimed Patriot radar targets)"
+   ]
+  }
+ },
+ {
+  "cid": 34,
+  "verdict": "PASS",
+  "note": "JPost matches Fox News interview quotes, Nov 22; no Iranian reply, fog=true correct.",
+  "fix": {}
+ },
+ {
+  "cid": 38,
+  "verdict": "PASS",
+  "note": "MEE matches: Nov 24, Saudi Civil Defence 11 wounded, coalition 'terrorist attack', no Houthi claim reported; The National page only adds coalition wording.",
+  "fix": {}
+ },
+ {
+  "cid": 39,
+  "verdict": "PASS",
+  "note": "Dawn/AFP matches: Abu Nahal killed in Rimal per interior ministry, 7 killed per Palestinian officials, Al-Mawasi police station, IDF 'struck terrorists', Nov 24.",
+  "fix": {}
+ },
+ {
+  "cid": 40,
+  "verdict": "PASS",
+  "note": "MEE (Houthi claims, Jazan minor damage per coalition, Argus two hits) and The National (Al Malki: Hodeidah/Saada/Amran, evacuation warning, four drones at Ras Tanura) together support it.",
+  "fix": {}
+ },
+ {
+  "cid": 42,
+  "verdict": "PASS",
+  "note": "Al Jazeera matches: Kuwait MoD 'heinous Iranian aggression', Italy MFA two Rheinmetall Italia technicians, Araghchi denial and joint investigation, Shekarchi, Albudaiwi, Nov 26.",
+  "fix": {}
+ },
+ {
+  "cid": 43,
+  "verdict": "PASS",
+  "note": "Al Jazeera matches: Energy Ministry projectile at Jazan refinery, Nepali worker killed, coalition blamed Houthis, no Houthi statement, Nov 26.",
+  "fix": {}
+ },
+ {
+  "cid": 45,
+  "verdict": "PASS",
+  "note": "MEE matches CENTCOM (Pacific Archer, Palau flag, Thursday Nov 26, stern hit, crew unharmed); Iran International describes the same unnamed bulk carrier.",
+  "fix": {}
+ },
+ {
+  "cid": 46,
+  "verdict": "FIX",
+  "note": "Dawn/AFP gives no strike date; MSF announced it Nov 28. Misc should say so.",
+  "fix": {
+   "misc": "Strike date not stated; MSF announced it on 28 Nov (Dawn/AFP). Clinic location not given; pin approximate."
+  }
+ },
+ {
+  "cid": 47,
+  "verdict": "FIX",
+  "note": "Dawn does not name Lahore as the venue (Lahore Corps Commander attended); the no-Yemen statement was the Foreign Office spokesperson last month; Houthis listed as missing so fog should be true.",
+  "fix": {
+   "city": "Pakistan (send-off venue not named; Lahore Corps Commander attended); deployment to Saudi Arabia",
+   "summary": "ISPR said in a 29 November statement that Pakistani troops were given a send-off on 28 November, attended by the Lahore Corps Commander, to bolster Saudi Arabia's defensive capabilities 'amid emerging security concerns', with no troop numbers given, Dawn reports. The day before, Makkah pact members Pakistan, Saudi Arabia and Turkiye met in Islamabad and condemned 'persistent and heinous' Houthi attacks in a joint statement read by Ishaq Dar, according to Al Jazeera. Pakistan's Foreign Office spokesperson said the previous month that its troops in Saudi Arabia would not cross into Yemen, Dawn reports.",
+   "claimedBy": [
+    "ISPR (Pakistan military)",
+    "Pakistan Deputy PM/FM Ishaq Dar (read Makkah pact joint statement, 27 Nov)",
+    "Pakistan Foreign Office spokesperson Sajjad Haider Khan (troops will not cross into Yemen, October)"
+   ],
+   "fog": true,
+   "misc": "Pin at Lahore, approximate; Dawn does not name the send-off venue."
+  }
+ },
+ {
+  "cid": 48,
+  "verdict": "FIX",
+  "note": "The National reports a Hamas response (Hazem Qassem: wants genuine ceasefire, committed to disarm), so fog/missingSides are wrong; Morocco/Kosovo/Albania and Mladenov quote come from The National, not UN News.",
+  "fix": {
+   "summary": "Israel's Security Cabinet approved the International Stabilization Force entering Gaza with the mission of disarming Hamas, the Jerusalem Post reports; Israel's Foreign Ministry called it an 'initial pilot' posting, per The National. On 30 November a senior official told the UN Security Council that Morocco, Kosovo and Albania would contribute troops, and Board of Peace envoy Mladenov called it a 'critical and meaningful step forward', The National reports. Hamas spokesman Hazem Qassem said the group wants a genuine ceasefire and remains committed to its agreement to disarm, the same report says; no date for ISF entry was given.",
+   "claimedBy": [
+    "Israel Security Cabinet",
+    "Israel Foreign Ministry ('initial pilot' ISF posting)",
+    "Board of Peace envoy Nickolay Mladenov",
+    "Hamas spokesman Hazem Qassem (via The National)"
+   ],
+   "missingSides": [],
+   "fog": false
+  }
+ },
+ {
+  "cid": 49,
+  "verdict": "PASS",
+  "note": "The National (Axios interview Sun Nov 29) and MEE (AP, regional officials, 'a step away') match; Israel and Iran unheard, fog=true correct.",
+  "fix": {}
+ },
+ {
+  "cid": 52,
+  "verdict": "PASS",
+  "note": "Al Jazeera matches: Dec 1 overnight attacks, Abed 80% and Hilltop Youth, Patriarchate 'acts of terror', IDF, Saar 1m shekels, Huckabee, al-Sheikh.",
+  "fix": {}
+ },
+ {
+  "cid": 53,
+  "verdict": "PASS",
+  "note": "The National matches: Dec 1 cabinet referral to Judicial Council, Oct 5 seizure, four ministers walked out, Raggi quote, US embassy, Sgt killed on Airport Road.",
+  "fix": {}
+ },
+ {
+  "cid": 54,
+  "verdict": "FIX",
+  "note": "Facts match Al Jazeera and MEE, but missingSides names Hezbollah and the Lebanese government (no response in either source) while fog=false.",
+  "fix": {
+   "fog": true
+  }
+ }
+]

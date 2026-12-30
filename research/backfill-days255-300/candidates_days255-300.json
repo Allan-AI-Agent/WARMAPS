@@ -1,0 +1,4584 @@
+[
+ {
+  "date": "2026-11-09",
+  "day": 255,
+  "type": "political",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.9,
+  "lng": -77.04,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Donald Trump (US President), Truth Social and White House briefing room"
+  ],
+  "deniedBy": [
+   "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, on X (denies talks are under way)"
+  ],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "After meeting Qatari Prime Minister Sheikh Mohammed bin Abdulrahman at the White House, Trump said renewed military action against Iran 'seems to be quite unlikely' but the US is 'locked and loaded', and spoke of 'positive momentum' toward ending the war, according to The National. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, posted on X late the same day telling Washington to stop 'manufacturing FAKE NEWS about imaginary talks' and to 'SURRENDER' to Iran's seven conditions, according to Middle East Eye.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/us/2026/11/09/trump-meets-qatari-pm-and-calls-renewed-military-action-on-iran-quite-unlikely/",
+    "published": "2026-11-09"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-senior-official-stop-manufacturing-fake-news-about-imaginary",
+    "published": "2026-11-09"
+   }
+  ],
+  "cid": 0,
+  "check": "PASS",
+  "checkNote": "The National and MEE support Trump quotes (Truth Social + briefing room, Nov 9) and Rezaei X post late Nov 9."
+ },
+ {
+  "date": "2026-11-09",
+  "day": 255,
+  "type": "energy",
+  "city": "Madinah region (East-West Pipeline)",
+  "country": "Saudi Arabia",
+  "lat": 24.5,
+  "lng": 39.6,
+  "attacker": "Not named in source",
+  "weapon": "Not specified",
+  "target": "East-West oil pipeline (Hormuz bypass route)",
+  "structuralDmg": "Fires, extinguished by emergency teams; no disruption to operations (Saudi Energy Ministry)",
+  "humanCasualties": "None (Saudi Energy Ministry, Nov 9)",
+  "claimedBy": [
+   "Saudi Ministry of Energy"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Attacker not identified; no claim of responsibility in source"
+  ],
+  "fog": true,
+  "summary": "The Saudi Energy Ministry said the East-West Pipeline was hit in the Madinah region, causing fires that were put out, with no injuries, deaths or disruption to operations, according to Middle East Eye. The source does not say who carried out the strike and reports no claim of responsibility.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-energy-ministry-east-west-pipeline-hit-madinah-region",
+    "published": "2026-11-09"
+   }
+  ],
+  "misc": "Coordinates approximate (Madinah region).",
+  "cid": 1,
+  "check": "PASS",
+  "checkNote": "MEE 9 Nov: Saudi Energy Ministry says pipeline targeted Monday (Nov 9), fires out, no injuries/disruption; no attacker named."
+ },
+ {
+  "date": "2026-11-09",
+  "day": 255,
+  "type": "intel",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.86,
+  "lng": 2.35,
+  "attacker": "IRGC-affiliated cyber unit 'Shahid Kaveh' (as alleged by France)",
+  "weapon": "Cyberattack",
+  "target": "Connected refrigerators and freezers in French supermarkets (attack of Oct 11)",
+  "structuralDmg": "Temperatures raised to as high as 50C overnight, causing fires and food spoilage (per Jerusalem Post account of French statements)",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "French Foreign Minister Jean-Noel Barrot",
+   "Paris prosecutor's office (sought international arrest warrants for the unit's leader and two deputies)"
+  ],
+  "deniedBy": [
+   "Iranian Foreign Minister Abbas Araghchi on X, Nov 10: France is 'shifting blame for its failures onto others'"
+  ],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "French Foreign Minister Jean-Noel Barrot accused the IRGC of an October 11 cyberattack on connected supermarket fridges and said there would be consequences, and the Paris prosecutor sought arrest warrants for leaders of the IRGC-linked 'Shahid Kaveh' unit, according to the Jerusalem Post. Iranian Foreign Minister Abbas Araghchi replied on X on Nov 10 that France was 'shifting blame for its failures onto others', according to Middle East Eye.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/international/article-914364",
+    "published": "2026-11-09"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/france-shifting-blame-cyberattack-supermarket-fridges-iran-says",
+    "published": "2026-11-10"
+   }
+  ],
+  "cid": 2,
+  "check": "PASS",
+  "checkNote": "JPost (Barrot, Paris prosecutor, Shahid Kaveh, Oct 11, 50C) and MEE (Araghchi on X, Nov 10) match."
+ },
+ {
+  "date": "2026-11-10",
+  "day": 256,
+  "type": "naval",
+  "city": "Strait of Hormuz / UAE waters",
+  "country": "International waters",
+  "lat": 26.4,
+  "lng": 56.1,
+  "attacker": "Not attributed by victims; IRGC says tankers hit mines on routes not authorized by Iran",
+  "weapon": "Naval mines (per IRGC); unspecified for Adnoc ship",
+  "target": "Commercial tankers; an Adnoc L&S Emirati ship",
+  "structuralDmg": "IRGC says the third tanker to hit a mine is on fire (via TASS); Adnoc says its ship was damaged, extent not disclosed (via The National)",
+  "humanCasualties": "Not reported",
+  "claimedBy": [
+   "IRGC Navy via Telegram (relayed by TASS)",
+   "Adnoc Logistics and Services (ship attacked in UAE waters)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Ship owners/flag states of the mined tankers (unnamed)"
+  ],
+  "fog": true,
+  "summary": "The IRGC Navy said on Telegram that a third tanker hit a mine and caught fire in the eastern Strait of Hormuz on the afternoon of Nov 10, saying the ship used a route not authorized by Iran, according to TASS. Separately, Adnoc Logistics and Services said one of its ships was attacked and damaged in UAE territorial waters that afternoon, without saying what hit it or giving casualty details, according to The National.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2215747",
+    "published": "2026-11-10"
+   },
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/business/energy/2026/11/10/uae-ship-attacked-and-damaged-in-arabian-gulf/",
+    "published": "2026-11-10"
+   }
+  ],
+  "misc": "Coordinates approximate (Hormuz).",
+  "cid": 3,
+  "check": "FIX",
+  "checkNote": "TASS reports IRGC said a 'third tanker' hit a mine and is on fire (one ship described), not three tankers on fire; MEE is not a source of this event."
+ },
+ {
+  "date": "2026-11-10",
+  "day": 256,
+  "type": "political",
+  "city": "Paris (G7 foreign ministers)",
+  "country": "France",
+  "lat": 48.86,
+  "lng": 2.35,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "US Secretary of State Marco Rubio",
+   "Mohsen Rezaei, Iran SNSC secretary (TV interview)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "At a G7 foreign ministers' meeting in Paris, Rubio called Iran's terms for a settlement 'absurd' and 'not serious', said the US was not seeking to restart major combat because economic pressure was 'working so well', and claimed Hormuz flows reach 80-85% of pre-war levels on some nights, according to Middle East Eye. Mohsen Rezaei said in a TV interview that Iran is not negotiating with the US and stands by its seven-point proposal, according to the same report.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/us-says-no-need-new-attacks-says-irans-peace-terms-are-absurd",
+    "published": "2026-11-10"
+   }
+  ],
+  "cid": 4,
+  "check": "PASS",
+  "checkNote": "MEE matches: Rubio at G7 in Paris Nov 10 ('absurd', 'not serious', 'working so well', 80-85%); Rezaei TV interview."
+ },
+ {
+  "date": "2026-11-11",
+  "day": 257,
+  "type": "political",
+  "city": "Tehran",
+  "country": "Iran",
+  "lat": 35.69,
+  "lng": 51.39,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Mohsen Rezaei, Iran SNSC secretary, interview with Al Mayadeen"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Mohsen Rezaei told Al Mayadeen that Iran will not let 'a single speck' of enriched uranium leave the country and wants it for nuclear-powered ships and submarines, according to Middle East Eye. He also said, according to TASS, 'We may even strike at some American military bases in European countries' if US planes take off from them to bomb Iran.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-refuses-surrender-enriched-uranium-threatens-strike-us-bases-europe",
+    "published": "2026-11-11"
+   },
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2216573",
+    "published": "2026-11-11"
+   }
+  ],
+  "misc": "Location set to Tehran; interview venue not stated.",
+  "cid": 5,
+  "check": "PASS",
+  "checkNote": "MEE (Al Mayadeen interview, 'single speck', ships/subs) and TASS (European bases quote) match, Nov 11."
+ },
+ {
+  "date": "2026-11-10",
+  "day": 256,
+  "type": "hez",
+  "city": "Batroun-Bcharre highlands",
+  "country": "Lebanon",
+  "lat": 34.25,
+  "lng": 35.95,
+  "attacker": "Lebanese Internal Security Forces (arrests)",
+  "weapon": "N/A",
+  "target": "Five Hezbollah members",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Lebanese PM Nawaf Salam (statement from Turkey)",
+   "Lebanese Internal Security Forces"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Hezbollah (no statement on the arrests in source)"
+  ],
+  "fog": true,
+  "summary": "Lebanon's Internal Security Forces arrested five Hezbollah members carrying maps and documents in the Batroun-Bcharre highlands of northern Lebanon, according to the Jerusalem Post. PM Nawaf Salam said 'The era of impunity is over'; the source reports no Hezbollah statement on the arrests.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-914581",
+    "published": "2026-11-11"
+   }
+  ],
+  "misc": "Jerusalem Post (Nov 11) says the arrests were made on Tuesday (Nov 10), citing Al-Modon. Coordinates approximate.",
+  "cid": 6,
+  "check": "FIX",
+  "checkNote": "JPost (Nov 11, Wed) says the ISF patrol made the arrests 'on Tuesday' = Nov 10, Day 256."
+ },
+ {
+  "date": "2026-11-12",
+  "day": 258,
+  "type": "isr",
+  "city": "Khan Younis (Nasser Medical Complex)",
+  "country": "Gaza",
+  "lat": 31.35,
+  "lng": 34.3,
+  "attacker": "Israel (IDF/Shin Bet)",
+  "weapon": "Air strike",
+  "target": "Nasser hospital; IDF says Hamas Khan Yunis Brigade commander Muhammad Abu Ismail",
+  "structuralDmg": "Surgery department on 2nd floor of Al Yasin building badly damaged (Gaza Civil Defence)",
+  "humanCasualties": "At least 6 killed incl. surgeon Dr Rezik Abushira, about 20 wounded (The National, Nov 12); 6 killed, 28+ wounded (Hamas-linked Gazan media via Jerusalem Post)",
+  "claimedBy": [
+   "IDF / Shin Bet (target a Hamas command centre and Khan Yunis Brigade commander)",
+   "Gaza Civil Defence and medics (casualties)",
+   "Hamas-linked Gaza Health Ministry (surgeon and a 13-year-old among dead, per Jerusalem Post)"
+  ],
+  "deniedBy": [
+   "Nasser hospital director to AP: 'No warning came before the attack' (via Jerusalem Post)"
+  ],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "An overnight Israeli strike hit Nasser Medical Complex in Khan Younis, killing at least six including surgeon Dr Rezik Abushira, The National reports; medics identified the surgeon to Reuters. The IDF and Shin Bet said the hospital was used as a Hamas command centre and that they targeted Khan Yunis Brigade commander Muhammad Abu Ismail after warning hospital officials, according to the Jerusalem Post, which says the IDF had not confirmed his death. The hospital director told AP that no warning came before the attack, the Jerusalem Post reports.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/11/12/israeli-strike-on-gaza-hospital-kills-surgeon-and-at-least-five-others/",
+    "published": "2026-11-12"
+   },
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/defense-news/article-914652",
+    "published": "2026-11-12"
+   }
+  ],
+  "cid": 7,
+  "check": "FIX",
+  "checkNote": "The National gives no source for the six-dead toll (medics only identified the surgeon to Reuters); JPost reports hospital director told AP no warning came."
+ },
+ {
+  "date": "2026-11-12",
+  "day": 258,
+  "type": "political",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.9,
+  "lng": -77.04,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Donald Trump, social media post"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Trump wrote 'We don't need a deal with Iran. Those days have long since passed', saying the US has 'their money' and 'their Strait', and redirected Vice President JD Vance to domestic work after Vance had sought a meeting with Mohsen Rezaei, according to Middle East Eye. Iran officially denied any talks were scheduled, the same report says.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/trump-sidelines-vance-iran-talks-says-no-need-negotiate",
+    "published": "2026-11-12"
+   }
+  ],
+  "cid": 8,
+  "check": "PASS",
+  "checkNote": "MEE matches Trump post Nov 12, Vance/Rezaei outreach and Iran's denial of scheduled talks."
+ },
+ {
+  "date": "2026-11-12",
+  "day": 258,
+  "type": "us",
+  "city": "Sirik, Hormozgan",
+  "country": "Iran",
+  "lat": 26.52,
+  "lng": 57.1,
+  "attacker": "'Enemy' (unnamed, per Iranian official sources)",
+  "weapon": "Not specified",
+  "target": "Sirik area",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "IRNA (Iranian state news agency), citing official sources"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "United States",
+   "Israel"
+  ],
+  "fog": true,
+  "summary": "IRNA reported that Sirik in Hormozgan province was hit by an 'enemy' military strike, without detailing damage or casualties, according to the Jerusalem Post. The source contains no US or Israeli comment. Iran later said its Nov 15 Bahrain drone strike answered a US attack on a telecoms tower in southern Iran (see Nov 15).",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-914775",
+    "published": "2026-11-12"
+   }
+  ],
+  "misc": "Type 'us' is provisional: Iran did not name the attacker in this source.",
+  "cid": 9,
+  "check": "PASS",
+  "checkNote": "JPost/Reuters Nov 12: IRNA citing official sources says Sirik hit by 'enemy' strike, no damage details, no US/Israel comment. Last sentence cross-references another event and is attributed to Iran."
+ },
+ {
+  "date": "2026-11-13",
+  "day": 259,
+  "type": "iran",
+  "city": "Bahrain",
+  "country": "Bahrain",
+  "lat": 26.07,
+  "lng": 50.55,
+  "attacker": "IRGC",
+  "weapon": "Drones",
+  "target": "US early-warning radar in Bahrain (per IRGC)",
+  "structuralDmg": "IRGC claims radar destroyed; US military says nothing damaged",
+  "humanCasualties": "None reported (CENTCOM: no injuries)",
+  "claimedBy": [
+   "IRGC"
+  ],
+  "deniedBy": [
+   "US military / CENTCOM: two drones shot down, no damage"
+  ],
+  "carriedBy": [
+   "Iran International (exile/opposition outlet)",
+   "The National (UAE)"
+  ],
+  "missingSides": [],
+  "fog": false,
+  "summary": "The IRGC said it launched drones at Bahrain and destroyed a US early-warning radar, according to Iran International. The US military said it shot down two drones and that nothing was damaged, according to Iran International; The National reports a CENTCOM statement saying there were no injuries or damage.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Iran International (exile/opposition outlet)",
+    "url": "https://www.iranintl.com/en/202611137770",
+    "published": "2026-11-13"
+   },
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/11/13/iran-war-live-us-bahrain-trump-centcom/",
+    "published": "2026-11-13"
+   }
+  ],
+  "misc": "Coordinates approximate (Bahrain).",
+  "cid": 10,
+  "check": "FIX",
+  "checkNote": "'Two drones' is only in Iran International; The National reports CENTCOM said no injuries or damage without a drone count."
+ },
+ {
+  "date": "2026-11-13",
+  "day": 259,
+  "type": "political",
+  "city": "UN Security Council, New York",
+  "country": "United States",
+  "lat": 40.75,
+  "lng": -73.97,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "25 seafarers killed in 134 confirmed maritime incidents since February, to Nov 11 (IMO via Khiari)",
+  "claimedBy": [
+   "GCC Secretary General Jasem Al Budaiwi",
+   "UN Assistant Secretary-General Khaled Khiari citing IMO figures",
+   "Iranian Deputy UN Ambassador Gholamhossein Darzi"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "At the UN Security Council, GCC Secretary General Jasem Al Budaiwi said the GCC holds Iran fully responsible for attacks on Gulf states, demanded full compensation and called for Hormuz shipping to return to its pre-Feb 28 state, according to The National. Iran's Deputy Ambassador Gholamhossein Darzi said Gulf states 'facilitated the US aggression against Iran' and 'must be held accountable', the same report says. UN Assistant Secretary-General Khaled Khiari, citing IMO data to Nov 11, said 25 seafarers have died in 134 confirmed maritime incidents since the war began and that October had the most incidents, according to Middle East Eye.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/11/14/gcc-iran-compensation-attacks/",
+    "published": "2026-11-14"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-says-imo-confirms-25-seafarer-deaths-iran-war-began",
+    "published": "2026-11-14"
+   }
+  ],
+  "cid": 11,
+  "check": "FIX",
+  "checkNote": "The National reports Iran's reply at the session (Deputy Ambassador Gholamhossein Darzi), so Iran is heard; figures (25 deaths, 134 incidents to Nov 11, October peak) match MEE; session Fri Nov 13."
+ },
+ {
+  "date": "2026-11-13",
+  "day": 259,
+  "type": "political",
+  "city": "Istanbul",
+  "country": "Turkey",
+  "lat": 41.01,
+  "lng": 28.98,
+  "attacker": "N/A - agreement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Turkish presidency"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Turkey and Qatar signed a mutual defence agreement in Istanbul, obliging each to come to the other's defence, during Emir Sheikh Tamim's visit to President Erdogan, according to Middle East Eye citing the Turkish presidency.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/turkey-and-qatar-sign-mutual-defence-agreement",
+    "published": "2026-11-13"
+   }
+  ],
+  "cid": 12,
+  "check": "PASS",
+  "checkNote": "MEE Nov 13: Turkish presidency announced mutual defence pact signed in Istanbul on Friday during Emir Tamim's visit."
+ },
+ {
+  "date": "2026-11-14",
+  "day": 260,
+  "type": "naval",
+  "city": "Strait of Hormuz",
+  "country": "International waters",
+  "lat": 26.4,
+  "lng": 56.3,
+  "attacker": "Not attributed; Iran's navy and IRGC say tankers hit mines",
+  "weapon": "Naval mines (per Iran)",
+  "target": "Three oil tankers (unnamed)",
+  "structuralDmg": "Fires on all three ships (Iranian state broadcaster)",
+  "humanCasualties": "Not reported",
+  "claimedBy": [
+   "IRGC and Iranian Navy via Iranian state broadcaster"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Ship operators/flag states (unnamed)"
+  ],
+  "fog": true,
+  "summary": "Iran's navy and the IRGC said three oil tankers, including a supertanker, caught fire after hitting mines in and east of the Strait of Hormuz, according to Middle East Eye. Separately, UKMTO's weekly overview said at least seven tankers were attacked in and around Hormuz in the week to Nov 11 and transits were about 65% below pre-war levels, according to Middle East Eye.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-three-tankers-hit-mines-hormuz-fire",
+    "published": "2026-11-14"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-seven-hormuz-tanker-attacks-recorded-week",
+    "published": "2026-11-14"
+   }
+  ],
+  "misc": "Coordinates approximate.",
+  "cid": 13,
+  "check": "PASS",
+  "checkNote": "MEE 14 Nov: IRGC navy (two tankers, one a supertanker, south of strait) and regular navy (third, east of strait) statements via state broadcaster; UKMTO 7 tankers week to Nov 11, ~65% below pre-war."
+ },
+ {
+  "date": "2026-11-14",
+  "day": 260,
+  "type": "isr",
+  "city": "Southern Gaza",
+  "country": "Gaza",
+  "lat": 31.3,
+  "lng": 34.27,
+  "attacker": "Israel (IDF/Shin Bet)",
+  "weapon": "Air strike",
+  "target": "Samir Mahmoud Abu Younis, Hamas Rafah Brigade commander",
+  "structuralDmg": "N/A",
+  "humanCasualties": "Commander killed (both IDF and Hamas say so); other casualties not reported in source",
+  "claimedBy": [
+   "IDF and Shin Bet",
+   "Hamas (calls it an 'Israeli assassination operation')"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "The Israeli army and Shin Bet said an overnight strike in southern Gaza killed Samir Mahmoud Abu Younis, who they said had led Hamas's Rafah Brigade for about two months, according to The National. Hamas said in a statement on Sunday that he was killed on Saturday in an 'Israeli assassination operation', the same report says.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/11/15/senior-hamas-military-commander-killed-in-israeli-strike-in-southern-gaza/",
+    "published": "2026-11-15"
+   }
+  ],
+  "misc": "Strike reported as Saturday (Nov 14) overnight; Hamas announced Nov 15. Coordinates approximate.",
+  "cid": 14,
+  "check": "FIX",
+  "checkNote": "Source matches, but summary says 'Hamas confirmed his death' in own voice and 'accusing him of directing attacks' is not in the page; reword to what each side said."
+ },
+ {
+  "date": "2026-11-15",
+  "day": 261,
+  "type": "iran",
+  "city": "Riffa",
+  "country": "Bahrain",
+  "lat": 26.13,
+  "lng": 50.55,
+  "attacker": "IRGC",
+  "weapon": "Six drones (per IRGC)",
+  "target": "US air defence radar at Al Rifaa helicopter base (per IRGC)",
+  "structuralDmg": "Bahrain says attacks intercepted; no damage reported",
+  "humanCasualties": "None reported",
+  "claimedBy": [
+   "IRGC (says response to US attack on a telecoms tower in southern Iran)"
+  ],
+  "deniedBy": [
+   "Bahrain Defence Force: attacks intercepted before reaching objectives"
+  ],
+  "carriedBy": [
+   "Saudi Foreign Ministry condemnation"
+  ],
+  "missingSides": [
+   "United States (no statement in sources)"
+  ],
+  "fog": true,
+  "summary": "The IRGC said it launched six drones at a US air defence radar at Al Rifaa base in Bahrain, which it called retaliation for a US attack on a telecoms tower in southern Iran, according to The National and Middle East Eye. The Bahrain Defence Force said it intercepted 'a number of Iranian aerial attacks', and Bahrain issued its first nationwide alerts since September; Saudi Arabia condemned the attacks, according to The National.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/11/15/bahrain-issues-first-nationwide-alert-in-months-as-iran-claims-attack-on-base-hosting-us-helicopters/",
+    "published": "2026-11-15"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-said-bahrain-drone-strike-response-us-aggression-southern-iran",
+    "published": "2026-11-15"
+   }
+  ],
+  "cid": 15,
+  "check": "PASS",
+  "checkNote": "The National (six drones, Al Rifaa, BDF wording, first alerts since September, Saudi condemnation) and MEE (telecoms tower reason) match; US absent, fog=true correct."
+ },
+ {
+  "date": "2026-11-16",
+  "day": 262,
+  "type": "naval",
+  "city": "CENTCOM area (Arabian Sea region)",
+  "country": "International waters",
+  "lat": 22.0,
+  "lng": 62.0,
+  "attacker": "N/A - deployment",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Jerusalem Post, citing a source familiar with the details (troop figure)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Pentagon (no official statement in source)",
+   "Iran"
+  ],
+  "fog": true,
+  "summary": "The USS Theodore Roosevelt arrived in the CENTCOM area, making three US carriers in the Middle East, with about 53,000 US troops in the region, according to the Jerusalem Post, which attributes the troop figure to an unnamed source. The article includes no Iranian government statement.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-915088",
+    "published": "2026-11-16"
+   }
+  ],
+  "misc": "Arrival date not stated; Jerusalem Post reported it on Nov 16. Carrier position not stated; coordinates are a placeholder for the Arabian Sea.",
+  "cid": 16,
+  "check": "FIX",
+  "checkNote": "JPost (Nov 16) gives no arrival date for the carrier; event date is the report date, which misc should say."
+ },
+ {
+  "date": "2026-11-16",
+  "day": 262,
+  "type": "isr",
+  "city": "Ein al-Duyuk al-Tahta (west of Jericho)",
+  "country": "West Bank",
+  "lat": 31.88,
+  "lng": 35.43,
+  "attacker": "Israeli settlers (per eyewitnesses)",
+  "weapon": "Gunfire",
+  "target": "Palestinian family home",
+  "structuralDmg": "N/A",
+  "humanCasualties": "Fidda Fheidat, 73, killed; 8 family members wounded (eyewitnesses via Middle East Eye, Nov 17)",
+  "claimedBy": [
+   "Eyewitnesses and relative Ahmad Fheidat, to Middle East Eye"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Israeli military/police (no statement in source)"
+  ],
+  "fog": true,
+  "summary": "Eyewitnesses told Middle East Eye that armed settlers entered a home in Ein al-Duyuk al-Tahta near Jericho overnight on Monday and shot dead 73-year-old Fidda Fheidat, wounding eight relatives including children. The source contains no Israeli military or police statement.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-kill-palestinian-grandmother-her-home-jericho",
+    "published": "2026-11-17"
+   }
+  ],
+  "cid": 17,
+  "check": "PASS",
+  "checkNote": "MEE 17 Nov: eyewitnesses and brother-in-law Ahmad Fheidat say armed settlers entered home Monday night, Fidda Fheidat (73) killed, 8 relatives wounded; no Israeli statement."
+ },
+ {
+  "date": "2026-11-17",
+  "day": 263,
+  "type": "us",
+  "city": "Qeshm Island",
+  "country": "Iran",
+  "lat": 26.95,
+  "lng": 56.27,
+  "attacker": "United States",
+  "weapon": "US warplanes, precision munitions (per US official)",
+  "target": "IRGC missile launch site (per US official)",
+  "structuralDmg": "No damage to infrastructure or essential services (Hormozgan deputy governor Ahmad Nafisi)",
+  "humanCasualties": "No casualties (Mehr, per The National)",
+  "claimedBy": [
+   "Unnamed US military official ('self-defence' strike)"
+  ],
+  "deniedBy": [
+   "Hormozgan Deputy Governor Ahmad Nafisi: attack caused no harm to vital infrastructure"
+  ],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "A US military official said US jets struck an IRGC missile launch site on Qeshm Island in 'self-defence' after Iranian aggression against US personnel, while CENTCOM said drones fired at a US radar in Bahrain were intercepted, according to The National. Hormozgan deputy governor Ahmad Nafisi said the attack caused no damage to residential or vital infrastructure, according to TASS.",
+  "tier": "milestone",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/us/2026/11/17/us-jets-strike-irgc-missile-launch-site-on-irans-qeshm-island-in-self-defence/",
+    "published": "2026-11-17"
+   },
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2219877",
+    "published": "2026-11-17"
+   }
+  ],
+  "cid": 18,
+  "check": "PASS",
+  "checkNote": "The National (unnamed US official, self-defence, Nov 17; CENTCOM intercepts; Mehr no casualties) and TASS (Nafisi quote) match."
+ },
+ {
+  "date": "2026-11-17",
+  "day": 263,
+  "type": "naval",
+  "city": "Strait of Hormuz",
+  "country": "International waters",
+  "lat": 26.5,
+  "lng": 56.4,
+  "attacker": "Not attributed in source",
+  "weapon": "Not specified",
+  "target": "Adnoc L&S vessel; Panama-flagged gas tanker Tara Gas",
+  "structuralDmg": "N/A",
+  "humanCasualties": "Adnoc ship: 1 missing, 11 injured (Adnoc L&S); Tara Gas: 2 hospitalised, 1 unaccounted for (India's Foreign Ministry), as of Nov 18",
+  "claimedBy": [
+   "Adnoc Logistics and Services",
+   "India's Foreign Ministry (Tara Gas crew)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Attacker not named in source"
+  ],
+  "fog": true,
+  "summary": "Adnoc Logistics and Services said one of its vessels was attacked while transiting Hormuz on Tuesday evening, leaving one crew member missing and 11 injured, according to The National. The Panama-flagged gas tanker Tara Gas was also struck, with India's Foreign Ministry reporting two crew hospitalised and one unaccounted for; the source does not say who carried out either attack.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/business/energy/2026/11/18/adnoc-ls-ship-attacked-at-strait-of-hormuz-with-one-crew-member-missing/",
+    "published": "2026-11-18"
+   }
+  ],
+  "cid": 19,
+  "check": "PASS",
+  "checkNote": "The National matches: Adnoc L&S ship Tuesday Nov 17 evening, 1 missing 11 injured; Tara Gas Panama-flagged, India MFA 2 hospitalised 1 unaccounted; no attacker named."
+ },
+ {
+  "date": "2026-11-17",
+  "day": 263,
+  "type": "intel",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.9,
+  "lng": -77.04,
+  "attacker": "N/A - allegation",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Leaked US intelligence report via CNN (as described by The National)",
+   "Donald Trump (speaking in the Philippines)"
+  ],
+  "deniedBy": [
+   "Iranian Foreign Ministry spokesman Esmaeil Baghaei on X: 'fabricated media narrative'"
+  ],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "A leaked US intelligence report described to CNN alleged Iran could detonate a 'dirty bomb' in Washington; Trump said Iran would 'pay a price the likes of which no country has ever paid' if so, according to The National. Iranian Foreign Ministry spokesman Esmaeil Baghaei called it a 'fabricated media narrative' meant to build cover for further aggression, according to TASS.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/11/17/iran-will-pay-a-price-if-dirty-bomb-is-detonated-in-us/",
+    "published": "2026-11-17"
+   },
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2219735",
+    "published": "2026-11-17"
+   }
+  ],
+  "cid": 20,
+  "check": "PASS",
+  "checkNote": "The National: report leaked to CNN, Trump quote in Philippines Nov 17; TASS: Baghaei on X 'fabricated media narrative ... propagated by CNN'."
+ },
+ {
+  "date": "2026-11-17",
+  "day": 263,
+  "type": "political",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.51,
+  "lng": -0.13,
+  "attacker": "N/A - sanctions",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "UK government"
+  ],
+  "deniedBy": [
+   "Israeli caretaker FM Gideon Saar: Israel will take countermeasures"
+  ],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "The UK sanctioned eight Israeli companies involved in planning and building West Bank settlements, according to Middle East Eye. Israeli caretaker Foreign Minister Gideon Saar wrote on X that 'Israel will take countermeasures against the British move', the same report says.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-vows-retaliation-after-uk-sanctions-firms-west-bank-settlements",
+    "published": "2026-11-17"
+   }
+  ],
+  "cid": 21,
+  "check": "PASS",
+  "checkNote": "MEE 17 Nov: UK sanctioned eight Israeli settlement-linked firms; Saar on X 'Israel will take countermeasures against the British move'."
+ },
+ {
+  "date": "2026-11-18",
+  "day": 264,
+  "type": "isr",
+  "city": "Central Gaza (west of Yellow Line, near Nuseirat)",
+  "country": "Gaza",
+  "lat": 31.45,
+  "lng": 34.39,
+  "attacker": "Israel (IDF and Shin Bet)",
+  "weapon": "Tanks and armoured vehicles; air strike",
+  "target": "Hamas tunnel network (per IDF)",
+  "structuralDmg": "N/A",
+  "humanCasualties": "3 killed across Gaza on Nov 18 incl. 1 near the raid (Palestinian medics via Jerusalem Post)",
+  "claimedBy": [
+   "IDF/ISA statement (via TASS)",
+   "Palestinian medics (casualties)"
+  ],
+  "deniedBy": [
+   "Hamas: 'dangerous escalation' and ceasefire violation"
+  ],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "The IDF and Shin Bet said they began a 'targeted' operation west of the Yellow Line in central Gaza to dismantle a tunnel threatening troops, saying forces act 'in accordance with the ceasefire agreement', according to TASS. The Jerusalem Post reports tanks advanced near Nuseirat for the first time since the 2025 ceasefire, Palestinian medics reported three killed that day, and Hamas called it a 'dangerous escalation' and a ceasefire violation.",
+  "tier": "milestone",
+  "sources": [
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2220809",
+    "published": "2026-11-18"
+   },
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/defense-news/article-915349",
+    "published": "2026-11-18"
+   }
+  ],
+  "cid": 22,
+  "check": "PASS",
+  "checkNote": "TASS (IDF/ISA 'targeted' op, ceasefire wording, Nov 18) and JPost (tanks near Nuseirat, 3 killed, Hamas quotes) match."
+ },
+ {
+  "date": "2026-11-18",
+  "day": 264,
+  "type": "iran",
+  "city": "Ali Al Salem air base",
+  "country": "Kuwait",
+  "lat": 29.35,
+  "lng": 47.52,
+  "attacker": "Iran (Iranian military)",
+  "weapon": "Drones",
+  "target": "US Patriot systems and launchers at Ali Al Salem (per Iran); also attacks on Bahrain",
+  "structuralDmg": "Kuwait says explosions were interceptions; no damage reported",
+  "humanCasualties": "None reported",
+  "claimedBy": [
+   "Iranian military",
+   "Army commander Maj Gen Amir Hatami (warning)"
+  ],
+  "deniedBy": [
+   "Kuwaiti military: drones intercepted",
+   "Bahrain military: several Iranian attacks intercepted"
+  ],
+  "carriedBy": [
+   "UAE, Qatar, Jordan condemnations"
+  ],
+  "missingSides": [
+   "United States (no statement in source on the claimed hits at Ali Al Salem)"
+  ],
+  "fog": true,
+  "summary": "Iran's military said its drones hit US Patriot systems and launchers at Ali Al Salem in Kuwait, a day after the US strike on Qeshm, according to The National. Kuwait said the explosions heard were interceptions and its Foreign Ministry condemned 'criminal Iranian attacks'; Bahrain said it intercepted several Iranian attacks before dawn, the same report says.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/11/18/iran-attacks-kuwait-in-widening-escalation/",
+    "published": "2026-11-18"
+   }
+  ],
+  "cid": 23,
+  "check": "FIX",
+  "checkNote": "Iran claims hits on US Patriot systems at Ali Al Salem; source has no US statement, so a directly involved side is unheard."
+ },
+ {
+  "date": "2026-11-18",
+  "day": 264,
+  "type": "political",
+  "city": "Israel",
+  "country": "Israel",
+  "lat": 31.78,
+  "lng": 35.22,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Israeli Defence Minister Israel Katz"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Lebanese government",
+   "Syrian government",
+   "Hamas (responses not in source)"
+  ],
+  "fog": true,
+  "summary": "Israeli Defence Minister Israel Katz said Israel will keep occupying territory in Gaza, Lebanon and Syria indefinitely until Hamas, Hezbollah and 'jihadist threats from Syria' are dismantled, and would expand if fighting continues, according to Middle East Eye.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-minister-says-israel-will-indefinitely-occupy-gaza",
+    "published": "2026-11-18"
+   }
+  ],
+  "misc": "Venue not stated; Jerusalem coordinates used as placeholder.",
+  "cid": 24,
+  "check": "PASS",
+  "checkNote": "MEE 18 Nov: Katz spoke Wednesday (Nov 18), paraphrased; only 'jihadist threats from Syria' quoted, as in summary; no venue given."
+ },
+ {
+  "date": "2026-11-19",
+  "day": 265,
+  "type": "political",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.89,
+  "lng": -77.01,
+  "attacker": "N/A - vote",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "US Senate vote record as reported by Jerusalem Post"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "The US Senate rejected 51-48 a war powers resolution, already passed by the House, that would have directed Trump to end the Iran war or get congressional approval, according to the Jerusalem Post. Republicans Collins, Murkowski and Paul voted for it and Democrat Fetterman against; Sen. Tim Kaine said the war's unpopularity was clear in the Nov 3 election results.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/american-politics/article-915540",
+    "published": "2026-11-19"
+   }
+  ],
+  "cid": 25,
+  "check": "PASS",
+  "checkNote": "JPost matches: Senate 51-48 Nov 19, House had passed it, Collins/Murkowski/Paul for, Fetterman against, Kaine quote."
+ },
+ {
+  "date": "2026-11-19",
+  "day": 265,
+  "type": "global",
+  "city": "Riyadh",
+  "country": "Saudi Arabia",
+  "lat": 24.76,
+  "lng": 46.64,
+  "attacker": "Houthis (Ansarullah)",
+  "weapon": "Cruise missiles (per Houthi spokesman)",
+  "target": "Riyadh financial district (PIF Tower) and King Khalid airport (per Houthis)",
+  "structuralDmg": "Several floors of PIF Tower and nearby buildings damaged (Saudi Civil Defence)",
+  "humanCasualties": "No injuries reported",
+  "claimedBy": [
+   "Houthi military spokesman Yahya Saree",
+   "Saudi Civil Defence (damage)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Houthi spokesman Yahya Saree said cruise missiles 'directly hit' King Khalid airport and Riyadh's financial centre in response to Saudi strikes in Yemen, according to The National. Saudi Civil Defence said several floors of the Public Investment Fund tower and nearby buildings were damaged, the coalition initially attributed damage to falling debris, and Riyadh called it a 'terrorist' attack.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/11/19/saudi-sovereign-wealth-fund-tower-in-riyadh-damaged-in-houthi-strike/",
+    "published": "2026-11-19"
+   }
+  ],
+  "cid": 26,
+  "check": "PASS",
+  "checkNote": "The National matches: Saree claim, Saudi Civil Defence damage to PIF tower floors, falling-debris assessment, 'terrorist', no injuries, Nov 19."
+ },
+ {
+  "date": "2026-11-19",
+  "day": 265,
+  "type": "hez",
+  "city": "Janta, Bekaa Valley",
+  "country": "Lebanon",
+  "lat": 33.87,
+  "lng": 36.12,
+  "attacker": "Israel (Israeli Air Force)",
+  "weapon": "Air strike",
+  "target": "Entrances of former Hezbollah missile production/storage site (per IDF)",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "IDF"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Hezbollah",
+   "Lebanese government"
+  ],
+  "fog": true,
+  "summary": "The IDF said the Israeli Air Force struck entrances to a former Hezbollah missile production and storage site in Janta in the Bekaa Valley after intelligence showed operatives had returned, to 'prevent Hezbollah from restoring its operations', according to the Jerusalem Post. The article reports no casualties or Lebanese statement.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/defense-news/article-915527",
+    "published": "2026-11-19"
+   }
+  ],
+  "misc": "Coordinates approximate.",
+  "cid": 27,
+  "check": "PASS",
+  "checkNote": "JPost Nov 19: IDF says IAF struck entrances of former missile site in Janta Thursday; quote matches; no casualties or Lebanese statement."
+ },
+ {
+  "date": "2026-11-20",
+  "day": 266,
+  "type": "global",
+  "city": "Hodeidah",
+  "country": "Yemen",
+  "lat": 14.8,
+  "lng": 42.95,
+  "attacker": "Saudi-led coalition",
+  "weapon": "Air strikes",
+  "target": "Hodeidah port 'operational capabilities'; missile/drone facilities in Sanaa; targets in Saada and Taiz (per coalition)",
+  "structuralDmg": "N/A",
+  "humanCasualties": "41 killed in previous 24 hours (Houthis, Nov 20)",
+  "claimedBy": [
+   "Saudi-led coalition spokesman Turki al-Malki",
+   "Houthis (casualty figure)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Saudi-led coalition spokesman Turki al-Malki said a 'special operation' targeted capabilities at Hodeidah port used to smuggle weapons and ballistic missiles, plus missile and drone sites in Sanaa, according to Middle East Eye. The Houthis said coalition strikes killed 41 people in 24 hours, and the coalition said two ballistic missiles were intercepted over Jizan, the same report says.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-41-killed-saudi-led-coalition-launches-special-operation",
+    "published": "2026-11-20"
+   }
+  ],
+  "cid": 28,
+  "check": "PASS",
+  "checkNote": "MEE matches: al-Malki 'special operation' at Hodeidah, Sanaa sites, Saada/Taiz; Houthis 41 killed; two missiles over Jizan; Nov 20."
+ },
+ {
+  "date": "2026-11-20",
+  "day": 266,
+  "type": "naval",
+  "city": "Off Khasab, Musandam / Qeshm Island",
+  "country": "Oman",
+  "lat": 26.33,
+  "lng": 56.25,
+  "attacker": "Unknown projectile (UKMTO); Iran says mine; Qeshm missile source not named",
+  "weapon": "Projectile or mine (disputed); missile on Qeshm",
+  "target": "Outbound tanker; Qeshm Island",
+  "structuralDmg": "Fire aboard tanker (company security officer via UKMTO)",
+  "humanCasualties": "None reported",
+  "claimedBy": [
+   "UKMTO (unknown projectile)",
+   "IRGC (tanker hit a mine)",
+   "Iranian media (missile hit Qeshm)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Party that fired the missile at Qeshm not named"
+  ],
+  "fog": true,
+  "summary": "UKMTO said an outbound tanker about 8 nautical miles north of Khasab was hit by an 'unknown projectile' and caught fire with no casualties, while the IRGC said a tanker caught fire after hitting a mine, according to Arab News. Iranian media reported a missile struck Qeshm Island, with Tasnim saying there was no immediate information on damage, the same report says.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Arab News",
+    "url": "https://www.arabnews.com/middle-east/tanker-hit-in-strait-of-hormuz-as-missile-strikes-irans-qeshm-island-3013176",
+    "published": "2026-11-20"
+   }
+  ],
+  "cid": 29,
+  "check": "PASS",
+  "checkNote": "Arab News/Reuters Nov 20: UKMTO 'unknown projectile' 8nm N of Khasab, fire per company security officer, no casualties; IRGC mine; Iranian media Qeshm missile; Tasnim quote matches."
+ },
+ {
+  "date": "2026-11-20",
+  "day": 266,
+  "type": "iran",
+  "city": "Strait of Hormuz",
+  "country": "International waters",
+  "lat": 26.6,
+  "lng": 56.3,
+  "attacker": "Iranian army air defence (per Iran)",
+  "weapon": "Missile (per Iran)",
+  "target": "US F-16 (per Iran)",
+  "structuralDmg": "Iran claims jet damaged and forced to land; CENTCOM says no attack occurred",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iranian army via Iranian state media"
+  ],
+  "deniedBy": [
+   "CENTCOM on X, Nov 21: 'Iran did not attack a U.S. F-16 fighter aircraft yesterday - at all'"
+  ],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Iran's army said on Friday evening its air defences struck a US F-16 with a missile, and state media said the jet made an emergency landing, according to Middle East Eye. CENTCOM said on X on Nov 21 that 'Iran did not attack a U.S. F-16 fighter aircraft yesterday - at all' and that all US jets in the region are accounted for.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-claims-have-struck-us-f-16-jet",
+    "published": "2026-11-21"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-denies-iran-hit-f-16-fighter-jet",
+    "published": "2026-11-21"
+   }
+  ],
+  "misc": "Location approximate (MEE places it over the Strait of Hormuz). Iran's army made the claim per MEE; CENTCOM's post describes it as an IRGC claim.",
+  "cid": 30,
+  "check": "FIX",
+  "checkNote": "Both MEE pages match (Iran's army claim Friday evening = Nov 20; CENTCOM X Nov 21). CENTCOM's post attributes the claim to the IRGC, not the army; note it."
+ },
+ {
+  "date": "2026-11-20",
+  "day": 266,
+  "type": "global",
+  "city": "Jurf al-Sakhar",
+  "country": "Iraq",
+  "lat": 32.85,
+  "lng": 44.15,
+  "attacker": "N/A - security deployment",
+  "weapon": "N/A",
+  "target": "Kataeb Hezbollah stronghold",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iraqi Security Media Cell (Lt-Gen Saad Maan)",
+   "Iraqi PM Ali al-Zaidi",
+   "Three senior security officials to Reuters (deal)"
+  ],
+  "deniedBy": [
+   "Kataeb Hezbollah source to AFP: group will not leave Jurf al-Sakhar"
+  ],
+  "carriedBy": [],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Iraqi security forces entered Kataeb Hezbollah's Jurf al-Sakhar stronghold on Nov 20 under a compromise brokered by Shia political leaders, after Quds Force chief Esmail Qaani arrived in Baghdad, according to Middle East Eye. Iraqi officials accuse the group of running an oil-smuggling ring from the area; a Kataeb Hezbollah source told AFP the group will not leave, the same report says.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/iraq-security-forces-deploy-kataeb-hezbollah-stronghold-following-compromise-deal",
+    "published": "2026-11-20"
+   }
+  ],
+  "misc": "Coordinates approximate.",
+  "cid": 31,
+  "check": "PASS",
+  "checkNote": "MEE matches: entry Fri Nov 20, Shia leaders' compromise, Qaani in Baghdad, unnamed officials on oil smuggling, KH source to AFP."
+ },
+ {
+  "date": "2026-11-21",
+  "day": 267,
+  "type": "iran",
+  "city": "Sitra",
+  "country": "Bahrain",
+  "lat": 26.15,
+  "lng": 50.62,
+  "attacker": "IRGC",
+  "weapon": "Missiles and drones (per IRGC)",
+  "target": "IRGC: US Patriot radars at Riffa and Awali; Bahrain: civilian industrial plant",
+  "structuralDmg": "Fire and material damage at industrial plant (Bahrain Interior Ministry)",
+  "humanCasualties": "2 injured: a Pakistani resident critical, a Bahraini stable (Bahrain Interior Ministry, Nov 22)",
+  "claimedBy": [
+   "IRGC (says response to attack on radar on Hengam Island)",
+   "Bahrain Interior Ministry (damage and casualties)"
+  ],
+  "deniedBy": [
+   "Bahrain Foreign Ministry rejects IRGC justification, says target was exclusively civilian"
+  ],
+  "carriedBy": [],
+  "missingSides": [
+   "United States (no statement in source on the claimed Patriot radar targets)"
+  ],
+  "fog": true,
+  "summary": "Bahrain's Interior Ministry said an Iranian attack on Saturday hit a civilian industrial plant, causing a fire and injuring two people, one critically, according to The National. The IRGC said it struck two US Patriot radars at Riffa and Awali in response to an attack on a radar on Hengam Island; Bahrain's Foreign Ministry rejected that and reserved its right to self-defence under Article 51.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National (UAE)",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/11/22/two-injured-one-critically-in-iranian-attack-on-industrial-plant-in-bahrain/",
+    "published": "2026-11-22"
+   }
+  ],
+  "cid": 32,
+  "check": "FIX",
+  "checkNote": "Facts match The National (attack Sat Nov 21, Sitra, 2 injured, IRGC Riffa/Awali claim, Article 51); IRGC says US radars were targeted but no US statement in source."
+ },
+ {
+  "date": "2026-11-21",
+  "day": 267,
+  "type": "political",
+  "city": "Tehran",
+  "country": "Iran",
+  "lat": 35.69,
+  "lng": 51.39,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iranian FM Abbas Araghchi (state broadcaster via TASS)",
+   "Deputy FM Kazem Gharibabadi (Tasnim via Middle East Eye)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Qatar (no statement on the visit in sources)",
+   "United States"
+  ],
+  "fog": true,
+  "summary": "A Qatari delegation held talks in Tehran on Friday night (Nov 20), according to an Iranian official cited by Middle East Eye; Deputy FM Kazem Gharibabadi told Tasnim Iran is in contact with mediators, including the Qataris, 'to see whether another opportunity can be given to diplomacy'. FM Abbas Araghchi said the visit was nothing out of the ordinary since mediators travel regularly, and that 'until Iran's demands are fulfilled, the issue of the Strait of Hormuz and its reopening is irrelevant', according to TASS citing Iran's state broadcaster.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2222921",
+    "published": "2026-11-21"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatari-delegation-visits-tehran-talks-iran-says",
+    "published": "2026-11-21"
+   }
+  ],
+  "cid": 33,
+  "check": "FIX",
+  "checkNote": "MEE says talks were Friday night (Nov 20); TASS paraphrases Araghchi as calling the visit nothing out of the ordinary, the word 'routine' is not in the page. Quotes otherwise match."
+ },
+ {
+  "date": "2026-11-22",
+  "day": 268,
+  "type": "political",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.9,
+  "lng": -77.04,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Donald Trump, Fox News interview"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Iran (no direct reply in source)"
+  ],
+  "fog": true,
+  "summary": "In a Fox News interview, Trump said of Iranian vessels possibly testing the US blockade, 'they'll all be at the bottom of the sea like the rest of the navy', and called Iran's negotiators 'professional tap dancers', according to the Jerusalem Post. The paper reports, paraphrasing, that he is inclined to resume major strikes after the New Year if talks fail, with no final decision announced.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/international/article-915744",
+    "published": "2026-11-22"
+   }
+  ],
+  "cid": 34,
+  "check": "PASS",
+  "checkNote": "JPost matches Fox News interview quotes, Nov 22; no Iranian reply, fog=true correct."
+ },
+ {
+  "date": "2026-11-22",
+  "day": 268,
+  "type": "isr",
+  "city": "Deir al-Sudan, Deir Abu Mashal, Kafr Malik (near Ramallah)",
+  "country": "West Bank",
+  "lat": 31.98,
+  "lng": 35.25,
+  "attacker": "Israeli settlers (per Palestinian media)",
+  "weapon": "Arson",
+  "target": "Palestinian vehicles and homes",
+  "structuralDmg": "Vehicles burned, racist graffiti on homes (Palestinian media)",
+  "humanCasualties": "Not reported in source",
+  "claimedBy": [
+   "Palestinian media (via Middle East Eye)",
+   "Yashar party leader Gadi Eisenkot (condemnation)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Israeli military/police (no statement in source)"
+  ],
+  "fog": true,
+  "summary": "Settlers set fire to Palestinian vehicles and sprayed racist graffiti on homes in Deir al-Sudan, Deir Abu Mashal and Kafr Malik near Ramallah overnight between Saturday and Sunday, according to Palestinian media cited by Middle East Eye. Yashar party leader Gadi Eisenkot, tasked by President Herzog with forming the next government, called it 'Jewish terrorism in every sense of the word' and blamed ministers Ben Gvir and Smotrich, the same report says.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jewish-terrorism-every-sense-eisenkot-blames-smotrich-and-ben-gvir",
+    "published": "2026-11-22"
+   }
+  ],
+  "misc": "Coordinates approximate.",
+  "cid": 35,
+  "check": "FIX",
+  "checkNote": "MEE calls Eisenkot Yashar party leader tasked by Herzog with forming the next government, not opposition leader; page does not mention injuries either way. Overnight Sat-Sun fits Nov 22."
+ },
+ {
+  "date": "2026-11-23",
+  "day": 269,
+  "type": "political",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.9,
+  "lng": -77.04,
+  "attacker": "N/A - sanctions",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "US Treasury Department (Operation Economic Outcast)",
+   "Treasury Secretary Scott Bessent"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Iran (no response in source)"
+  ],
+  "fog": true,
+  "summary": "The US Treasury sanctioned more than two dozen exchange houses, front companies and individuals in Iran's 'shadow banking' network across Iran, the UAE, Turkey and Hong Kong, including the Iran Center for Exchange of Currency and Gold, according to the Jerusalem Post. Bessent said 'Iran's economy is underwater, and its leaders are panicking'.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-915890",
+    "published": "2026-11-23"
+   }
+  ],
+  "cid": 36,
+  "check": "PASS",
+  "checkNote": "JPost Nov 23: Operation Economic Outcast, 2+ dozen targets in Iran/UAE/Turkey/Hong Kong incl. Iran Center for Exchange of Currency and Gold; Bessent quote matches."
+ },
+ {
+  "date": "2026-11-23",
+  "day": 269,
+  "type": "naval",
+  "city": "Strait of Hormuz",
+  "country": "International waters",
+  "lat": 26.5,
+  "lng": 56.3,
+  "attacker": "Not attributed; IRGC Navy says mines",
+  "weapon": "Naval mines (per IRGC)",
+  "target": "Three tankers (unnamed)",
+  "structuralDmg": "Explosions and fires (IRGC Navy)",
+  "humanCasualties": "Not reported",
+  "claimedBy": [
+   "IRGC Navy via Iranian media"
+  ],
+  "deniedBy": [],
+  "carriedBy": [],
+  "missingSides": [
+   "Ship operators",
+   "US military",
+   "UKMTO"
+  ],
+  "fog": true,
+  "summary": "The IRGC Navy said three tankers hit naval mines in the Strait of Hormuz, exploded and caught fire, adding that 'the air cover provided by the US army failed to prevent the incidents', according to Middle East Eye. No US or UKMTO statement appears in the source.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-tankers-explode-strait-hormuz",
+    "published": "2026-11-23"
+   }
+  ],
+  "cid": 37,
+  "check": "PASS",
+  "checkNote": "MEE 23 Nov: Iranian media citing IRGC navy, three tankers hit mines, exploded and caught fire; air-cover quote matches; no US/UKMTO statement."
+ },
+ {
+  "date": "2026-11-24",
+  "day": 270,
+  "type": "global",
+  "city": "Riyadh (PIF Tower, financial district)",
+  "country": "Saudi Arabia",
+  "lat": 24.76,
+  "lng": 46.64,
+  "attacker": "Houthis (as attributed by Saudi-led coalition context and outlets; no Houthi claim found)",
+  "weapon": "Aerial attack (type not specified)",
+  "target": "Riyadh's tallest skyscraper, HQ of the Public Investment Fund",
+  "structuralDmg": "Damage about halfway up the facade, per Saudi Civil Defence photo (via MEE)",
+  "humanCasualties": "At least 11 wounded, per Saudi Civil Defence (via MEE), as of 2026-11-24",
+  "claimedBy": [
+   "Saudi Civil Defence (injuries)",
+   "Saudi-led coalition (called it a 'terrorist attack')"
+  ],
+  "carriedBy": [
+   "Middle East Eye",
+   "The National"
+  ],
+  "missingSides": [
+   "Houthis (no claim or statement found in sources opened)"
+  ],
+  "fog": true,
+  "summary": "Saudi Civil Defence said at least 11 people were wounded when Riyadh's tallest tower, home of the Public Investment Fund, was hit, MEE reports; MEE says it was the second strike on the tower since 19 November. The Saudi-led coalition called it a 'terrorist attack' without further detail. MEE attributes the strike to the Houthis but reports no Houthi claim.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-hurt-second-houthi-strike-within-days-riyadhs-tallest-tower",
+    "published": "2026-11-24"
+   },
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/11/24/live-iran-war-saudi-arabia-riyadh-tower/",
+    "published": "2026-11-24"
+   }
+  ],
+  "misc": "Coordinates approximate (KAFD area).",
+  "deniedBy": [],
+  "cid": 38,
+  "check": "PASS",
+  "checkNote": "MEE matches: Nov 24, Saudi Civil Defence 11 wounded, coalition 'terrorist attack', no Houthi claim reported; The National page only adds coalition wording."
+ },
+ {
+  "date": "2026-11-24",
+  "day": 270,
+  "type": "isr",
+  "city": "Gaza City (Rimal) and Al-Mawasi",
+  "country": "Palestine (Gaza)",
+  "lat": 31.52,
+  "lng": 34.44,
+  "attacker": "Israeli military",
+  "weapon": "Air strikes",
+  "target": "Senior Hamas internal security official; police station in Al-Mawasi; other sites",
+  "structuralDmg": "N/A",
+  "humanCasualties": "7 killed, per Palestinian officials cited by AFP (via Dawn), as of 2026-11-24, incl. Brig. Gen. Naeem Abu Nahal (Gaza interior ministry), a 17-year-old (civil defence), two policemen (Gaza police)",
+  "claimedBy": [
+   "Israeli military (said it struck a senior Hamas official and 'terrorists' near the police station)",
+   "Gaza interior ministry",
+   "Gaza civil defence (Mahmoud Bassal)",
+   "Gaza police"
+  ],
+  "carriedBy": [
+   "Dawn (AFP)"
+  ],
+  "fog": false,
+  "summary": "Gaza's interior ministry said Internal Security Service chief Brig. Gen. Naeem Abu Nahal was killed in an air strike in Gaza City's Rimal area; Israel's military said it struck a senior Hamas official. Palestinian officials cited by AFP said seven were killed in total that day, including three in a strike on an Al-Mawasi police station, which Gaza police called part of a campaign against the police. The Israeli military said it 'struck terrorists' near the police station.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Dawn (AFP)",
+    "url": "https://www.dawn.com/news/2046778/israeli-strikes-in-gaza-kill-7-including-senior-security-official",
+    "published": "2026-11-24"
+   }
+  ],
+  "misc": "AFP tally (Gaza health ministry data): more than 1,650 Palestinians killed since the October 2025 truce, as of 2026-11-24.",
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 39,
+  "check": "PASS",
+  "checkNote": "Dawn/AFP matches: Abu Nahal killed in Rimal per interior ministry, 7 killed per Palestinian officials, Al-Mawasi police station, IDF 'struck terrorists', Nov 24."
+ },
+ {
+  "date": "2026-11-25",
+  "day": 271,
+  "type": "global",
+  "city": "Ras Tanura / Jeddah / Jazan (Saudi Arabia); Hodeidah (Yemen)",
+  "country": "Saudi Arabia",
+  "lat": 26.64,
+  "lng": 50.16,
+  "attacker": "Houthis (claimed Saudi strikes); Saudi-led coalition (Hodeidah strikes)",
+  "weapon": "Drones and projectiles (Houthi); air strikes (coalition)",
+  "target": "Ras Tanura refinery/terminal, Jeddah and Jazan ports; Houthi 'operational capabilities' at Hodeidah port, Saada and Amran",
+  "structuralDmg": "Jazan: minor damage per coalition; Ras Tanura: two hits per Argus Media (via MEE), coalition reported drones destroyed; Jeddah: damage per Houthi claim only",
+  "humanCasualties": "No casualties at Jazan or Ras Tanura per coalition (Turki al-Maliki); no figures found for Hodeidah",
+  "claimedBy": [
+   "Houthis (Ras Tanura, Jeddah, Jazan; called Ras Tanura retaliation for Hodeidah)",
+   "Saudi-led coalition / Maj Gen Turki al-Malki (Hodeidah, Saada, Amran strikes; four drones destroyed at Ras Tanura)",
+   "Saudi Defence Ministry (interceptions)"
+  ],
+  "carriedBy": [
+   "Middle East Eye",
+   "The National",
+   "Argus Media"
+  ],
+  "missingSides": [
+   "Houthi account of Hodeidah strike casualties"
+  ],
+  "fog": true,
+  "summary": "The Houthis said they attacked Ras Tanura, Jeddah and Jazan, calling Ras Tanura retaliation for a coalition strike on Hodeidah port, MEE reports. The coalition said a projectile caused minor damage at Jazan with no casualties and that four drones were destroyed at Ras Tanura, while Argus Media reported two hits there. The coalition said it struck Houthi capabilities at Hodeidah port and in Saada and Amran after warning civilians to evacuate.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/loud-booms-rock-riyadh-houthis-attack-saudi-ports",
+    "published": "2026-11-25"
+   },
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/11/25/saudi-led-coalition-strikes-hodeidah-port-after-riyadh-attack/",
+    "published": "2026-11-25"
+   }
+  ],
+  "misc": "Pin at Ras Tanura; approximate.",
+  "deniedBy": [],
+  "cid": 40,
+  "check": "PASS",
+  "checkNote": "MEE (Houthi claims, Jazan minor damage per coalition, Argus two hits) and The National (Al Malki: Hodeidah/Saada/Amran, evacuation warning, four drones at Ras Tanura) together support it."
+ },
+ {
+  "date": "2026-11-25",
+  "day": 271,
+  "type": "naval",
+  "city": "Strait of Hormuz (restricted zone)",
+  "country": "International waters",
+  "lat": 26.4,
+  "lng": 56.4,
+  "attacker": "Naval mine (layer not stated)",
+  "weapon": "Naval mine",
+  "target": "Unnamed oil tanker",
+  "structuralDmg": "Tanker caught fire, per Iranian Army via Fars",
+  "humanCasualties": "N/A (none reported)",
+  "claimedBy": [
+   "Iranian Army via Fars"
+  ],
+  "carriedBy": [
+   "Middle East Eye",
+   "Reuters"
+  ],
+  "missingSides": [
+   "Ship owner/operator",
+   "UKMTO or other independent maritime authority"
+  ],
+  "fog": true,
+  "summary": "Iran's army said an oil tanker hit a naval mine in a 'restricted zone' of the Strait of Hormuz and caught fire, according to Fars as relayed by MEE and Reuters. Reuters said it could not independently verify the report. The tanker was not named.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-army-says-oil-tanker-hit-naval-mine-and-caught-fire-strait-hormuz",
+    "published": "2026-11-25"
+   }
+  ],
+  "misc": "Coordinates approximate.",
+  "deniedBy": [],
+  "cid": 41,
+  "check": "PASS",
+  "checkNote": "MEE 25 Nov: Iran's army via Fars, tanker hit mine in 'restricted zone', fire, Wednesday; Reuters could not verify; unnamed."
+ },
+ {
+  "date": "2026-11-26",
+  "day": 272,
+  "type": "iran",
+  "city": "Kuwait (unnamed 'vital site' / air-defence surveillance station)",
+  "country": "Kuwait",
+  "lat": 29.37,
+  "lng": 47.98,
+  "attacker": "Iran (per Kuwait Defence Ministry); denied by Iran",
+  "weapon": "Drones (debris from interception, per Kuwait)",
+  "target": "Vital site; air-defence surveillance station per Italy's FM",
+  "structuralDmg": "Unspecified material damage, per Kuwait Defence Ministry",
+  "humanCasualties": "2 Italian Rheinmetall Italia technicians killed (Italy's Foreign Ministry); a Kuwaiti and a Pakistani wounded (Kuwait Defence Ministry), as of 2026-11-26",
+  "claimedBy": [
+   "Kuwait Defence Ministry ('heinous Iranian aggression')",
+   "Italy Foreign Ministry (drone attack caused the explosion)"
+  ],
+  "deniedBy": [
+   "Iranian FM Abbas Araghchi (offered joint investigation)",
+   "Iranian military spokesman Shekarchi (blamed Israeli/US 'false flags')"
+  ],
+  "carriedBy": [
+   "Al Jazeera",
+   "Reuters"
+  ],
+  "fog": false,
+  "summary": "Kuwait's Defence Ministry blamed 'heinous Iranian aggression' after drone debris hit a vital site, and Italy's Foreign Ministry said two Italian technicians were killed, Al Jazeera reports. Iranian FM Araghchi told his Kuwaiti counterpart Iran was not involved and offered a joint investigation, while military spokesman Shekarchi blamed Israeli and US 'false flags'. GCC Secretary-General Albudaiwi condemned the attack.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait",
+    "published": "2026-11-26"
+   }
+  ],
+  "misc": "Site not located; pin at Kuwait City, approximate.",
+  "missingSides": [],
+  "cid": 42,
+  "check": "PASS",
+  "checkNote": "Al Jazeera matches: Kuwait MoD 'heinous Iranian aggression', Italy MFA two Rheinmetall Italia technicians, Araghchi denial and joint investigation, Shekarchi, Albudaiwi, Nov 26."
+ },
+ {
+  "date": "2026-11-26",
+  "day": 272,
+  "type": "global",
+  "city": "Jazan refinery",
+  "country": "Saudi Arabia",
+  "lat": 16.67,
+  "lng": 42.65,
+  "attacker": "Houthis (per Saudi-led coalition)",
+  "weapon": "Projectile",
+  "target": "Saudi Aramco Jazan refinery",
+  "structuralDmg": "Fire; some operations temporarily halted, per Saudi Energy Ministry",
+  "humanCasualties": "1 worker (Nepali national) killed, several injured, per Saudi Energy Ministry, as of 2026-11-26",
+  "claimedBy": [
+   "Saudi Energy Ministry (attack and casualties)",
+   "Saudi-led coalition (attributed to Houthis)"
+  ],
+  "carriedBy": [
+   "Al Jazeera",
+   "Reuters"
+  ],
+  "missingSides": [
+   "Houthis (no immediate statement)"
+  ],
+  "fog": true,
+  "summary": "Saudi Arabia's Energy Ministry said a projectile hit the Jazan refinery, killing a Nepali worker, injuring several others and temporarily halting some operations, Al Jazeera reports. The ministry did not name an attacker; the Saudi-led coalition said the Houthis carried it out and later said it destroyed a Houthi launch platform in Hodeidah. The Houthis had no immediate statement.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations",
+    "published": "2026-11-26"
+   }
+  ],
+  "misc": "Coordinates approximate.",
+  "deniedBy": [],
+  "cid": 43,
+  "check": "PASS",
+  "checkNote": "Al Jazeera matches: Energy Ministry projectile at Jazan refinery, Nepali worker killed, coalition blamed Houthis, no Houthi statement, Nov 26."
+ },
+ {
+  "date": "2026-11-26",
+  "day": 272,
+  "type": "hez",
+  "city": "Ain al-Tinah area, southern Lebanon",
+  "country": "Lebanon",
+  "lat": 33.5,
+  "lng": 35.6,
+  "attacker": "IDF",
+  "weapon": "Air strikes",
+  "target": "Training camp IDF says was used by Hezbollah Radwan units; missiles and launchers",
+  "structuralDmg": "Dozens of missiles and launchers struck, per IDF",
+  "humanCasualties": "N/A (none reported)",
+  "claimedBy": [
+   "IDF"
+  ],
+  "carriedBy": [
+   "TASS"
+  ],
+  "missingSides": [
+   "Hezbollah",
+   "Lebanese government"
+  ],
+  "fog": true,
+  "summary": "The IDF said it struck dozens of missiles and launchers at a training camp near Ain al-Tinah used by Hezbollah's Radwan units, saying Hezbollah intended to use them against Israel, TASS reports. No Hezbollah or Lebanese response or casualty figures were reported.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2225571",
+    "published": "2026-11-26"
+   }
+  ],
+  "misc": "Location approximate; TASS gives only 'near Ain al-Tinah'.",
+  "deniedBy": [],
+  "cid": 44,
+  "check": "FIX",
+  "checkNote": "TASS says 'missiles and launchers' (not rockets) at camp near Ain al-Tinah used by Radwan units; otherwise matches."
+ },
+ {
+  "date": "2026-11-26",
+  "day": 272,
+  "type": "naval",
+  "city": "Gulf of Oman",
+  "country": "International waters",
+  "lat": 24.8,
+  "lng": 57.5,
+  "attacker": "US military (CENTCOM)",
+  "weapon": "Aircraft-launched precision munitions",
+  "target": "M/V Pacific Archer (Palau-flagged), departed Bandar Abbas",
+  "structuralDmg": "Stern hit, propulsion disabled, per CENTCOM",
+  "humanCasualties": "Civilian crew unharmed, per CENTCOM",
+  "claimedBy": [
+   "US Central Command"
+  ],
+  "carriedBy": [
+   "Middle East Eye",
+   "Iran International"
+  ],
+  "missingSides": [
+   "Iran",
+   "Ship owner/crew"
+  ],
+  "fog": true,
+  "summary": "CENTCOM said US aircraft struck the stern of the Palau-flagged M/V Pacific Archer in the Gulf of Oman on Thursday after it left Bandar Abbas and tried to run the US blockade, disabling its propulsion with the crew unharmed, MEE reports. Iran International called it the first ship disabled since Iran vowed to break the blockade. No Iranian response was reported.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-it-disabled-commercial-ship-trying-run-iran-blockade",
+    "published": "2026-11-27"
+   },
+   {
+    "outlet": "Iran International (exile/opposition outlet)",
+    "url": "https://www.iranintl.com/en/202611274132",
+    "published": "2026-11-27"
+   }
+  ],
+  "misc": "Announced 27 Nov; CENTCOM says strike was Thursday 26 Nov. Coordinates approximate.",
+  "deniedBy": [],
+  "cid": 45,
+  "check": "PASS",
+  "checkNote": "MEE matches CENTCOM (Pacific Archer, Palau flag, Thursday Nov 26, stern hit, crew unharmed); Iran International describes the same unnamed bulk carrier."
+ },
+ {
+  "date": "2026-11-28",
+  "day": 274,
+  "type": "isr",
+  "city": "Gaza (MSF clinic)",
+  "country": "Palestine (Gaza)",
+  "lat": 31.45,
+  "lng": 34.39,
+  "attacker": "IDF",
+  "weapon": "Air/drone strike",
+  "target": "Two men at an MSF clinic; IDF says Hamas members working as guards",
+  "structuralDmg": "N/A",
+  "humanCasualties": "2 MSF staff killed, per MSF, as of 2026-11-28",
+  "claimedBy": [
+   "MSF (staff killed; 'direct hit' on marked premises)",
+   "IDF (says both were Hamas members; denies targeting medical infrastructure)"
+  ],
+  "carriedBy": [
+   "Dawn"
+  ],
+  "fog": false,
+  "summary": "MSF said it was 'devastated' after two of its staff were killed in a strike on its clinic in Gaza, saying its premises were clearly marked and known to the Israeli military, Dawn reports. The IDF named the two men, said they were Hamas members (one an artillery cell commander) working as clinic guards, and denied targeting medical infrastructure.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047658/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
+    "published": "2026-11-28"
+   }
+  ],
+  "misc": "Strike date not stated; MSF announced it on 28 Nov (Dawn/AFP). Clinic location not given; pin approximate.",
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 46,
+  "check": "FIX",
+  "checkNote": "Dawn/AFP gives no strike date; MSF announced it Nov 28. Misc should say so."
+ },
+ {
+  "date": "2026-11-28",
+  "day": 274,
+  "type": "global",
+  "city": "Pakistan (send-off venue not named; Lahore Corps Commander attended); deployment to Saudi Arabia",
+  "country": "Pakistan",
+  "lat": 31.55,
+  "lng": 74.34,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "ISPR (Pakistan military)",
+   "Pakistan Deputy PM/FM Ishaq Dar (read Makkah pact joint statement, 27 Nov)",
+   "Pakistan Foreign Office spokesperson Sajjad Haider Khan (troops will not cross into Yemen, October)"
+  ],
+  "carriedBy": [
+   "Dawn",
+   "Al Jazeera"
+  ],
+  "missingSides": [
+   "Houthis"
+  ],
+  "fog": true,
+  "summary": "ISPR said in a 29 November statement that Pakistani troops were given a send-off on 28 November, attended by the Lahore Corps Commander, to bolster Saudi Arabia's defensive capabilities 'amid emerging security concerns', with no troop numbers given, Dawn reports. The day before, Makkah pact members Pakistan, Saudi Arabia and Turkiye met in Islamabad and condemned 'persistent and heinous' Houthi attacks in a joint statement read by Ishaq Dar, according to Al Jazeera. Pakistan's Foreign Office spokesperson said the previous month that its troops in Saudi Arabia would not cross into Yemen, Dawn reports.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+    "published": "2026-11-29"
+   },
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia",
+    "published": "2026-11-27"
+   }
+  ],
+  "deniedBy": [],
+  "cid": 47,
+  "check": "FIX",
+  "checkNote": "Dawn does not name Lahore as the venue (Lahore Corps Commander attended); the no-Yemen statement was the Foreign Office spokesperson last month; Houthis listed as missing so fog should be true.",
+  "misc": "Pin at Lahore, approximate; Dawn does not name the send-off venue."
+ },
+ {
+  "date": "2026-11-29",
+  "day": 275,
+  "type": "political",
+  "city": "Jerusalem / UN New York",
+  "country": "Israel",
+  "lat": 31.78,
+  "lng": 35.22,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "1,679 Palestinians killed since Oct 2025 ceasefire, per local health authorities via OCHA (UN News), as of 2026-11-30",
+  "claimedBy": [
+   "Israel Security Cabinet",
+   "Israel Foreign Ministry ('initial pilot' ISF posting)",
+   "Board of Peace envoy Nickolay Mladenov",
+   "Hamas spokesman Hazem Qassem (via The National)"
+  ],
+  "carriedBy": [
+   "Jerusalem Post",
+   "The National",
+   "UN News"
+  ],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Israel's Security Cabinet approved the International Stabilization Force entering Gaza with the mission of disarming Hamas, the Jerusalem Post reports; Israel's Foreign Ministry called it an 'initial pilot' posting, per The National. On 30 November a senior official told the UN Security Council that Morocco, Kosovo and Albania would contribute troops, and Board of Peace envoy Mladenov called it a 'critical and meaningful step forward', The National reports. Hamas spokesman Hazem Qassem said the group wants a genuine ceasefire and remains committed to its agreement to disarm, the same report says; no date for ISF entry was given.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/israel-news/article-916523",
+    "published": "2026-11-29"
+   },
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/2026/11/30/gaza-isf-morocco-albania-kosovo/",
+    "published": "2026-11-30"
+   },
+   {
+    "outlet": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+    "published": "2026-11-30"
+   }
+  ],
+  "deniedBy": [],
+  "cid": 48,
+  "check": "FIX",
+  "checkNote": "The National reports a Hamas response (Hazem Qassem: wants genuine ceasefire, committed to disarm), so fog/missingSides are wrong; Morocco/Kosovo/Albania and Mladenov quote come from The National, not UN News."
+ },
+ {
+  "date": "2026-11-29",
+  "day": 275,
+  "type": "political",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.9,
+  "lng": -77.04,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Donald Trump (Axios interview)",
+   "AP (citing a regional security official and officials from two Middle Eastern countries)"
+  ],
+  "carriedBy": [
+   "The National",
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Israeli government (no direct response found)",
+   "Iran"
+  ],
+  "fog": true,
+  "summary": "Trump told Axios on Sunday that Israel should hold off new attacks on Iran until a new Israeli government is formed, and questioned Netanyahu's claim that Iran was developing chemical weapons, The National reports. On 30 November AP, citing anonymous regional officials, reported that Israel had been 'a step away' from striking Iran the previous week and that the Trump administration discouraged it.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/us/2026/11/30/trump-netanyahu-iran-strikes/",
+    "published": "2026-11-30"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-reportedly-step-away-iran-attack-last-week",
+    "published": "2026-11-30"
+   }
+  ],
+  "deniedBy": [],
+  "cid": 49,
+  "check": "PASS",
+  "checkNote": "The National (Axios interview Sun Nov 29) and MEE (AP, regional officials, 'a step away') match; Israel and Iran unheard, fog=true correct."
+ },
+ {
+  "date": "2026-11-29",
+  "day": 275,
+  "type": "naval",
+  "city": "Strait of Hormuz (north of Khasab and eastern strait)",
+  "country": "International waters",
+  "lat": 26.3,
+  "lng": 56.3,
+  "attacker": "Not attributed; IRGC Navy says naval mines",
+  "weapon": "Naval mines (per IRGC Navy)",
+  "target": "Two tankers (unnamed)",
+  "structuralDmg": "Not reported",
+  "humanCasualties": "N/A (none reported)",
+  "claimedBy": [
+   "IRGC Navy via Tasnim (two tankers hit mines)",
+   "US CENTCOM (destroyed Iranian sea drone on 29 Nov; a second on 3 Dec)"
+  ],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Ship owners/operators",
+   "Iranian response to CENTCOM claims"
+  ],
+  "fog": true,
+  "summary": "The IRGC Navy said two tankers struck mines in the Strait of Hormuz, one north of Khasab carrying over 2 million barrels of crude, Tasnim reported via MEE. CENTCOM later said its forces destroyed an Iranian sea drone on 29 November and a second one, which it said was trying to lay mines, on 3 December, adding that international transit lanes 'remain clear of sea mines'.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz",
+    "published": "2026-11-29"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-hits-second-iranian-sea-drone-week-attempting-mine-hormuz",
+    "published": "2026-12-04"
+   }
+  ],
+  "misc": "Coordinates approximate.",
+  "deniedBy": [],
+  "cid": 50,
+  "check": "FIX",
+  "checkNote": "Pages match (IRGC Navy via Tasnim, Sunday Nov 29; CENTCOM drones Nov 29 and Dec 3), but CENTCOM does not link its sea drones to the tanker incidents, so attacker/weapon should not list the drone."
+ },
+ {
+  "date": "2026-11-30",
+  "day": 276,
+  "type": "global",
+  "city": "Khamis Mushait",
+  "country": "Saudi Arabia",
+  "lat": 18.3,
+  "lng": 42.73,
+  "attacker": "Houthis (claimed)",
+  "weapon": "Drone (per coalition)",
+  "target": "Private gas facility",
+  "structuralDmg": "'Limited fire', no impact on operations, per coalition",
+  "humanCasualties": "No injuries, per coalition",
+  "claimedBy": [
+   "Houthi spokesperson Yahya Saree",
+   "Saudi-led coalition spokesperson Turki al-Maliki"
+  ],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "fog": false,
+  "summary": "Coalition spokesperson Turki al-Maliki said a private gas facility in Khamis Mushait was targeted in an alleged Houthi drone attack that caused a 'limited fire' with no injuries and no effect on operations, MEE reports. Houthi spokesperson Yahya Saree said the group's forces successfully targeted the facility, according to MEE.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-gas-facility-khamis-mushait-attacked-houthis",
+    "published": "2026-11-30"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia",
+    "published": "2026-11-30"
+   }
+  ],
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 51,
+  "check": "FIX",
+  "checkNote": "MEE pages match (al-Maliki Monday Nov 30; Saree claim), but Saree's words are MEE's paraphrase, so drop the quote marks."
+ },
+ {
+  "date": "2026-12-01",
+  "day": 277,
+  "type": "isr",
+  "city": "Taybeh and Aboud",
+  "country": "Palestine (West Bank)",
+  "lat": 31.95,
+  "lng": 35.3,
+  "attacker": "Israeli settlers (per Latin Patriarchate, Father Jack Abed, Palestinian VP; US Ambassador Huckabee called them 'Israeli terrorists')",
+  "weapon": "Arson, graffiti",
+  "target": "Melkite Greek Catholic church (Taybeh); Latin parish church and priest's car (Aboud)",
+  "structuralDmg": "About 80% of Taybeh church damaged, per pastor Father Jack Abed",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Father Jack Abed (blamed Hilltop Youth)",
+   "Latin Patriarchate of Jerusalem ('acts of terror')",
+   "US Ambassador Mike Huckabee",
+   "Palestinian VP Hussein al-Sheikh"
+  ],
+  "carriedBy": [
+   "Al Jazeera"
+  ],
+  "fog": false,
+  "summary": "Overnight into 1 December, attackers set fire to a Melkite church in Taybeh and tried to burn a Latin church in Aboud, setting fire to the priest's car, according to the pastor and the Latin Patriarchate cited by Al Jazeera. The Israeli military said suspects fled before troops arrived and condemned attempts to burn religious institutions; FM Gideon Saar pledged 1 million shekels for repairs. US Ambassador Huckabee called those responsible 'Israeli terrorists'.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know",
+    "published": "2026-12-01"
+   }
+  ],
+  "misc": "Pin between the two villages; approximate. No arrests reported as of the article.",
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 52,
+  "check": "PASS",
+  "checkNote": "Al Jazeera matches: Dec 1 overnight attacks, Abed 80% and Hilltop Youth, Patriarchate 'acts of terror', IDF, Saar 1m shekels, Huckabee, al-Sheikh."
+ },
+ {
+  "date": "2026-12-01",
+  "day": 277,
+  "type": "political",
+  "city": "Beirut (Baabda)",
+  "country": "Lebanon",
+  "lat": 33.89,
+  "lng": 35.5,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "1 army sergeant killed by a car on Airport Road while on duty, per The National",
+  "claimedBy": [
+   "Lebanese cabinet",
+   "Hezbollah MP Hussein Hajj Hassan",
+   "FM Youssef Raggi",
+   "US Embassy Beirut"
+  ],
+  "carriedBy": [
+   "The National"
+  ],
+  "fog": false,
+  "summary": "Lebanon's cabinet voted to refer the case of about half a tonne of explosives seized from Hezbollah on 5 October to the Judicial Council, after four Hezbollah- and Amal-nominated ministers walked out, The National reports. Hezbollah, which says the explosives were meant for use against Israel, mobilised protests, and supporters blocked major Beirut roads; FM Raggi said the government 'would not succumb to blackmail' and the US embassy welcomed the decision.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/01/hezbollah-blocks-roads-in-beirut-after-cabinet-refers-explosives-case-to-lebanons-top-security-court/",
+    "published": "2026-12-01"
+   }
+  ],
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 53,
+  "check": "PASS",
+  "checkNote": "The National matches: Dec 1 cabinet referral to Judicial Council, Oct 5 seizure, four ministers walked out, Raggi quote, US embassy, Sgt killed on Airport Road."
+ },
+ {
+  "date": "2026-12-01",
+  "day": 277,
+  "type": "political",
+  "city": "Geneva (UN rights office); covers southern Lebanon",
+  "country": "Lebanon",
+  "lat": 33.27,
+  "lng": 35.4,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "At least 3,798 killed and 1 million+ displaced in Lebanon, March-June 2026, per OHCHR report (via Al Jazeera)",
+  "claimedBy": [
+   "UN Office of the High Commissioner for Human Rights"
+  ],
+  "deniedBy": [
+   "Israel Foreign Ministry ('biased', 'UN slop')"
+  ],
+  "carriedBy": [
+   "Al Jazeera",
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Hezbollah",
+   "Lebanese government"
+  ],
+  "fog": true,
+  "summary": "The UN rights office published a 188-page report finding 'reasonable grounds to believe that Israel committed war crimes' in Lebanon from March to June 2026, including deliberate killing of first responders and journalists, Al Jazeera reports. MEE reports the investigation also found Hezbollah committed war crimes in northern Israel. Israel's Foreign Ministry rejected the report as 'biased' and said 'Hezbollah terrorists get a free pass'.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026",
+    "published": "2026-12-01"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-investigation-finds-israel-committed-war-crimes-lebanon",
+    "published": "2026-12-02"
+   }
+  ],
+  "misc": "Pin in southern Lebanon (report subject), approximate.",
+  "cid": 54,
+  "check": "FIX",
+  "checkNote": "Facts match Al Jazeera and MEE, but missingSides names Hezbollah and the Lebanese government (no response in either source) while fog=false."
+ },
+ {
+  "date": "2026-12-02",
+  "day": 278,
+  "type": "energy",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.9,
+  "lng": -77.04,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "US Treasury"
+  ],
+  "carriedBy": [
+   "Iran International (exile/opposition outlet)"
+  ],
+  "missingSides": [
+   "Iranian government (no response found)"
+  ],
+  "fog": true,
+  "summary": "The US Treasury said Iran 'has not loaded any oil onto ships since August 25' and no longer has oil at sea outside the US blockade, marking 100 days of a campaign launched by Treasury Secretary Bessent, Iran International reports. No Iranian official response was reported.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Iran International (exile/opposition outlet)",
+    "url": "https://www.iranintl.com/en/202612026707",
+    "published": "2026-12-02"
+   }
+  ],
+  "deniedBy": [],
+  "cid": 55,
+  "check": "PASS",
+  "checkNote": "Iran International: Treasury statement Wednesday Dec 2, quotes match, 100 days of campaign Bessent launched Aug 24; no Iranian response."
+ },
+ {
+  "date": "2026-12-03",
+  "day": 279,
+  "type": "global",
+  "city": "Riyadh (office tower)",
+  "country": "Saudi Arabia",
+  "lat": 24.69,
+  "lng": 46.68,
+  "attacker": "Houthis (per outlets)",
+  "weapon": "Cruise missile (intercepted; debris)",
+  "target": "Riyadh",
+  "structuralDmg": "Debris fell on an office tower, per Saudi Civil Defense via SPA",
+  "humanCasualties": "4 injured, per Saudi Civil Defense via SPA, as of 2026-12-03",
+  "claimedBy": [
+   "Saudi Civil Defense via SPA"
+  ],
+  "carriedBy": [
+   "The National"
+  ],
+  "missingSides": [
+   "Houthis (no statement found)"
+  ],
+  "fog": true,
+  "summary": "Saudi Civil Defense, cited by SPA, said debris from an intercepted Houthi cruise missile fell on a Riyadh office tower and injured four people, The National reports. The GCC chief condemned the attack. No Houthi statement was found in the sources opened.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/03/live-riyadh-houthi-missile-attack/",
+    "published": "2026-12-03"
+   }
+  ],
+  "misc": "Coordinates approximate.",
+  "deniedBy": [],
+  "cid": 56,
+  "check": "PASS",
+  "checkNote": "The National: Civil Defense via SPA caption says intercepted Houthi cruise missile debris hit Riyadh office tower, 4 injured; GCC chief condemned; no Houthi statement."
+ },
+ {
+  "date": "2026-12-03",
+  "day": 279,
+  "type": "global",
+  "city": "Saudi Arabia (exercise site not named)",
+  "country": "Saudi Arabia",
+  "lat": 24.0,
+  "lng": 45.0,
+  "attacker": "Disputed: 'accidental error' (Syria Defence Ministry) vs Houthi missile attack (two Houthi officials to AFP)",
+  "weapon": "Not established",
+  "target": "Syrian military delegation at a training exercise",
+  "structuralDmg": "N/A",
+  "humanCasualties": "4 Syrian officers killed incl. navy commander Maj Gen Mohammed Al Saud, several injured, per Syria Defence Ministry (via The National), as of 2026-12-03",
+  "claimedBy": [
+   "Syria Defence Ministry / Minister Murhaf Abu Qasra ('accidental error during an exercise')",
+   "Two Houthi officials to AFP (claimed missile attack)"
+  ],
+  "carriedBy": [
+   "The National",
+   "AFP"
+  ],
+  "missingSides": [
+   "Saudi account of cause (joint investigation announced)"
+  ],
+  "fog": true,
+  "summary": "Syria's Defence Ministry said four officers, including navy commander Maj Gen Mohammed Al Saud, were killed in 'an accidental error during an exercise' in Saudi Arabia, The National reports. Two Houthi officials told AFP the group killed Syrian troops in a missile attack. Saudi spokesman Turki Al Malki said a joint investigation committee had been formed.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/2026/12/03/syrian-officers-killed-during-military-exercise-in-saudi-arabia/",
+    "published": "2026-12-03"
+   }
+  ],
+  "misc": "Exercise location not disclosed; pin is a country-level placeholder.",
+  "deniedBy": [],
+  "cid": 57,
+  "check": "PASS",
+  "checkNote": "National: Abu Qasra says 4 killed; ministry 'accidental error'; two Houthi officials to AFP claim missile attack; Al Malki joint committee."
+ },
+ {
+  "date": "2026-12-04",
+  "day": 280,
+  "type": "political",
+  "city": "Tehran (ECO summit)",
+  "country": "Iran",
+  "lat": 35.69,
+  "lng": 51.39,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iranian President Masoud Pezeshkian",
+   "Pakistani PM Shehbaz Sharif",
+   "Donald Trump (NewsNation interview)",
+   "SNSC member Mohsen Rezaei (on X)"
+  ],
+  "carriedBy": [
+   "Dawn",
+   "Jerusalem Post"
+  ],
+  "fog": false,
+  "summary": "At the ECO summit in Tehran, Pakistani PM Shehbaz Sharif offered to host new Iran-US talks in Islamabad, and President Pezeshkian said Iran is ready for dialogue while accusing the US of attacking it three times during past talks, Dawn reports. The same day Trump told NewsNation that renewed Israeli strikes on Iran would 'certainly make sense', and SNSC member Mohsen Rezaei said Hormuz would stay closed until Iran's seven conditions are met, per the Jerusalem Post.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048980/at-eco-summit-pm-shehbaz-offers-to-again-host-iran-us-talks-in-islamabad",
+    "published": "2026-12-04"
+   },
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-917124",
+    "published": "2026-12-04"
+   }
+  ],
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 58,
+  "check": "FIX",
+  "checkNote": "Dawn and JPost match (3 attacks, NewsNation 'certainly make sense', 7 conditions); Reuters not among sources."
+ },
+ {
+  "date": "2026-12-04",
+  "day": 280,
+  "type": "iran",
+  "city": "Near the Strait of Hormuz / Omani coast",
+  "country": "International waters",
+  "lat": 26.2,
+  "lng": 56.6,
+  "attacker": "Disputed: Iranian air defences (Mehr; US officials to CBS/WaPo say likely Iranian SAM) vs another US F-16 (Iranian armed forces spokesman); CENTCOM: under investigation",
+  "weapon": "Disputed (surface-to-air missile claimed)",
+  "target": "US Air Force F-16",
+  "structuralDmg": "F-16 lost; pilot ejected",
+  "humanCasualties": "Pilot rescued in good condition, per CENTCOM and Trump",
+  "claimedBy": [
+   "Mehr (Iranian air defences shot it down)",
+   "Lt Col Ebrahim Zolfaghari, Khatam al-Anbiya HQ via Tasnim (hit by another US F-16)",
+   "Unnamed US officials via CBS/WaPo (likely Iranian SAM)"
+  ],
+  "deniedBy": [
+   "CENTCOM (denied Iranian state media account that its forces fired at the F-16 over the Gulf)"
+  ],
+  "carriedBy": [
+   "The National",
+   "TASS",
+   "Iran International (exile/opposition outlet)"
+  ],
+  "fog": true,
+  "summary": "CENTCOM said a US Air Force F-16 pilot ejected near the coast of Oman and the Strait of Hormuz on Friday and was rescued, reportedly by a Saronic Corsair drone boat, with the cause under investigation, The National reports. Unnamed US officials told CBS and The Washington Post it was likely an Iranian surface-to-air missile, while Mehr said Iranian air defences shot it down and an Iranian armed forces spokesman said another US F-16 hit it. Trump said it 'could have been hit' or had a mechanical problem.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/05/f-16-pilot-hormuz-iran-trump/",
+    "published": "2026-12-05"
+   },
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2230065",
+    "published": "2026-12-05"
+   },
+   {
+    "outlet": "Iran International (exile/opposition outlet)",
+    "url": "https://www.iranintl.com/en/202612051432",
+    "published": "2026-12-05"
+   }
+  ],
+  "misc": "Occurred Friday evening 4 Dec, reported 5 Dec. Iranian state media separately said the jet aborted and landed at a nearby airport. Coordinates approximate.",
+  "missingSides": [],
+  "cid": 59,
+  "check": "PASS",
+  "checkNote": "National/TASS/IranIntl confirm CENTCOM rescue, Saronic Corsair, WaPo/CBS SAM assessment, Mehr, Zolfaghari via Tasnim, Trump quote, CENTCOM denial."
+ },
+ {
+  "date": "2026-12-04",
+  "day": 280,
+  "type": "isr",
+  "city": "Southern Syria near the buffer zone",
+  "country": "Syria",
+  "lat": 33.12,
+  "lng": 35.82,
+  "attacker": "IDF",
+  "weapon": "Artillery, tanks, attack helicopters",
+  "target": "Six armed men the IDF says fired on a downed Israeli drone",
+  "structuralDmg": "One IDF helicopter hit by small-arms fire, landed safely, per IDF",
+  "humanCasualties": "6 killed, per IDF, as of 2026-12-04",
+  "claimedBy": [
+   "IDF (Telegram)"
+  ],
+  "carriedBy": [
+   "The National",
+   "SANA"
+  ],
+  "missingSides": [
+   "Identity of the men / any group's statement"
+  ],
+  "fog": true,
+  "summary": "The IDF said it 'eliminated' six armed men near its security zone in southern Syria after they fired on a fallen Israeli drone, using artillery, tanks and helicopters, The National reports. Syria's Foreign Ministry, via SANA, said it briefed US and international mediators and is committed to security along the disengagement line.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/04/israeli-military-says-it-eliminated-six-armed-men-in-southern-syria/",
+    "published": "2026-12-04"
+   }
+  ],
+  "misc": "Village not named; coordinates approximate.",
+  "deniedBy": [],
+  "cid": 60,
+  "check": "PASS",
+  "checkNote": "The National: IDF said it eliminated six armed men after they fired at a fallen drone; artillery, tanks, helicopters; helicopter hit, controlled landing; Syria FM briefed US/international mediators. Dec 4 (Friday)."
+ },
+ {
+  "date": "2026-12-05",
+  "day": 281,
+  "type": "political",
+  "city": "Doha (Doha Forum)",
+  "country": "Qatar",
+  "lat": 25.29,
+  "lng": 51.53,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iranian FM Abbas Araghchi",
+   "UN Secretary-General Antonio Guterres"
+  ],
+  "carriedBy": [
+   "Al Jazeera",
+   "Jerusalem Post"
+  ],
+  "missingSides": [
+   "US government (no response found)",
+   "Israeli government (no response found)"
+  ],
+  "fog": false,
+  "summary": "At the Doha Forum, Iranian FM Araghchi said US war aims such as regime change had failed and 'there is only a negotiated solution', and said Iran is not considering leaving the NPT, Al Jazeera reports. UN chief Guterres said the conflict could be settled if Iran reopens Hormuz in return for US acceptance of domestic enrichment, and said Israel 'has shown an interest in keeping as much instability as possible', per the Jerusalem Post.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution",
+    "published": "2026-12-05"
+   },
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-917188",
+    "published": "2026-12-05"
+   },
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/2026/12/01/us-decision-to-attack-iran-a-clear-miscalculation-says-guterres/",
+    "published": "2026-12-01"
+   }
+  ],
+  "misc": "Guterres also called the US attack on Iran a 'clear miscalculation' in remarks to Reuters on 1 Dec (The National).",
+  "deniedBy": [],
+  "cid": 61,
+  "check": "PASS",
+  "checkNote": "AJ (Araghchi, NPT) and JPost (Guterres quote verbatim 'It has shown an interest in keeping as much instability as possible') match."
+ },
+ {
+  "date": "2026-12-05",
+  "day": 281,
+  "type": "global",
+  "city": "Farasan port, Great Farasan Island",
+  "country": "Saudi Arabia",
+  "lat": 16.7,
+  "lng": 41.98,
+  "attacker": "Houthis (per coalition)",
+  "weapon": "Ballistic missile",
+  "target": "Maritime pier at Farasan port",
+  "structuralDmg": "Limited damage, per coalition",
+  "humanCasualties": "None, per coalition",
+  "claimedBy": [
+   "Saudi-led coalition spokesperson Turki al-Maliki"
+  ],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Houthis (no claim found for Farasan)"
+  ],
+  "fog": true,
+  "summary": "Coalition spokesperson Turki al-Maliki said a ballistic missile hit a maritime pier at Farasan port, causing limited damage and no casualties, and said the attack 'will be met with a response', MEE reports. He also said air defences destroyed a ballistic missile and a drone aimed at Riyadh that day.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate",
+    "published": "2026-12-05"
+   }
+  ],
+  "deniedBy": [],
+  "cid": 62,
+  "check": "PASS",
+  "checkNote": "MEE: al-Maliki said ballistic missile hit Farasan pier Saturday Dec 5, limited damage, no casualties, 'will be met with a response'; Riyadh missile and drone destroyed; no Houthi claim for Farasan in article."
+ },
+ {
+  "date": "2026-12-06",
+  "day": 282,
+  "type": "political",
+  "city": "Jerusalem (Knesset)",
+  "country": "Israel",
+  "lat": 31.777,
+  "lng": 35.205,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Gadi Eisenkot (on X: 'I did it')",
+   "Benjamin Netanyahu (on X: 'We don't resign, we fight')"
+  ],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "fog": false,
+  "summary": "Opposition leader Gadi Eisenkot said he had formed an emergency government and would seek a Knesset confidence vote to replace caretaker PM Netanyahu, MEE reports. Netanyahu responded on X: 'We don't resign, we fight.' MEE reports no deal yet with United Torah Judaism.",
+  "tier": "milestone",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/israeli-opposition-leader-eisenkot-announces-new-government",
+    "published": "2026-12-06"
+   }
+  ],
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 63,
+  "check": "FIX",
+  "checkNote": "MEE matches; Netanyahu's quoted X reply should be in claimedBy."
+ },
+ {
+  "date": "2026-12-06",
+  "day": 282,
+  "type": "isr",
+  "city": "Gaza City (Al Sahaba / Al Quds Tower)",
+  "country": "Palestine (Gaza)",
+  "lat": 31.52,
+  "lng": 34.45,
+  "attacker": "IDF",
+  "weapon": "Air strike",
+  "target": "Nafez Sabih, head of Hamas's Al-Qassam Brigades (per IDF)",
+  "structuralDmg": "Residential apartment hit, per Wafa",
+  "humanCasualties": "At least 6 killed and ~10 wounded, per Wafa and Al Shifa medical sources, as of 2026-12-06",
+  "claimedBy": [
+   "IDF",
+   "PM Netanyahu and DM Katz ('no Hamas leader will be immune')"
+  ],
+  "carriedBy": [
+   "The National",
+   "Wafa"
+  ],
+  "fog": false,
+  "summary": "The Israeli military said it killed Nafez Sabih, head of Hamas's military wing, in an overnight strike in Gaza City, accusing him of rebuilding capabilities in violation of the ceasefire, The National reports. Hamas official Bassem Naim said on X that Sabih had been killed, calling it a 'grave tragedy'. Wafa and Al Shifa medical sources reported at least six killed and about 10 wounded in a strike on an apartment in Al Sahaba.",
+  "tier": "milestone",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/",
+    "published": "2026-12-06"
+   }
+  ],
+  "misc": "Gaza Health Ministry: 1,735 killed since 10 Oct 2025 ceasefire, as of 2026-12-06 (via The National).",
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 64,
+  "check": "PASS",
+  "checkNote": "National: IDF says Nafez Sabih killed; Netanyahu/Katz quote; Naim on X; Wafa 6 killed ~10 wounded Al Sahaba; ministry 1,735 since ceasefire."
+ },
+ {
+  "date": "2026-12-06",
+  "day": 282,
+  "type": "global",
+  "city": "Riyadh (Al Faisaliah Tower)",
+  "country": "Saudi Arabia",
+  "lat": 24.69,
+  "lng": 46.685,
+  "attacker": "Houthis (claimed by Yahya Saree)",
+  "weapon": "Drone",
+  "target": "Al Faisaliah Tower",
+  "structuralDmg": "Minor damage, per Saudi civil defence; 'limited material damage' per coalition",
+  "humanCasualties": "No injuries, per coalition spokesman Turki al-Maliki",
+  "claimedBy": [
+   "Houthi spokesman Yahya Saree (response to 'aggression' on Sanaa)",
+   "Saudi civil defence",
+   "Saudi-led coalition"
+  ],
+  "carriedBy": [
+   "Al Jazeera",
+   "Reuters",
+   "The National"
+  ],
+  "fog": false,
+  "summary": "A Houthi drone exploded against Riyadh's Faisaliah Tower, a Reuters reporter saw, and Saudi civil defence reported minor damage with no injuries per the coalition, Al Jazeera reports. Houthi spokesman Yahya Saree called it a response to Saudi 'aggression' against Sanaa. The GCC Secretary-General called it 'an act of terrorism'.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+    "published": "2026-12-06"
+   }
+  ],
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 65,
+  "check": "PASS",
+  "checkNote": "AJ: Reuters reporter saw drone hit Faisaliah Tower; civil defence minor damage; al-Maliki no casualties; Saree and GCC quotes match."
+ },
+ {
+  "date": "2026-12-07",
+  "day": 283,
+  "type": "naval",
+  "city": "Strait of Hormuz near Oman",
+  "country": "International waters",
+  "lat": 26.4,
+  "lng": 56.4,
+  "attacker": "Iran (per Qatar Foreign Ministry); unknown projectile (per UKMTO)",
+  "weapon": "Unknown projectile",
+  "target": "LNG carrier Umm Slal (Nakilat, Qatar)",
+  "structuralDmg": "Vessel damaged (Nakilat); fire 'out of control' (UKMTO)",
+  "humanCasualties": "Crew unharmed, per Nakilat",
+  "claimedBy": [
+   "UKMTO",
+   "Nakilat",
+   "Qatar Foreign Ministry (accused Iran on 8 Dec; 'serious escalation')"
+  ],
+  "carriedBy": [
+   "Middle East Eye",
+   "The National"
+  ],
+  "missingSides": [
+   "Iran (no response found)"
+  ],
+  "fog": true,
+  "summary": "UKMTO said an LNG tanker transiting the Strait of Hormuz near Oman was hit by an 'unknown projectile' and caught fire, MEE reports. Qatar's Foreign Ministry on 8 December accused Iran of attacking the Nakilat carrier Umm Slal, saying 'this attack represents a serious escalation', calling it a flagrant violation of international law and saying Qatar reserves the right to take necessary measures, The National reports. No Iranian response was reported.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-lng-tanker-hit-unknown-projectile-hormuz",
+    "published": "2026-12-07"
+   },
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/",
+    "published": "2026-12-08"
+   }
+  ],
+  "misc": "Coordinates approximate.",
+  "deniedBy": [],
+  "cid": 66,
+  "check": "FIX",
+  "checkNote": "Facts match, but National paraphrases 'flagrant violation' and 'all necessary measures' without quote marks; its quoted words are 'serious escalation'."
+ },
+ {
+  "date": "2026-12-07",
+  "day": 283,
+  "type": "political",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.9,
+  "lng": -77.04,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "US Vice President JD Vance"
+  ],
+  "carriedBy": [
+   "TASS"
+  ],
+  "fog": false,
+  "summary": "Vice President JD Vance said the US currently sees no need to resume large-scale combat operations against Iran, adding that Trump could use military options to change that and that 'we'll be honest with you people when that happens', TASS reports.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2230949",
+    "published": "2026-12-07"
+   }
+  ],
+  "misc": "Venue of remarks not given by TASS.",
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 67,
+  "check": "FIX",
+  "checkNote": "TASS Dec 7 confirms Vance remarks; page has no 'public would be informed', it quotes 'we'll be honest with you people when that happens'."
+ },
+ {
+  "date": "2026-12-07",
+  "day": 283,
+  "type": "political",
+  "city": "Beirut (Martyrs' Square, airport highway)",
+  "country": "Lebanon",
+  "lat": 33.895,
+  "lng": 35.507,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "More than 115 soldiers and police injured since protests began, per Information Minister Paul Morcos, as of 2026-12-07",
+  "claimedBy": [
+   "Information Minister Paul Morcos",
+   "PM Nawaf Salam",
+   "Hezbollah (via Al Jazeera correspondent)"
+  ],
+  "carriedBy": [
+   "Al Jazeera",
+   "TASS"
+  ],
+  "fog": false,
+  "summary": "On the seventh day of protests, Hezbollah supporters burned tyres and blocked central Beirut and the airport highway, and gathered in Martyrs' Square, Al Jazeera reports. Information Minister Paul Morcos said more than 115 soldiers and police had been injured since the protests began; PM Salam said the government will not back down. TASS reported on Dec 8 that army special forces were pushing protesters out of central Beirut, that law enforcement used tear gas in places, and that several activists were detained after throwing incendiary bottles at army vehicles.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist",
+    "published": "2026-12-07"
+   },
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2230969",
+    "published": "2026-12-08"
+   }
+  ],
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 68,
+  "check": "FIX",
+  "checkNote": "Al Jazeera Dec 7 matches (day 7, Morcos >115 injured, Salam). TASS item is dated Dec 8 and says law enforcement used tear gas and activists were detained after throwing incendiary bottles; date the TASS sentence."
+ },
+ {
+  "date": "2026-12-07",
+  "day": 283,
+  "type": "political",
+  "city": "Interview (Tucker Carlson)",
+  "country": "Iran",
+  "lat": 35.69,
+  "lng": 51.39,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iranian FM Abbas Araghchi"
+  ],
+  "carriedBy": [
+   "Jerusalem Post"
+  ],
+  "fog": false,
+  "summary": "Iranian FM Araghchi told Tucker Carlson 'there is no fatwa like that anymore', referring to the late Supreme Leader Ali Khamenei's decree against nuclear weapons, and said 'there is a way, a diplomatic way' if Trump is serious about preventing an Iranian bomb, the Jerusalem Post reports. He also said 'war can erupt at any moment for any reason', per the Jerusalem Post.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-917495",
+    "published": "2026-12-08"
+   }
+  ],
+  "misc": "Jerusalem Post (8 Dec) says Araghchi spoke to Carlson 'on Monday' (7 Dec); its image caption says the interview was released 8 Dec. Pin at Tehran is a placeholder.",
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 69,
+  "check": "FIX",
+  "checkNote": "JPost has all three quotes incl. 'war can erupt at any moment'; JPost says interview 'on Monday' (7 Dec), released 8 Dec; Iran International not among sources."
+ },
+ {
+  "date": "2026-12-08",
+  "day": 284,
+  "type": "global",
+  "city": "Khamis Mushait; Riyadh region; Sanaa",
+  "country": "Saudi Arabia",
+  "lat": 18.3,
+  "lng": 42.73,
+  "attacker": "Houthis (Khamis Mushait drone attack and missile toward Riyadh, per Saudi Energy Ministry and coalition); Saudi-led coalition (Sanaa, per Houthi health ministry)",
+  "weapon": "Drone; ballistic missile (intercepted, per coalition); air strikes",
+  "target": "Gas station in Khamis Mushait; Riyadh region; Al-Hafa power substation in Sanaa",
+  "structuralDmg": "Fire at Khamis Mushait gas station brought under control, some operations suspended as a precaution (Saudi Energy Ministry)",
+  "humanCasualties": "4 workers injured at Khamis Mushait (Saudi Energy Ministry via SPA); 25 civilians injured at Sanaa substation (Houthi health ministry via SABA); 2 killed and 15 wounded at a poultry farm (Houthi account via TASS), as of 2026-12-08",
+  "claimedBy": [
+   "Saudi Energy Ministry (via SPA)",
+   "Saudi-led coalition / spokesman Turki Al Malki",
+   "Houthi health ministry via SABA"
+  ],
+  "carriedBy": [
+   "The National",
+   "TASS"
+  ],
+  "missingSides": [
+   "Saudi-led coalition account of Sanaa strikes",
+   "Houthi claim for Khamis Mushait attack"
+  ],
+  "fog": true,
+  "summary": "Saudi Arabia's Energy Ministry said a Houthi drone attack on a gas station in Khamis Mushait on Dec 8 injured four workers and caused a fire, and the coalition said it intercepted a ballistic missile launched toward the Riyadh region, The National reports. The Houthi health ministry said a Saudi air strike on the Al-Hafa power substation in Sanaa injured 25 civilians, and the Houthis said two poultry farm workers were killed in another attack, TASS reports.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/four-workers-injured-as-houthi-drone-attack-causes-fire-at-saudi-gas-station/",
+    "published": "2026-12-08"
+   },
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2231511",
+    "published": "2026-12-08"
+   }
+  ],
+  "misc": "The AFP-witnessed Kingdom Tower hit (MEE, 22:44 GMT Dec 8) is the same strike as cid 72 (1:27am Dec 9 Saudi time = 22:27 GMT Dec 8) and is left to that event. Pin at Khamis Mushait, approximate.",
+  "deniedBy": [],
+  "cid": 70,
+  "check": "FIX",
+  "checkNote": "Kingdom Tower hit seen by AFP (MEE 22:44 GMT Dec 8) is the same strike as cid 72 (1:27am Dec 9 Saudi time = 22:27 GMT Dec 8); keep only Khamis Mushait, Riyadh-region intercept and Sanaa; poultry-farm deaths are a general Houthi account, not the health ministry."
+ },
+ {
+  "date": "2026-12-07",
+  "day": 283,
+  "type": "political",
+  "city": "Washington",
+  "country": "United States",
+  "lat": 38.9,
+  "lng": -77.04,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "14 suicides and 124 attempts among carrier sailors since 28 Feb, per Acting Navy Secretary Hung Cao's office (via Sen. Duckworth), reported 2026-12-07/08",
+  "claimedBy": [
+   "Office of Acting Navy Secretary Hung Cao (figures provided to Sen. Tammy Duckworth)"
+  ],
+  "carriedBy": [
+   "Middle East Eye",
+   "Meidas News"
+  ],
+  "fog": false,
+  "summary": "Figures from Acting Navy Secretary Hung Cao's office, provided to Senator Tammy Duckworth and first reported by Meidas News on Dec 7, show at least 14 sailors assigned to aircraft carriers died by suicide and 124 attempted suicide since the war began, MEE reports. Navy spokesperson Lt Ronan Williams said the Navy is focused on 'Sailor quality of life and quality of service'. MEE notes the US casualty database lists at least 23 service members who died in operations against Iran since 28 February.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/us-navy-reports-14-members-died-suicide-war-against-iran-began",
+    "published": "2026-12-08"
+   }
+  ],
+  "deniedBy": [],
+  "missingSides": [],
+  "cid": 71,
+  "check": "FIX",
+  "checkNote": "MEE: figures first reported Monday Dec 7 by Meidas News; Navy spokesperson Lt Ronan Williams spoke of 'Sailor quality of life and quality of service', not suicide prevention; MEE says 23 service members 'died', not 'killed'."
+ },
+ {
+  "date": "2026-12-09",
+  "day": 285,
+  "type": "global",
+  "city": "Riyadh",
+  "country": "Saudi Arabia",
+  "lat": 24.7114,
+  "lng": 46.6744,
+  "attacker": "Houthis (Ansarullah), as claimed by Houthi spokesman Yahya Saree",
+  "weapon": "Projectile; coalition says ballistic and cruise missiles were fired at Riyadh",
+  "target": "Kingdom Centre Tower, central Riyadh",
+  "structuralDmg": "Material damage to the 99-storey tower per Saudi Civil Defence; Prince Alwaleed bin Talal says repairs to 'major damage' begin next day",
+  "humanCasualties": "13 injured (7 Saudi citizens, 6 foreign residents) per Saudi Civil Defence, as of Dec 9",
+  "claimedBy": [
+   "Houthi military spokesman Yahya Saree",
+   "Saudi Civil Defence",
+   "Saudi-led coalition spokesman Turki Al Malki",
+   "AFP journalist (witness, via MEE)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The National",
+   "Middle East Eye"
+  ],
+  "missingSides": [],
+  "fog": false,
+  "summary": "The Houthis say they struck the Kingdom Centre Tower in Riyadh on Dec 9 as one of five operations, also naming Jeddah port and power and gas plants in Jazan, Khamis Mushait and Farasan; The National says these claims could not be independently verified. Saudi Civil Defence says the strike came at 1:27am Saudi time, injured 13 people and caused material damage. The coalition says Saudi air defences intercepted two ballistic and two cruise missiles fired at Riyadh and that one of the towers sustained material damage. An AFP journalist saw a projectile hit the tower, Middle East Eye reports.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/latest-saudi-arabia-photos-kingdom-tower-riyadh-houthi-strike/",
+    "published": "2026-12-09"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/smoke-seen-rising-above-olaya-district-central-riyadh",
+    "published": "2026-12-08"
+   }
+  ],
+  "cid": 72,
+  "check": "FIX",
+  "checkNote": "National: 1:27am time comes from Saudi Civil Defence, not the Houthis; coalition (Al Malki) says 'one of the towers sustained material damage'; add MEE AFP witness (same strike, 22:27 GMT Dec 8).",
+  "misc": "1:27am Dec 9 Saudi time = 22:27 GMT Dec 8, so MEE's 22:44 GMT Dec 8 report is this strike (moved here from cid 70)."
+ },
+ {
+  "date": "2026-12-09",
+  "day": 285,
+  "type": "energy",
+  "city": "Tehran",
+  "country": "Iran",
+  "lat": 35.6892,
+  "lng": 51.389,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iranian authorities (unnamed, per AFP)",
+   "US officials (per AFP)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "AFP via South China Morning Post"
+  ],
+  "missingSides": [
+   "Named Iranian official announcing the shutdown"
+  ],
+  "fog": false,
+  "summary": "AFP reports that Iran declared a one-day nationwide shutdown of government offices and schools on Dec 9 to conserve fuel, after Iranian officials warned of substantial natural gas shortfalls. AFP notes similar impromptu holidays in previous winters. US officials, per AFP, say American economic pressure has brought Tehran 'to the brink'.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "South China Morning Post (AFP)",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies",
+    "published": "2026-12-09"
+   }
+  ],
+  "cid": 73,
+  "check": "PASS",
+  "checkNote": "SCMP/AFP: Iran declared Wednesday Dec 9 shutdown of government offices and schools to conserve fuel; officials warned of gas shortfalls; imposed in previous winters; US officials 'to the brink'."
+ },
+ {
+  "date": "2026-12-09",
+  "day": 285,
+  "type": "naval",
+  "city": "Strait of Hormuz (eastern part)",
+  "country": "International waters",
+  "lat": 26.45,
+  "lng": 56.55,
+  "attacker": "Not stated (Iran's Navy says naval mine)",
+  "weapon": "Naval mine, per Iran's Navy",
+  "target": "Unnamed oil tanker",
+  "structuralDmg": "Tanker caught fire and could not proceed, per Iran's Navy",
+  "humanCasualties": "Not reported",
+  "claimedBy": [
+   "Iran's Navy press service via SNN TV"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "TASS"
+  ],
+  "missingSides": [
+   "Vessel owner/flag state",
+   "US CENTCOM",
+   "UKMTO"
+  ],
+  "fog": true,
+  "summary": "Iran's Navy says an oil tanker struck a naval mine in a restricted zone of the eastern Strait of Hormuz and caught fire on Dec 9. The Navy says the tanker had disabled its positioning systems and ignored warnings before entering the zone. TASS carried the Navy's statement; no other party's account was found.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2232075",
+    "published": "2026-12-09"
+   }
+  ],
+  "misc": "Location approximate.",
+  "cid": 74,
+  "check": "PASS",
+  "checkNote": "TASS Dec 9: Iran Navy press service via SNN TV says tanker hit mine in restricted zone of eastern Hormuz, caught fire, had switched off tracking and ignored warnings."
+ },
+ {
+  "date": "2026-12-10",
+  "day": 286,
+  "type": "political",
+  "city": "Jerusalem",
+  "country": "Israel",
+  "lat": 31.7767,
+  "lng": 35.2054,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Knesset vote result as reported by Middle East Eye",
+   "Gadi Eisenkot",
+   "Benjamin Netanyahu"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Middle East Eye reports that the Knesset approved Gadi Eisenkot's coalition government 58-50 on Dec 10, ending Benjamin Netanyahu's premiership. Eisenkot said 'we will prevent the Iranian regime from acquiring nuclear capability' and pledged to 'fight terror on all fronts', including Hamas in Gaza. Netanyahu, per MEE, said of the coalition's partners: 'You will not survive a week without them.'",
+  "tier": "milestone",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/israeli-parliament-approves-gadi-eisenkots-new-government-ending-netanyahu-premiership",
+    "published": "2026-12-10"
+   }
+  ],
+  "cid": 75,
+  "check": "FIX",
+  "checkNote": "MEE matches (58-50, Eisenkot quotes), but Netanyahu's line was said to Eisenkot about the coalition partners, not 'told the coalition'."
+ },
+ {
+  "date": "2026-12-10",
+  "day": 286,
+  "type": "political",
+  "city": "Washington, DC",
+  "country": "United States",
+  "lat": 38.8899,
+  "lng": -77.0091,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "US House of Representatives vote (Al Jazeera/Reuters)",
+   "White House"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Al Jazeera",
+   "Reuters"
+  ],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Al Jazeera and Reuters report the US House passed a war powers resolution 213-208 directing the withdrawal of US forces from hostilities with Iran absent congressional authorisation, with Republicans Massie, Davidson, Fitzpatrick and Mace in favour. Per the report, it sets no deadline and does not cut funding. The White House said it would create 'immediate, material risks to US forces'. Al Jazeera notes a similar measure passed both chambers in June without halting operations.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+    "published": "2026-12-11"
+   }
+  ],
+  "misc": "Article says the vote was on Thursday (Dec 10).",
+  "cid": 76,
+  "check": "PASS",
+  "checkNote": "AJ: Thursday vote 213-208, four Republicans named, no deadline/no funding cut, White House quote, June measure."
+ },
+ {
+  "date": "2026-12-11",
+  "day": 287,
+  "type": "isr",
+  "city": "Gaza Strip (Zeitoun, Khan Younis Muwasi, Central Camps)",
+  "country": "Palestine",
+  "lat": 31.4,
+  "lng": 34.35,
+  "attacker": "Israel (IDF)",
+  "weapon": "Air strikes on tents",
+  "target": "Tents of displaced people; PIJ member per IDF",
+  "structuralDmg": "N/A",
+  "humanCasualties": "At least 10 killed per local and medical sources (The National), as of Dec 12; more than 10 wounded",
+  "claimedBy": [
+   "Palestinian medical sources and Wafa (via The National)",
+   "IDF",
+   "Hamas (spokesman Hazem Qassem; statement on Dec 12)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The National"
+  ],
+  "missingSides": [
+   "Palestinian Islamic Jihad (had not commented)"
+  ],
+  "fog": true,
+  "summary": "Local and medical sources cited by The National say Israeli strikes killed at least 10 Palestinians in Gaza on Dec 11, Eisenkot's first full day as PM, including a couple in Zeitoun; Wafa says a pregnant woman and her husband were killed overnight in Muwasi and doctors delivered their baby by emergency surgery. The IDF says it killed Mousa Khaled Omar Mousa, whom it calls a PIJ deputy sector commander; Palestinian health officials describe him as a national basketball player. Hamas called the attacks a 'significant escalation' on Dec 12.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/12/israeli-strikes-kill-at-least-10-in-gaza-on-eisenkots-first-full-day-as-pm/",
+    "published": "2026-12-12"
+   }
+  ],
+  "misc": "Fetched summary said 'Friday, December 12'; Dec 11 2026 is the Friday. Point approximate (central Gaza).",
+  "cid": 77,
+  "check": "FIX",
+  "checkNote": "Hazem Qassem's quoted line was 'real responsibility'; 'significant escalation' was Hamas's Saturday (Dec 12) statement; Muwasi couple killed overnight into Saturday per Wafa."
+ },
+ {
+  "date": "2026-12-11",
+  "day": 287,
+  "type": "naval",
+  "city": "Strait of Hormuz (off Khasab / southern strait)",
+  "country": "International waters",
+  "lat": 26.35,
+  "lng": 56.4,
+  "attacker": "Unknown (UKMTO: unidentified projectile; IRGC: sea mine)",
+  "weapon": "Projectile per UKMTO; sea mine per IRGC",
+  "target": "Outbound tanker (UKMTO); supertanker with over 2m barrels of crude (IRGC)",
+  "structuralDmg": "IRGC says the supertanker's engine room was severely damaged and the crew abandoned ship; UKMTO reports no environmental impact",
+  "humanCasualties": "None reported; UKMTO says all crew safe",
+  "claimedBy": [
+   "UKMTO",
+   "IRGC public relations office via IRIB/Press TV",
+   "US CENTCOM"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye",
+   "Dawn"
+  ],
+  "missingSides": [
+   "Vessel owners/flag states"
+  ],
+  "fog": true,
+  "summary": "UKMTO says an outbound tanker was hit by an unidentified projectile about 15nm northeast of Khasab, Oman, on Friday Dec 11, with all crew safe. Separately, the IRGC says a supertanker carrying over 2 million barrels exploded after hitting a sea mine overnight on an 'unauthorised' southern route, and its crew abandoned ship. Neither source says whether these are the same vessel. On Dec 11, CENTCOM said it had redirected 170 commercial vessels since reimposing its blockade of Iran on July 14.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-near-strait-hormuz-ukmto-says",
+    "published": "2026-12-12"
+   },
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz",
+    "published": "2026-12-13"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-claims-170-vessels-redirected-during-iran-naval-blockade",
+    "published": "2026-12-12"
+   }
+  ],
+  "misc": "IRGC supertanker blast dated 'overnight on Friday' by Dawn; may fall early Dec 12.",
+  "cid": 78,
+  "check": "PASS",
+  "checkNote": "MEE UKMTO 15nm NE of Khasab, crew safe; Dawn IRGC sea mine Friday night, 2m barrels, engine room, crew abandoned; MEE CENTCOM 170 vessels as of Dec 11."
+ },
+ {
+  "date": "2026-12-11",
+  "day": 287,
+  "type": "global",
+  "city": "Saada",
+  "country": "Yemen",
+  "lat": 16.94,
+  "lng": 43.76,
+  "attacker": "Saudi Arabia (per Houthi-run Saba)",
+  "weapon": "Air strikes",
+  "target": "Detention facility run by Houthi security and intelligence service",
+  "structuralDmg": "N/A",
+  "humanCasualties": "At least 55 killed, 27 injured per Houthi-run Saba, as of Dec 12",
+  "claimedBy": [
+   "Saba (Houthi-run news agency)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Saudi Arabia / Saudi-led coalition"
+  ],
+  "fog": true,
+  "summary": "The Houthi-run Saba news agency says Saudi air strikes on a Houthi security detention facility in Saada on Dec 11 killed at least 55 people and injured 27. Middle East Eye relayed the figure without independent verification and reports no Saudi or coalition comment. MEE also reports Yemen's recognised government said it carried out 854 strikes over several hours.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-strikes-kill-55-yemen-houthi-media-says",
+    "published": "2026-12-12"
+   }
+  ],
+  "cid": 79,
+  "check": "PASS",
+  "checkNote": "MEE: Saba 55 killed 27 injured, Saada detention facility, Friday Dec 11; no Saudi comment; govt '854 strikes over the past few hours'."
+ },
+ {
+  "date": "2026-12-12",
+  "day": 288,
+  "type": "iran",
+  "city": "Bushehr",
+  "country": "Iran",
+  "lat": 28.97,
+  "lng": 50.84,
+  "attacker": "IRGC, as claimed",
+  "weapon": "Air defence (not specified)",
+  "target": "US MQ-9 drone, as claimed",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "IRGC via IRNA"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "US military"
+  ],
+  "fog": true,
+  "summary": "The IRGC says it shot down a US MQ-9 drone flying over Bushehr, which it calls the 59th MQ-9 downed since the war began. The IRGC calls Iran's airspace 'a red line'. No US response was found.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-us-mq-9-drone-flying-over-bushehr-shot-down",
+    "published": "2026-12-13"
+   }
+  ],
+  "misc": "MEE entry timestamped 13 Dec 00:16 GMT; claim issued late Dec 12.",
+  "cid": 80,
+  "check": "PASS",
+  "checkNote": "MEE (13 Dec 00:16 GMT) carries IRGC/IRNA claim of 59th MQ-9 over Bushehr, 'red line'; no US response; Press TV item URL dated 2026/12/12 supports Dec 12."
+ },
+ {
+  "date": "2026-12-12",
+  "day": 288,
+  "type": "political",
+  "city": "Beirut",
+  "country": "Lebanon",
+  "lat": 33.8938,
+  "lng": 35.5018,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Senior Lebanese official (via Al Jazeera, carried by Middle East Eye)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Al Jazeera",
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "US government",
+   "Hezbollah",
+   "Lebanese government (on record)"
+  ],
+  "fog": true,
+  "summary": "A senior Lebanese official, cited by Al Jazeera and carried by Middle East Eye, says Washington delivered a 'Lebanon sovereignty initiative' to Beirut to support the army and government in disarming Hezbollah and to aid reconstruction. Per the official, backing states would be expected to designate Hezbollah's military wing a terrorist organisation. MEE notes Hezbollah supporters were in a 12th day of protests against the government.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-hands-lebanon-plan-disarm-hezbollah",
+    "published": "2026-12-12"
+   }
+  ],
+  "cid": 81,
+  "check": "PASS",
+  "checkNote": "MEE 12 Dec 19:46 GMT: Al Jazeera citing senior Lebanese official on 'Lebanon sovereignty initiative' (back army/government disarm Hezbollah, reconstruction, military-wing designation); protests 12th day."
+ },
+ {
+  "date": "2026-12-13",
+  "day": 289,
+  "type": "naval",
+  "city": "Strait of Hormuz",
+  "country": "International waters",
+  "lat": 26.55,
+  "lng": 56.25,
+  "attacker": "Not stated (IRGC says sea mines)",
+  "weapon": "Sea mines, as claimed by IRGC",
+  "target": "Five oil tankers, as claimed",
+  "structuralDmg": "Not specified",
+  "humanCasualties": "Not reported",
+  "claimedBy": [
+   "IRGC"
+  ],
+  "deniedBy": [
+   "US CENTCOM"
+  ],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Vessel owners/flag states"
+  ],
+  "fog": true,
+  "summary": "The IRGC says five oil tankers struck sea mines while transiting the Strait of Hormuz on Dec 13. US CENTCOM calls the claim false, saying 'NO ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz' and that US forces cleared primary routes earlier this year.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today",
+    "published": "2026-12-13"
+   }
+  ],
+  "misc": "Location approximate.",
+  "cid": 82,
+  "check": "PASS",
+  "checkNote": "MEE: IRGC five tankers; CENTCOM quote verbatim and routes cleared earlier this year."
+ },
+ {
+  "date": "2026-12-14",
+  "day": 290,
+  "type": "iran",
+  "city": "Ali Al Salem Air Base",
+  "country": "Kuwait",
+  "lat": 29.3467,
+  "lng": 47.5208,
+  "attacker": "IRGC, as claimed",
+  "weapon": "Missiles and drones, per IRGC; Kuwait army cites hostile drones",
+  "target": "Communications centre for US drones at Ali Al Salem, as claimed",
+  "structuralDmg": "IRGC claims the centre was destroyed; no damage reported by Kuwait",
+  "humanCasualties": "None reported",
+  "claimedBy": [
+   "IRGC via IRNA",
+   "Kuwait army",
+   "Kuwait Foreign Ministry"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Jerusalem Post (Reuters)",
+   "Al Jazeera"
+  ],
+  "missingSides": [
+   "US military (no comment found)"
+  ],
+  "fog": true,
+  "summary": "The IRGC says it struck a US drone guidance and communications centre at Ali Al Salem air base in Kuwait on Dec 14, calling it retaliation for what it describes as a failed US-Israeli strike on a telecom tower on Hengam Island the previous night. Kuwait's army says its air defences responded to hostile drones, and Kuwait's Foreign Ministry calls the attacks 'a dangerous escalation'. Al Jazeera reports the US had not commented; on Dec 13 Trump told reporters 'we may go offensive and just finish it all off'.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post (Reuters)",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-918087",
+    "published": "2026-12-14"
+   },
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+    "published": "2026-12-14"
+   }
+  ],
+  "misc": "Hengam Island strike is reported only as the IRGC's account. Al Jazeera on Dec 22 cites a US official telling Fox News the IRGC damage claims for Dec 14 were false and all drones intercepted.",
+  "cid": 83,
+  "check": "PASS",
+  "checkNote": "JPost/AJ: IRGC claims centre destroyed with missiles and drones; Hengam; Kuwait army and MFA quotes; US no comment; Trump Dec 13 quote."
+ },
+ {
+  "date": "2026-12-15",
+  "day": 291,
+  "type": "political",
+  "city": "Baghdad / Jurf al-Sakhar",
+  "country": "Iraq",
+  "lat": 32.85,
+  "lng": 44.17,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "Kataib Hezbollah-linked PMF brigades 45, 46, 47 and Peninsula/Jazeera Operations Command",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iraqi PM Ali al-Zaidi via spokesperson Sabah al-Numan",
+   "Kataib Hezbollah spokesman Jaafar al-Hussaini"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Al Jazeera",
+   "Reuters",
+   "AP",
+   "Anadolu"
+  ],
+  "missingSides": [
+   "Iranian government"
+  ],
+  "fog": false,
+  "summary": "Iraq's PM Ali al-Zaidi, via his military spokesperson, ordered three PMF brigades linked to Kataib Hezbollah and their operations command to disband, giving fighters 72 hours to report to camps and hand over weapons. Kataib Hezbollah spokesman Jaafar al-Hussaini says the decision contradicts agreements within the ruling Shia coalition and urged restraint. Military and security personnel told Reuters at least 2,000 Kataib Hezbollah fighters still hold positions at four locations in the area.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
+    "published": "2026-12-16"
+   }
+  ],
+  "misc": "Order announced on 'Tuesday' (Dec 15).",
+  "cid": 84,
+  "check": "FIX",
+  "checkNote": "AJ: Reuters figure is a snapshot at time of writing, not 'after the deadline'; rest matches."
+ },
+ {
+  "date": "2026-12-15",
+  "day": 291,
+  "type": "naval",
+  "city": "Strait of Hormuz",
+  "country": "International waters",
+  "lat": 26.5,
+  "lng": 56.3,
+  "attacker": "IRGC Navy, as claimed",
+  "weapon": "N/A",
+  "target": "US unmanned surface vessel, as claimed",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "IRGC Navy via Mehr",
+   "Mohsen Rezaei (Iran's top security official) on X"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "US military"
+  ],
+  "fog": true,
+  "summary": "The IRGC Navy says it captured another US unmanned surface vessel in the Strait of Hormuz, which it says was used to guide ships through the southern part of the strait, and says Iran is 'completely in control' of the waterway. On the same day Mohsen Rezaei posted that 'steps to BREAK' the US blockade 'are already underway'; per MEE, he said on Dec 14 that forces were ordered to strike US ships that come within a certain distance. No US response was found.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-captures-third-us-unmanned-vessel-strait-hormuz-irgc-says",
+    "published": "2026-12-15"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says",
+    "published": "2026-12-15"
+   }
+  ],
+  "cid": 85,
+  "check": "PASS",
+  "checkNote": "MEE Dec 15: IRGC Navy via Mehr says third US USV captured, used to guide ships in southern strait, 'completely in control'; Rezaei X post Dec 15 and Dec 14 order to strike US ships; no US response."
+ },
+ {
+  "date": "2026-12-16",
+  "day": 292,
+  "type": "isr",
+  "city": "UNDOF position Alpha 12, southern Syria",
+  "country": "Syria",
+  "lat": 32.95,
+  "lng": 35.88,
+  "attacker": "Israel (IDF reserve artillery unit, per IDF)",
+  "weapon": "Artillery shell",
+  "target": "UN Disengagement Observer Force (UNDOF) position Alpha 12",
+  "structuralDmg": "N/A",
+  "humanCasualties": "4 Nepalese peacekeepers killed, 15 wounded per Al Jazeera as of Dec 16 (UN initially gave 2 killed, 12 wounded)",
+  "claimedBy": [
+   "IDF",
+   "UN Secretary-General Antonio Guterres",
+   "Syrian Foreign Ministry",
+   "SANA"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Al Jazeera"
+  ],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Al Jazeera reports an Israeli artillery shell hit UNDOF position Alpha 12 in southern Syria on Dec 16, killing four Nepalese peacekeepers and wounding 15. The IDF says a reserve unit's shell inadvertently veered off target and army chief Eyal Zamir ordered an inquiry; an Israeli military source quoted by Haaretz says no security incident required the fire. Syria's Foreign Ministry calls it a 'flagrant violation of international law', and SANA says Israeli forces blocked ambulances.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+    "published": "2026-12-16"
+   }
+  ],
+  "misc": "Coordinates approximate (UNDOF area, Quneitra governorate).",
+  "cid": 86,
+  "check": "PASS",
+  "checkNote": "AJ: Alpha 12, 4 Nepalese killed 15 wounded (UN first 2 and 12), IDF reserve shell 'veered off', Zamir inquiry, Haaretz source, Syria MFA, SANA ambulances."
+ },
+ {
+  "date": "2026-12-16",
+  "day": 292,
+  "type": "energy",
+  "city": "Strait of Hormuz and Basra",
+  "country": "International waters",
+  "lat": 26.55,
+  "lng": 56.3,
+  "attacker": "Not stated (IRGC says mines and explosions; UKMTO says unknown projectile)",
+  "weapon": "Sea mines (IRGC); unknown projectile (UKMTO)",
+  "target": "Four tankers (IRGC); tanker near Basra (UKMTO)",
+  "structuralDmg": "IRGC says four tankers exploded or caught fire; UKMTO reports no environmental impact near Basra",
+  "humanCasualties": "Not reported; UKMTO says crew status unconfirmed near Basra",
+  "claimedBy": [
+   "IRGC Navy via IRIB",
+   "UKMTO"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Vessel owners/flag states",
+   "US CENTCOM"
+  ],
+  "fog": true,
+  "summary": "The IRGC Navy says four 'offending' tankers exploded or caught fire in the Strait of Hormuz on Dec 16: two during ship-to-ship transfers east of the strait and two after hitting mines in the west, two of them supertankers it says were under US protection. Separately, UKMTO says it received a late report that a tanker was struck by an unknown projectile near Iraq's port of Basra. No independent account of the IRGC incidents was found.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-oil-tankers-exploded-near-strait-hormuz",
+    "published": "2026-12-16"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-tanker-struck-near-iraqs-port-basra",
+    "published": "2026-12-16"
+   }
+  ],
+  "misc": "Second point (Basra) approx 30.0, 48.6.",
+  "cid": 87,
+  "check": "PASS",
+  "checkNote": "MEE: IRGC Navy via IRIB four tankers as described; UKMTO time-late Basra report, crew unconfirmed. Basra item may overlap cid 90's Basra drone hits."
+ },
+ {
+  "date": "2026-12-16",
+  "day": 292,
+  "type": "political",
+  "city": "Tehran",
+  "country": "Iran",
+  "lat": 35.6892,
+  "lng": 51.389,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iran Foreign Ministry spokesperson Esmaeil Baghaei"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Al Jazeera"
+  ],
+  "missingSides": [
+   "Bahrain",
+   "Saudi Arabia",
+   "Qatar",
+   "UAE",
+   "Jordan"
+  ],
+  "fog": true,
+  "summary": "Iran's Foreign Ministry spokesperson Esmaeil Baghaei said on Iranian state TV that Iran will pursue compensation from five states it accuses of taking part in attacks on Iran, saying the US had said at least 14 times that they did so. Al Jazeera says the five, named in Iran's April letter to the UN, are Bahrain, Saudi Arabia, Qatar, the UAE and Jordan. Al Jazeera reports Gulf states say Iranian strikes violated their sovereignty and have pressed their own claims at the UN.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+    "published": "2026-12-18"
+   }
+  ],
+  "misc": "Remarks made on a 'Wednesday' per Al Jazeera (taken as Dec 16; check).",
+  "cid": 88,
+  "check": "PASS",
+  "checkNote": "Al Jazeera (pub Fri Dec 18): Baghaei on state TV 'Wednesday' (Dec 16), US said 14 times; five states named in Iravani's April UN letter; Gulf states press own claims at UN."
+ },
+ {
+  "date": "2026-12-16",
+  "day": 292,
+  "type": "isr",
+  "city": "West Bank",
+  "country": "Palestine",
+  "lat": 31.95,
+  "lng": 35.25,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Israeli media (Channel 12)",
+   "Defence Minister Avigdor Liberman",
+   "Peace Now"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Palestinian Authority"
+  ],
+  "fog": true,
+  "summary": "Middle East Eye, citing Israeli media, reports Israeli authorities approved plans for thousands of settler homes in the West Bank and granted legal status to three outposts after the Higher Planning Council's first session under the Eisenkot government; Channel 12 reported the agenda as 3,028 units in 16 settlements and outposts. Defence Minister Lieberman welcomed the decision and said in a statement the government is committed to strengthening the settlement enterprise. Peace Now called it 'an irresponsible last-minute maneuver'.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/israel-approves-construction-thousands-new-settlements-eisenkot-continuity-netanyahu",
+    "published": "2026-12-17"
+   }
+  ],
+  "misc": "Exact approval date not stated by MEE; outposts legalised on a Wednesday (Dec 16). Point approximate.",
+  "cid": 89,
+  "check": "FIX",
+  "checkNote": "MEE: the 'committed to strengthening the settlement enterprise' statement follows Lieberman, not Eisenkot (MEE quotes no Eisenkot remark on this); MEE says 'approved' citing Israeli media; Channel 12 reported the 3,028-unit agenda on Sunday."
+ },
+ {
+  "date": "2026-12-17",
+  "day": 293,
+  "type": "energy",
+  "city": "Basra, Fujairah, Strait of Hormuz, off Djibouti",
+  "country": "International waters",
+  "lat": 28.0,
+  "lng": 52.5,
+  "attacker": "Iran, per The National's headline; individual incidents not attributed in text",
+  "weapon": "Drones and projectiles",
+  "target": "Oil tankers and other vessels",
+  "structuralDmg": "One Basra tanker on fire; debris damage to vessels at Fujairah anchorage; Chinese-flagged ship sank off Djibouti",
+  "humanCasualties": "Four missing after the Djibouti sinking, per India; Basra tanker crews evacuated (as of Dec 17)",
+  "claimedBy": [
+   "The National (headline attribution to Iran)",
+   "India (on Djibouti missing)",
+   "UKMTO (Dec 16 Djibouti report)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The National",
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Iran (no claim or denial found)",
+   "Vessel owners/flag states"
+  ],
+  "fog": true,
+  "summary": "The National reports Iran struck at least eight oil tankers in 24 hours to Dec 17, including drone hits on two tankers near Basra (one set on fire, crews evacuated), a projectile strike on a tanker in Hormuz and debris damage at the Fujairah anchorage; the page names no perpetrator for each incident. India says four people are missing after a projectile sank a Chinese-flagged ship off Djibouti; UKMTO on Dec 16 reported 'multiple deaths' after a tanker 33nm off Djibouti was hit and sank. Iran's army warned the US of a response to further aggression.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/17/live-us-iran-war-strikes-tankers-basra-uae-fujairah-hormuz/",
+    "published": "2026-12-17"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/multiple-deaths-after-tanker-attacked-djibouti-coast-ukmto",
+    "published": "2026-12-16"
+   }
+  ],
+  "misc": "Map point is a Gulf centroid; multi-location event. MEE Djibouti entry also mentions Hormuz transit, an inconsistency in that page.",
+  "cid": 90,
+  "check": "PASS",
+  "checkNote": "National headline attributes to Iran, incidents unattributed; MEE UKMTO Djibouti 33nm, sank, multiple deaths. Basra items may overlap cid 87."
+ },
+ {
+  "date": "2026-12-17",
+  "day": 293,
+  "type": "political",
+  "city": "Jurf al-Sakhar, Babil",
+  "country": "Iraq",
+  "lat": 32.85,
+  "lng": 44.17,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "No clashes or casualties reported",
+  "claimedBy": [
+   "Iraqi Interior Ministry spokesman Miqdad Miri",
+   "Government spokesman Haider Al Aboudi",
+   "Kataib Hezbollah spokesman Jaafar Al Hussaini"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The National"
+  ],
+  "missingSides": [],
+  "fog": false,
+  "summary": "The National reports Kataib Hezbollah fighters began leaving Jurf al-Sakhar, held by the group since 2014, on Dec 17 after the army's 9th Armoured Division was ordered to advance. Iraq's Interior Ministry says federal police, the Defence Ministry and the PMF took full security control 'smoothly and without any violations'. Kataib Hezbollah calls the dissolution order 'impulsive' and denies involvement in the oil smuggling that prompted the investigation.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/17/kataib-hezbollah-starts-withdrawal-after-iraqi-pms-order-to-dissolve-brigades/",
+    "published": "2026-12-17"
+   }
+  ],
+  "cid": 91,
+  "check": "PASS",
+  "checkNote": "National: KH withdrawal Dec 17, 9th Armoured Division, Miri quote, Al Aboudi, Al Hussaini 'impulsive', denies smuggling, no casualties."
+ },
+ {
+  "date": "2026-12-17",
+  "day": 293,
+  "type": "iran",
+  "city": "Tehran",
+  "country": "Iran",
+  "lat": 35.6892,
+  "lng": 51.389,
+  "attacker": "N/A - statement",
+  "weapon": "Arash-2 combat drone (AI-equipped version unveiled)",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iranian army spokesman Brig Gen Mohammad Akraminia via IRNA"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Iranian army spokesman Mohammad Akraminia, per IRNA, warned of a 'decisive response beyond the region's geography' if Iran's enemies launch new attacks. He unveiled an AI-equipped version of the Arash-2 combat drone, which he says played a 'highly effective role' in the war.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-retaliation-could-extend-beyond-middle-east-it-unveils-ai",
+    "published": "2026-12-17"
+   }
+  ],
+  "cid": 92,
+  "check": "PASS",
+  "checkNote": "MEE 17 Dec 15:42 GMT: Akraminia via IRNA, 'decisive response beyond the region's geography', AI-equipped Arash-2 'highly effective role'."
+ },
+ {
+  "date": "2026-12-18",
+  "day": 294,
+  "type": "political",
+  "city": "New York (UN Security Council)",
+  "country": "United States",
+  "lat": 40.749,
+  "lng": -73.968,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "UN Security Council (resolution drafted by France)",
+   "Lebanese PM Nawaf Salam",
+   "Hezbollah"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye",
+   "Al Jazeera",
+   "AFP"
+  ],
+  "missingSides": [
+   "Israel"
+  ],
+  "fog": true,
+  "summary": "Middle East Eye reports the UN Security Council adopted a French-drafted resolution on Dec 18 on UNIFIL's withdrawal from Lebanon; the mandate ends Dec 31, 2026, peacekeepers may keep supporting the Lebanese army with demining and monitoring, and a decision on a replacement force is deferred to end-March 2027. Lebanese PM Nawaf Salam said it would help prevent a security vacuum but regretted it did not secure a permanent ceasefire, per Al Jazeera. Hezbollah says the resolution fails to demand an end to Israeli attacks or an Israeli withdrawal.",
+  "tier": "milestone",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers",
+    "published": "2026-12-18"
+   },
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+    "published": "2026-12-19"
+   }
+  ],
+  "misc": "Vote count not reported in sources opened.",
+  "cid": 93,
+  "check": "PASS",
+  "checkNote": "MEE: French draft adopted Friday Dec 18, mandate ends 31 Dec, demining support, replacement decision to end-March 2027; AJ: Salam and Hezbollah match; no vote count."
+ },
+ {
+  "date": "2026-12-18",
+  "day": 294,
+  "type": "hez",
+  "city": "Road between Jarmaq and Aishiyeh",
+  "country": "Lebanon",
+  "lat": 33.43,
+  "lng": 35.55,
+  "attacker": "Israel (IDF)",
+  "weapon": "Drone strike",
+  "target": "Vehicle; two Hezbollah members per IDF",
+  "structuralDmg": "N/A",
+  "humanCasualties": "2 killed per Lebanon's National News Agency (bodies recovered Dec 19)",
+  "claimedBy": [
+   "Lebanon's National News Agency",
+   "IDF"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Al Jazeera",
+   "AFP"
+  ],
+  "missingSides": [
+   "Hezbollah (on this strike)"
+  ],
+  "fog": true,
+  "summary": "Lebanon's National News Agency says an Israeli drone strike on a car on the road between Jarmaq and Aishiyeh in southern Lebanon on Dec 18 killed two people. The Israeli military says it targeted two Hezbollah members on a motorcycle near an area under its control, which differs from NNA's account of a car.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+    "published": "2026-12-19"
+   }
+  ],
+  "misc": "Coordinates approximate.",
+  "cid": 94,
+  "check": "PASS",
+  "checkNote": "Al Jazeera Dec 19: NNA says drone strike on car between Jarmaq and Aishiyeh killed two, bodies recovered Saturday a day after (Dec 18); IDF says two Hezbollah members on motorcycle. AFP not cited for the strike (carriedBy minor)."
+ },
+ {
+  "date": "2026-12-18",
+  "day": 294,
+  "type": "political",
+  "city": "Washington, DC",
+  "country": "United States",
+  "lat": 38.8899,
+  "lng": -77.0091,
+  "attacker": "N/A - statement",
+  "weapon": "2,000-lb bombs, bunker-penetrating warheads, guided munitions",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "New York Times citing State Department documents (via The National)",
+   "Sen. Jeanne Shaheen",
+   "Rep. Gregory Meeks"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The National"
+  ],
+  "missingSides": [
+   "State Department (no immediate comment)"
+  ],
+  "fog": true,
+  "summary": "The National, citing the New York Times and State Department documents, reports the Trump administration moved ahead with more than $6 billion in arms sales to Israel, including a roughly $2.8 billion package of 40,000 2,000-pound bombs and 20,000 bunker-penetrating warheads and a $3.2 billion Boeing guided-munitions deal. Senator Jeanne Shaheen called the move 'premature' and Representative Gregory Meeks accused the administration of keeping Congress uninformed; both had held the heavy-bomb sale since September.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/us/2026/12/19/trump-administration-notifies-congress-of-more-than-6-billion-in-arms-sales-to-israel/",
+    "published": "2026-12-19"
+   }
+  ],
+  "misc": "NYT reported it on Friday (Dec 18).",
+  "cid": 95,
+  "check": "PASS",
+  "checkNote": "National: NYT Friday report, >$6bn, $2.8bn 40,000 bombs + 20,000 warheads, $3.2bn Boeing, Shaheen 'premature', Meeks, hold since September, no State comment."
+ },
+ {
+  "date": "2026-12-18",
+  "day": 294,
+  "type": "political",
+  "city": "Berlin",
+  "country": "Germany",
+  "lat": 52.52,
+  "lng": 13.405,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Pakistan Foreign Office (via Dawn)",
+   "Egyptian FM Badr Abdelatty"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Dawn"
+  ],
+  "missingSides": [
+   "Iran",
+   "United States"
+  ],
+  "fog": true,
+  "summary": "Pakistan's Foreign Office, per Dawn, says R4 (Pakistan, Turkiye, Egypt, Saudi Arabia) and E4 (France, Italy, Germany, UK) ministers met in Berlin on Dec 18 and called for free navigation through Hormuz and Bab al-Mandab and an end to attacks on commercial vessels. They condemned Houthi attacks on Saudi Arabia and the siege of Taiz and backed diplomacy to prevent US-Iran escalation. Egypt's FM said he and Pakistan's Ishaq Dar discussed resuming US-Iran talks.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052106/r4-bloc-european-powers-call-for-end-to-attacks-on-commercial-shipping-in-berlin-talks",
+    "published": "2026-12-19"
+   }
+  ],
+  "cid": 96,
+  "check": "PASS",
+  "checkNote": "Dawn: R4/E4 met in Berlin Friday Dec 18; navigation through Hormuz and Bab al-Mandab, condemned Houthi attacks and Taiz siege, backed diplomacy; Abdelatty on X on resuming US-Iran talks."
+ },
+ {
+  "date": "2026-12-18",
+  "day": 294,
+  "type": "political",
+  "city": "Washington, DC",
+  "country": "United States",
+  "lat": 38.8899,
+  "lng": -77.0091,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "US Treasury OFAC notice (via Reuters)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Jerusalem Post (Reuters)"
+  ],
+  "missingSides": [
+   "US Treasury (reason not given)"
+  ],
+  "fog": false,
+  "summary": "Reuters reports the US Treasury's OFAC removed sanctions on Dubai-based Babylon Navigation DMCC, five linked Marshall Islands companies and nine tankers, without giving a reason. Treasury had sanctioned the network in September 2025 for allegedly blending Iranian oil with Iraqi oil. Reuters notes a US official said in October the administration was considering delisting some shadow-fleet vessels to ease record freight rates.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post (Reuters)",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-918688",
+    "published": "2026-12-19"
+   }
+  ],
+  "misc": "Reuters says 'Friday'; taken as Dec 18.",
+  "cid": 97,
+  "check": "PASS",
+  "checkNote": "JPost/Reuters (pub Dec 19, 'Friday'): OFAC delisted Babylon Navigation DMCC, five Marshall Islands firms, nine vessels; no reason; Sept 2025 blending allegation; October official remark."
+ },
+ {
+  "date": "2026-12-19",
+  "day": 295,
+  "type": "isr",
+  "city": "Gaza",
+  "country": "Palestine",
+  "lat": 31.5,
+  "lng": 34.47,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Times of Israel report (via Middle East Eye)",
+   "Channel 12",
+   "Leaked Eisenkot recording (Israeli press)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Hamas (no response in article)",
+   "Israeli PM's office (on record)"
+  ],
+  "fog": true,
+  "summary": "The Times of Israel, cited by Middle East Eye, reports PM Eisenkot plans to give Hamas four months to disarm, after which Israeli forces would launch another major campaign that could include reoccupying Gaza City. In a leaked recording to Gaza-border mayors, Eisenkot says he does not believe Hamas will disarm willingly and that the army will keep freedom of action, including targeted killings. MEE notes at least 1,788 people killed in Gaza since the October 2025 ceasefire.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/gadi-eisenkot-hamas-four-months-disarm-war-gaza-restart",
+    "published": "2026-12-19"
+   }
+  ],
+  "cid": 98,
+  "check": "PASS",
+  "checkNote": "MEE: ToI four months/reoccupy Gaza City; leaked recording quotes; at least 1,788 killed since Oct 2025 ceasefire per MEE."
+ },
+ {
+  "date": "2026-12-20",
+  "day": 296,
+  "type": "political",
+  "city": "Beirut",
+  "country": "Lebanon",
+  "lat": 33.8938,
+  "lng": 35.5018,
+  "attacker": "Unidentified gunman (arrested by Lebanese army)",
+  "weapon": "Gunfire",
+  "target": "Hezbollah supporters leaving rally in Cola district",
+  "structuralDmg": "N/A",
+  "humanCasualties": "1-2 killed, at least 11 wounded per security sources to The National (conflicting), as of Dec 21",
+  "claimedBy": [
+   "Hezbollah leader Naim Qassem",
+   "Lebanese security sources",
+   "Lebanese army",
+   "PM Nawaf Salam"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The National"
+  ],
+  "missingSides": [],
+  "fog": true,
+  "summary": "The National reports tens of thousands of Hezbollah supporters rallied near government HQ and parliament in Beirut on Dec 20 (one security source estimated 200,000), where leader Naim Qassem demanded the expulsion of US ambassador Michel Issa and warned of 'no limits and no ceiling' to the campaign. A gunman then fired on demonstrators passing through the Cola district; security sources first said two were killed, later one killed and one critically hurt. The Lebanese army says it arrested a gunman; PM Salam called for the 'harshest punishment'.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+    "published": "2026-12-20"
+   }
+  ],
+  "cid": 99,
+  "check": "PASS",
+  "checkNote": "National: Dec 20 rally, 200,000 estimate, Qassem demands and quote, Cola gunfire 2 then 1 killed, 11+ wounded, army arrest, Salam quote."
+ },
+ {
+  "date": "2026-12-20",
+  "day": 296,
+  "type": "intel",
+  "city": "Safadasht, west of Tehran",
+  "country": "Iran",
+  "lat": 35.69,
+  "lng": 50.83,
+  "attacker": "Unknown (Iranian media allege targeted assassination)",
+  "weapon": "Vehicle explosion",
+  "target": "Manager of a 'knowledge-based' tech company (Fars); state media name Omid satellite project director Hossein Shahrabi Farahani as the target",
+  "structuralDmg": "Pickup truck exploded and burned; fire spread to a parked car",
+  "humanCasualties": "2 killed per Fars (manager and driver), as of Dec 20",
+  "claimedBy": [
+   "Fars News Agency (IRGC-run)",
+   "Iranian state media",
+   "Tasnim",
+   "Bartarinha"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Jerusalem Post (Reuters)"
+  ],
+  "missingSides": [
+   "Israel",
+   "Iranian government (official confirmation)"
+  ],
+  "fog": true,
+  "summary": "Fars says a pickup truck exploded in Safadasht west of Tehran on Dec 20, killing a tech company manager and their driver. Iranian state media say the target was Hossein Shahrabi Farahani, director of the Omid satellite project, and Tasnim describes an assassination with a security dimension; the Jerusalem Post notes no official confirmation and does not say whether Farahani was among the dead. Judicial authorities ordered an investigation, per Mizan. No Israeli response was found.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Jerusalem Post (Reuters)",
+    "url": "https://www.jpost.com/middle-east/iran-news/article-918762",
+    "published": "2026-12-20"
+   }
+  ],
+  "cid": 100,
+  "check": "PASS",
+  "checkNote": "JPost: Fars 2 killed Safadasht, state media name Farahani, Tasnim assassination/security dimension, no official confirmation, Mizan probe."
+ },
+ {
+  "date": "2026-12-20",
+  "day": 296,
+  "type": "energy",
+  "city": "Near Khor al-Zubair (Iraqi waters)",
+  "country": "Iraq",
+  "lat": 30.15,
+  "lng": 47.9,
+  "attacker": "Unknown (drone)",
+  "weapon": "Drone",
+  "target": "Marshall Islands-flagged tanker MT SHT2 in a ship-to-ship transfer area",
+  "structuralDmg": "Drone hit the funnel; debris landed on second vessel Ophelia1; no material damage reported by Iraq",
+  "humanCasualties": "None; India says all 21 Indian seafarers aboard safe",
+  "claimedBy": [
+   "Iraqi authorities",
+   "India's Shipping Minister",
+   "IRGC (Dec 18 warning)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The National"
+  ],
+  "missingSides": [
+   "Iran (no claim or denial on this strike found)",
+   "Vessel owners"
+  ],
+  "fog": true,
+  "summary": "Iraq says a drone hit the funnel of the Marshall Islands-flagged tanker MT SHT2 in a ship-to-ship transfer area near Khor al-Zubair on Dec 20, with debris falling on the Ophelia1 and no casualties. The National notes the IRGC had warned on Dec 18 that vessels in crude transfers 'will be subject to intelligence monitoring with greater sensitivity and seriousness'. Maritime security expert Ian Ralby, quoted by The National, says the weapons used appear to be drones rather than the mines Tehran describes.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/",
+    "published": "2026-12-20"
+   }
+  ],
+  "cid": 101,
+  "check": "PASS",
+  "checkNote": "The National Dec 20: Iraq says drone hit MT SHT2 funnel near Khor al-Zubair, debris on Ophelia1, no casualties; India minister 21 seafarers safe; IRGC Dec 18 warning; Ralby quote."
+ },
+ {
+  "date": "2026-12-20",
+  "day": 296,
+  "type": "isr",
+  "city": "Deir al-Balah",
+  "country": "Palestine",
+  "lat": 31.42,
+  "lng": 34.35,
+  "attacker": "Israel (IDF)",
+  "weapon": "Tanks, drones",
+  "target": "Areas in southeastern Deir al-Balah sheltering displaced people",
+  "structuralDmg": "N/A",
+  "humanCasualties": "12 Palestinians killed in Gaza since Saturday morning, per MEE as of Dec 20; at least 57 killed since Dec 10 per MEE",
+  "claimedBy": [
+   "Al Jazeera (via MEE)",
+   "UNICEF's Ricardo Pires (via Reuters)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "IDF (no statement in article)"
+  ],
+  "fog": true,
+  "summary": "Al Jazeera, cited by Middle East Eye, reports Israeli tanks advanced into southeastern Deir al-Balah, into areas where displaced people live in tents, with tank and drone fire forcing residents out. MEE reports 12 Palestinians killed in Gaza since Saturday morning and at least 57 since Eisenkot took office on Dec 10. UNICEF's Ricardo Pires told Reuters there was no significant change on the ground since the political transition.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/news/israeli-forces-enter-palestinian-areas-deir-al-balah-aid-groups-accuse-eisenkot-no-change-gaza",
+    "published": "2026-12-20"
+   }
+  ],
+  "cid": 102,
+  "check": "PASS",
+  "checkNote": "MEE Dec 20: Al Jazeera on tank advance in SE Deir al-Balah; 12 killed since Saturday and 57 since Dec 10 in MEE's own text; Pires quote to Reuters; no IDF statement."
+ },
+ {
+  "date": "2026-12-21",
+  "day": 297,
+  "type": "us",
+  "city": "Dhi Qar province (Basra-Baghdad motorway)",
+  "country": "Iraq",
+  "lat": 31.05,
+  "lng": 46.26,
+  "attacker": "United States, per US officials quoted by Axios; Kataib Hezbollah blames US and Israel",
+  "weapon": "Drone (KH says launched from Kuwait)",
+  "target": "Vehicle travelling from Karbala toward Basra",
+  "structuralDmg": "Vehicle destroyed by fire",
+  "humanCasualties": "4 killed (3 Iranian nationals, 1 Iraqi), driver survived, per Iraq's Security Media Authority and Iran's consul in Basra, as of Dec 21",
+  "claimedBy": [
+   "Axios citing US officials",
+   "Iraq's Security Media Authority",
+   "Kataib Hezbollah",
+   "Iran Foreign Ministry",
+   "Iraqi PM Ali al-Zaidi"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The National",
+   "Al Jazeera",
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "US CENTCOM/Pentagon (declined comment)"
+  ],
+  "fog": true,
+  "summary": "Iraq's Security Media Authority says a drone strike on a vehicle in Dhi Qar on Dec 21 killed four people; Iran's consul in Basra says three were Iranian. Axios, citing US officials, says US forces carried it out and the dead were three IRGC officers and an Iraqi militia commander; Kataib Hezbollah calls the dead its fighters and blames the US and Israel, while CENTCOM and the Pentagon declined comment. Iraq's PM calls it a 'flagrant violation' and ordered an investigation; Iran's Foreign Ministry calls it a 'terrorist attack by American criminals', and on Dec 22 Mohammad Mokhber, adviser to the Supreme Leader, said it 'will not go unanswered'.",
+  "tier": "milestone",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/21/iraq-strike-kataib-hezbollah-us/",
+    "published": "2026-12-21"
+   },
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
+    "published": "2026-12-22"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-attack-killed-iranians-iraq-will-not-go-unanswered",
+    "published": "2026-12-22"
+   }
+  ],
+  "misc": "Al Jazeera's fetched summary said 'Monday, Dec 22'; Monday was Dec 21, matching The National.",
+  "cid": 103,
+  "check": "PASS",
+  "checkNote": "National/AJ/MEE: SMA 4 killed, consul 3 Iranians, Axios 3 IRGC + militia commander, KH blames US/Israel, CENTCOM/Pentagon declined, PM and MFA quotes, Mokhber Dec 22."
+ },
+ {
+  "date": "2026-12-21",
+  "day": 297,
+  "type": "isr",
+  "city": "Gaza City (east)",
+  "country": "Palestine",
+  "lat": 31.5,
+  "lng": 34.48,
+  "attacker": "Israel (IDF)",
+  "weapon": "Shelling",
+  "target": "UNRWA warehouse used as a shelter for displaced people",
+  "structuralDmg": "N/A",
+  "humanCasualties": "At least 3 killed incl. a 5-year-old boy per Gaza Civil Defence; at least 9 killed across Gaza that day per AFP, as of Dec 21",
+  "claimedBy": [
+   "Gaza Civil Defence",
+   "UNRWA spokesperson",
+   "AFP"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Al Jazeera",
+   "Reuters"
+  ],
+  "missingSides": [
+   "IDF (no statement in article)"
+  ],
+  "fog": true,
+  "summary": "Gaza's Civil Defence says Israeli shells hit an UNRWA warehouse sheltering displaced people in eastern Gaza City on Dec 21, killing at least three people including a five-year-old boy. UNRWA says the facility was non-operational and no staff were there. AFP, per Al Jazeera, reports at least nine Palestinians killed across Gaza that day.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+    "published": "2026-12-21"
+   }
+  ],
+  "cid": 104,
+  "check": "PASS",
+  "checkNote": "Al Jazeera Mon Dec 21: Civil Defence, at least 3 killed incl. five-year-old; UNRWA says facility nonoperational, no staff; AFP at least 9 killed since dawn; no IDF statement."
+ },
+ {
+  "date": "2026-12-21",
+  "day": 297,
+  "type": "political",
+  "city": "Tehran",
+  "country": "Iran",
+  "lat": 35.6892,
+  "lng": 51.389,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Iran Deputy FM Kazem Gharibabadi"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "UAE"
+  ],
+  "fog": true,
+  "summary": "Iran's Deputy Foreign Minister Kazem Gharibabadi says Iran will present to the UN Security Council a statement by a former Emirati air force commander, now an adviser to the UAE president, that Emirati jets took part in US attacks on Iran. Gharibabadi says Iran holds the UAE responsible for compensation and reserves the right to respond. No UAE response was found.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war",
+    "published": "2026-12-21"
+   }
+  ],
+  "cid": 105,
+  "check": "PASS",
+  "checkNote": "MEE 21 Dec: Gharibabadi to take former Emirati air force commander's (now presidential adviser) statement to UNSC, holds UAE responsible for compensation, reserves right to respond; no UAE response."
+ },
+ {
+  "date": "2026-12-22",
+  "day": 298,
+  "type": "iran",
+  "city": "Ali Al Salem Air Base",
+  "country": "Kuwait",
+  "lat": 29.3467,
+  "lng": 47.5208,
+  "attacker": "IRGC, as claimed",
+  "weapon": "Surface-to-surface missiles (IRGC); missiles and drones (Kuwait)",
+  "target": "US Patriot missile defence site, as claimed",
+  "structuralDmg": "None reported; Kuwait attributes explosions to interceptions",
+  "humanCasualties": "None reported",
+  "claimedBy": [
+   "IRGC",
+   "Kuwait military",
+   "Kuwait Foreign Ministry via KUNA",
+   "Yemen Foreign Ministry (condemnation)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Al Jazeera",
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "US military"
+  ],
+  "fog": true,
+  "summary": "The IRGC says it fired surface-to-surface missiles at a US Patriot site at Ali Al Salem air base early on Dec 22, calling it retaliation for an airspace violation and what it describes as a failed US attack on positions in Jask. Kuwait's military says its air defences engaged hostile missiles and drones, and its Foreign Ministry condemns 'repeated, illicit Iranian aggressions'. Al Jazeera calls it the fourth attack on Kuwait since mid-November; Yemen's government also condemned it. No US statement was found.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+    "published": "2026-12-22"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait",
+    "published": "2026-12-22"
+   }
+  ],
+  "misc": "Jask attack reported only as the IRGC's account.",
+  "cid": 106,
+  "check": "PASS",
+  "checkNote": "AJ: IRGC Patriot site claim, Jask, Kuwait military and MFA quotes, fourth attack since mid-Nov, no US statement; MEE Yemen condemnation."
+ },
+ {
+  "date": "2026-12-22",
+  "day": 298,
+  "type": "political",
+  "city": "Mar-a-Lago, Palm Beach, Florida",
+  "country": "United States",
+  "lat": 26.677,
+  "lng": -80.037,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Donald Trump",
+   "Gadi Eisenkot"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Arab News (AFP)",
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Iran",
+   "Hamas"
+  ],
+  "fog": true,
+  "summary": "Trump and Israeli PM Eisenkot met at Mar-a-Lago on Dec 22 in their first meeting; Trump said 'There's no immediate plan' for further military action and that Iran 'is doing very poorly', per AFP. Eisenkot said they agreed to oppose Iran developing chemical or other non-conventional weapons, warning anyone using one would 'pay a very heavy price'; AFP notes Iran denies pursuing chemical weapons. Eisenkot said 'Hamas will be dismantled' and put the earliest realistic timeframe at 18 months, per Middle East Eye.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Arab News (AFP)",
+    "url": "https://www.arabnews.com/world/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks-3017469",
+    "published": "2026-12-23"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/no-situation-where-hamas-will-remain-gaza-eisenkot-tells-trump",
+    "published": "2026-12-23"
+   }
+  ],
+  "cid": 107,
+  "check": "FIX",
+  "checkNote": "Arab News (AFP) matches Trump/chemical-weapons quotes; Hamas 'dismantled' and 18-month estimate come from MEE, not 'told reporters'."
+ },
+ {
+  "date": "2026-12-22",
+  "day": 298,
+  "type": "energy",
+  "city": "Basra / Al Faw",
+  "country": "Iraq",
+  "lat": 29.95,
+  "lng": 48.55,
+  "attacker": "Unknown (unidentified projectiles)",
+  "weapon": "Unidentified projectiles",
+  "target": "Panama-flagged tanker at Basra (Reuters); tanker 60km SE of Al Faw (UKMTO); tanker at Jazan terminal (UKMTO, Dec 20)",
+  "structuralDmg": "Not detailed",
+  "humanCasualties": "Not reported",
+  "claimedBy": [
+   "Reuters",
+   "UKMTO"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The National"
+  ],
+  "missingSides": [
+   "Attacker (no claim found)"
+  ],
+  "fog": true,
+  "summary": "The National reports Brent rose 3.33% to $93.63 a barrel on Dec 22 as shipping attacks resumed. Reuters reports a Panama-flagged tanker hit by an unidentified projectile at Iraq's Basra port that day, and UKMTO reports a tanker struck by two projectiles about 60km southeast of Al Faw on Dec 21; The National says it is unclear whether these are the same incident. UKMTO also reported a projectile hit a tanker at Saudi Arabia's Jazan oil terminal on Dec 20.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/",
+    "published": "2026-12-22"
+   }
+  ],
+  "cid": 108,
+  "check": "PASS",
+  "checkNote": "The National Dec 22: Brent +3.33% to $93.63; Reuters Basra tanker Dec 22; UKMTO Al Faw Dec 21, unclear if same; UKMTO Jazan Dec 20; no claim."
+ },
+ {
+  "date": "2026-12-22",
+  "day": 298,
+  "type": "global",
+  "city": "Bani al-Harith, Sanaa",
+  "country": "Yemen",
+  "lat": 15.45,
+  "lng": 44.2,
+  "attacker": "Saudi-led coalition, per Houthi media",
+  "weapon": "Air strikes",
+  "target": "Tent camps of the Ahfad Bilal (Afro-Yemeni) community, per Houthi media",
+  "structuralDmg": "N/A",
+  "humanCasualties": "At least 17 killed, 30 wounded, most of them children, per Al Masirah (Houthi-owned TV), as of Dec 22",
+  "claimedBy": [
+   "Al Masirah (Houthi-owned TV)",
+   "SABA (Houthi-controlled)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "TASS"
+  ],
+  "missingSides": [
+   "Saudi-led coalition"
+  ],
+  "fog": true,
+  "summary": "Houthi-owned Al Masirah says Saudi-led coalition strikes on tent camps housing the Ahfad Bilal community in Sanaa's Bani al-Harith district on Dec 22 killed at least 17 people and wounded 30, most of them children. TASS carried the report and found no coalition comment.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "TASS",
+    "url": "https://tass.com/world/2239611",
+    "published": "2026-12-22"
+   }
+  ],
+  "cid": 109,
+  "check": "PASS",
+  "checkNote": "TASS: Al Masirah 17 killed 30 wounded, mostly children, Ahfad Bilal tent camps in Bani al-Harith; SABA; no coalition comment."
+ },
+ {
+  "date": "2026-12-23",
+  "day": 299,
+  "type": "energy",
+  "city": "Arabian Gulf; waters south of Basra",
+  "country": "International waters",
+  "lat": 27.0,
+  "lng": 51.5,
+  "attacker": "Iran, per Qatar's Foreign Ministry (Al Shamal); unidentified drones (Basra)",
+  "weapon": "Not stated (Al Shamal); drones (Basra)",
+  "target": "LNG tanker Al Shamal (Nakilat); two oil tankers south of Basra",
+  "structuralDmg": "One Basra tanker sustained some damage per Iraq's security information service; Al Shamal damage not reported",
+  "humanCasualties": "None reported",
+  "claimedBy": [
+   "Qatar Foreign Ministry",
+   "Iraq's state security information service (via Reuters)"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Middle East Eye"
+  ],
+  "missingSides": [
+   "Iran (no statement found)"
+  ],
+  "fog": true,
+  "summary": "Qatar's Foreign Ministry condemns 'in the strongest terms' what it calls Iran's targeting of the Nakilat-owned LNG tanker Al Shamal in the Gulf on Dec 23, calling it a 'hostile act' and reserving the right to protect its security. Separately, Iraq's state security information service says drones struck two oil tankers south of Basra port, damaging one with no casualties. No Iranian statement on either was found.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-tanker",
+    "published": "2026-12-23"
+   },
+   {
+    "outlet": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-attacked-iraqs-basra-port",
+    "published": "2026-12-23"
+   }
+  ],
+  "misc": "Al Shamal position not given; map point is a Gulf placeholder.",
+  "cid": 110,
+  "check": "PASS",
+  "checkNote": "MEE: Qatar MFA on Al Shamal ('strongest terms', 'hostile act', right to protect); Iraqi security service via Reuters, two tankers south of Basra, one damaged, no casualties."
+ },
+ {
+  "date": "2026-12-24",
+  "day": 300,
+  "type": "naval",
+  "city": "Off Sohar and Shinas; Strait of Hormuz",
+  "country": "Oman",
+  "lat": 24.85,
+  "lng": 56.7,
+  "attacker": "Unknown (UKMTO: unknown projectile); IRGC Navy (USV claim)",
+  "weapon": "Unknown projectile; IRGC weapon not stated",
+  "target": "Tanker at anchor 22nm north of Sohar; second tanker off Shinas; US GARC unmanned surface vessel (IRGC claim)",
+  "structuralDmg": "Not detailed",
+  "humanCasualties": "Multiple casualties on the Sohar tanker per UKMTO; Shinas crew safe, as of Dec 24",
+  "claimedBy": [
+   "UKMTO",
+   "IRGC Navy"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The New Arab"
+  ],
+  "missingSides": [
+   "US military",
+   "Vessel owners/flag states"
+  ],
+  "fog": true,
+  "summary": "UKMTO says a tanker at anchor about 22nm north of Sohar, Oman, was struck by an unknown projectile on Dec 24 with multiple casualties reported, and a second tanker was struck off Shinas with all crew safe. The IRGC Navy says it destroyed a US GARC autonomous surface vessel in the Strait of Hormuz, the fourth US vessel it says it has destroyed or seized. The New Arab also reports at least three tankers attacked near Basra, without further detail.",
+  "tier": "major",
+  "sources": [
+   {
+    "outlet": "The New Arab",
+    "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza",
+    "published": "2026-12-24"
+   }
+  ],
+  "misc": "Covers only what was published by mid-morning Dec 24 UTC. Anadolu report on the Sohar attack refused automated access.",
+  "cid": 111,
+  "check": "PASS",
+  "checkNote": "New Arab Dec 24: UKMTO Sohar 22nm multiple casualties, Shinas crew safe; IRGC Navy GARC USV, fourth US unmanned vessel; three tankers near Basra."
+ },
+ {
+  "date": "2026-12-24",
+  "day": 300,
+  "type": "global",
+  "city": "Riyadh region and Eastern Province",
+  "country": "Saudi Arabia",
+  "lat": 25.0,
+  "lng": 48.5,
+  "attacker": "Houthis (as claimed by Houthis and by the coalition)",
+  "weapon": "Ballistic missile, drones",
+  "target": "Eastern Saudi Arabia and Riyadh region; Shedgum gas plant (Houthi claim)",
+  "structuralDmg": "None reported by coalition; no immediate Saudi comment on the Houthi Shedgum claim, per The New Arab",
+  "humanCasualties": "No injuries from interception debris per coalition",
+  "claimedBy": [
+   "Saudi-led coalition spokesman Turki al-Malki",
+   "Houthis"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "Al Arabiya",
+   "The New Arab"
+  ],
+  "missingSides": [],
+  "fog": true,
+  "summary": "Coalition spokesman Turki al-Malki says Saudi air defences intercepted a ballistic missile aimed at eastern Saudi Arabia and four drones aimed at the Riyadh region late Dec 23 and early Dec 24, with debris causing no injuries. The Houthis say they attacked the Shedgum gas plant in the Eastern Province; there was no immediate Saudi comment on that claim, per The New Arab.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "Al Arabiya",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/24/saudi-air-defenses-intercept-houthi-ballistic-missile-four-drones",
+    "published": "2026-12-24"
+   },
+   {
+    "outlet": "The New Arab",
+    "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza",
+    "published": "2026-12-24"
+   }
+  ],
+  "cid": 112,
+  "check": "FIX",
+  "checkNote": "Al Arabiya: al-Malki statements match (missile at east, four drones at Riyadh region, late Dec 23-early Dec 24, debris no injuries); New Arab: Houthi Shedgum claim, no immediate Saudi comment. 'Houthi claims unconfirmed' is the map's own voice."
+ },
+ {
+  "date": "2026-12-24",
+  "day": 300,
+  "type": "political",
+  "city": "Beirut",
+  "country": "Lebanon",
+  "lat": 33.8938,
+  "lng": 35.5018,
+  "attacker": "N/A - statement",
+  "weapon": "N/A",
+  "target": "N/A",
+  "structuralDmg": "N/A",
+  "humanCasualties": "N/A",
+  "claimedBy": [
+   "Hezbollah statement"
+  ],
+  "deniedBy": [],
+  "carriedBy": [
+   "The New Arab"
+  ],
+  "missingSides": [],
+  "fog": false,
+  "summary": "Hezbollah says it is suspending all popular mobilisations on Dec 24 and 25 out of consideration for citizens observing the holiday, and that the mobilisation will resume afterwards, The New Arab reports. The New Arab says the protests began Dec 1 against the government's push to disarm the group.",
+  "tier": "standard",
+  "sources": [
+   {
+    "outlet": "The New Arab",
+    "url": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza",
+    "published": "2026-12-24"
+   }
+  ],
+  "misc": "Gaza item from the same New Arab live blog (Nasser Hospital officials: overnight strike killed husband and wife; IDF says it struck a Hamas militant; MoH: at least 60 killed since Eisenkot took office, at least 1,820 since Oct 2025 ceasefire) should be filed as a separate isr event.",
+  "cid": 113,
+  "check": "FIX",
+  "checkNote": "New Arab confirms both items (Hezbollah pause Dec 24-25, protests began Dec 1; Nasser Hospital couple killed, IDF says struck Hamas militant, MoH 60 and 1,820). Two places and parties in one Beirut-pinned event; keep Lebanon item here, file the Gaza strike as its own event."
+ }
+]
