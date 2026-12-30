@@ -1,0 +1,298 @@
+[
+ {
+  "cid": 57,
+  "verdict": "PASS",
+  "note": "National: Abu Qasra says 4 killed; ministry 'accidental error'; two Houthi officials to AFP claim missile attack; Al Malki joint committee.",
+  "fix": {}
+ },
+ {
+  "cid": 58,
+  "verdict": "FIX",
+  "note": "Dawn and JPost match (3 attacks, NewsNation 'certainly make sense', 7 conditions); Reuters not among sources.",
+  "fix": {
+   "carriedBy": [
+    "Dawn",
+    "Jerusalem Post"
+   ]
+  }
+ },
+ {
+  "cid": 59,
+  "verdict": "PASS",
+  "note": "National/TASS/IranIntl confirm CENTCOM rescue, Saronic Corsair, WaPo/CBS SAM assessment, Mehr, Zolfaghari via Tasnim, Trump quote, CENTCOM denial.",
+  "fix": {}
+ },
+ {
+  "cid": 61,
+  "verdict": "PASS",
+  "note": "AJ (Araghchi, NPT) and JPost (Guterres quote verbatim 'It has shown an interest in keeping as much instability as possible') match.",
+  "fix": {}
+ },
+ {
+  "cid": 63,
+  "verdict": "FIX",
+  "note": "MEE matches; Netanyahu's quoted X reply should be in claimedBy.",
+  "fix": {
+   "claimedBy": [
+    "Gadi Eisenkot (on X: 'I did it')",
+    "Benjamin Netanyahu (on X: 'We don't resign, we fight')"
+   ]
+  }
+ },
+ {
+  "cid": 64,
+  "verdict": "PASS",
+  "note": "National: IDF says Nafez Sabih killed; Netanyahu/Katz quote; Naim on X; Wafa 6 killed ~10 wounded Al Sahaba; ministry 1,735 since ceasefire.",
+  "fix": {}
+ },
+ {
+  "cid": 65,
+  "verdict": "PASS",
+  "note": "AJ: Reuters reporter saw drone hit Faisaliah Tower; civil defence minor damage; al-Maliki no casualties; Saree and GCC quotes match.",
+  "fix": {}
+ },
+ {
+  "cid": 66,
+  "verdict": "FIX",
+  "note": "Facts match, but National paraphrases 'flagrant violation' and 'all necessary measures' without quote marks; its quoted words are 'serious escalation'.",
+  "fix": {
+   "summary": "UKMTO said an LNG tanker transiting the Strait of Hormuz near Oman was hit by an 'unknown projectile' and caught fire, MEE reports. Qatar's Foreign Ministry on 8 December accused Iran of attacking the Nakilat carrier Umm Slal, saying 'this attack represents a serious escalation', calling it a flagrant violation of international law and saying Qatar reserves the right to take necessary measures, The National reports. No Iranian response was reported."
+  }
+ },
+ {
+  "cid": 69,
+  "verdict": "FIX",
+  "note": "JPost has all three quotes incl. 'war can erupt at any moment'; JPost says interview 'on Monday' (7 Dec), released 8 Dec; Iran International not among sources.",
+  "fix": {
+   "summary": "Iranian FM Araghchi told Tucker Carlson 'there is no fatwa like that anymore', referring to the late Supreme Leader Ali Khamenei's decree against nuclear weapons, and said 'there is a way, a diplomatic way' if Trump is serious about preventing an Iranian bomb, the Jerusalem Post reports. He also said 'war can erupt at any moment for any reason', per the Jerusalem Post.",
+   "carriedBy": [
+    "Jerusalem Post"
+   ],
+   "misc": "Jerusalem Post (8 Dec) says Araghchi spoke to Carlson 'on Monday' (7 Dec); its image caption says the interview was released 8 Dec. Pin at Tehran is a placeholder."
+  }
+ },
+ {
+  "cid": 70,
+  "verdict": "FIX",
+  "note": "Kingdom Tower hit seen by AFP (MEE 22:44 GMT Dec 8) is the same strike as cid 72 (1:27am Dec 9 Saudi time = 22:27 GMT Dec 8); keep only Khamis Mushait, Riyadh-region intercept and Sanaa; poultry-farm deaths are a general Houthi account, not the health ministry.",
+  "fix": {
+   "city": "Khamis Mushait; Riyadh region; Sanaa",
+   "lat": 18.3,
+   "lng": 42.73,
+   "attacker": "Houthis (Khamis Mushait drone attack and missile toward Riyadh, per Saudi Energy Ministry and coalition); Saudi-led coalition (Sanaa, per Houthi health ministry)",
+   "weapon": "Drone; ballistic missile (intercepted, per coalition); air strikes",
+   "target": "Gas station in Khamis Mushait; Riyadh region; Al-Hafa power substation in Sanaa",
+   "structuralDmg": "Fire at Khamis Mushait gas station brought under control, some operations suspended as a precaution (Saudi Energy Ministry)",
+   "humanCasualties": "4 workers injured at Khamis Mushait (Saudi Energy Ministry via SPA); 25 civilians injured at Sanaa substation (Houthi health ministry via SABA); 2 killed and 15 wounded at a poultry farm (Houthi account via TASS), as of 2026-12-08",
+   "claimedBy": [
+    "Saudi Energy Ministry (via SPA)",
+    "Saudi-led coalition / spokesman Turki Al Malki",
+    "Houthi health ministry via SABA"
+   ],
+   "carriedBy": [
+    "The National",
+    "TASS"
+   ],
+   "missingSides": [
+    "Saudi-led coalition account of Sanaa strikes",
+    "Houthi claim for Khamis Mushait attack"
+   ],
+   "summary": "Saudi Arabia's Energy Ministry said a Houthi drone attack on a gas station in Khamis Mushait on Dec 8 injured four workers and caused a fire, and the coalition said it intercepted a ballistic missile launched toward the Riyadh region, The National reports. The Houthi health ministry said a Saudi air strike on the Al-Hafa power substation in Sanaa injured 25 civilians, and the Houthis said two poultry farm workers were killed in another attack, TASS reports.",
+   "sources": [
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/four-workers-injured-as-houthi-drone-attack-causes-fire-at-saudi-gas-station/",
+     "published": "2026-12-08"
+    },
+    {
+     "outlet": "TASS",
+     "url": "https://tass.com/world/2231511",
+     "published": "2026-12-08"
+    }
+   ],
+   "misc": "The AFP-witnessed Kingdom Tower hit (MEE, 22:44 GMT Dec 8) is the same strike as cid 72 (1:27am Dec 9 Saudi time = 22:27 GMT Dec 8) and is left to that event. Pin at Khamis Mushait, approximate."
+  }
+ },
+ {
+  "cid": 72,
+  "verdict": "FIX",
+  "note": "National: 1:27am time comes from Saudi Civil Defence, not the Houthis; coalition (Al Malki) says 'one of the towers sustained material damage'; add MEE AFP witness (same strike, 22:27 GMT Dec 8).",
+  "fix": {
+   "summary": "The Houthis say they struck the Kingdom Centre Tower in Riyadh on Dec 9 as one of five operations, also naming Jeddah port and power and gas plants in Jazan, Khamis Mushait and Farasan; The National says these claims could not be independently verified. Saudi Civil Defence says the strike came at 1:27am Saudi time, injured 13 people and caused material damage. The coalition says Saudi air defences intercepted two ballistic and two cruise missiles fired at Riyadh and that one of the towers sustained material damage. An AFP journalist saw a projectile hit the tower, Middle East Eye reports.",
+   "claimedBy": [
+    "Houthi military spokesman Yahya Saree",
+    "Saudi Civil Defence",
+    "Saudi-led coalition spokesman Turki Al Malki",
+    "AFP journalist (witness, via MEE)"
+   ],
+   "carriedBy": [
+    "The National",
+    "Middle East Eye"
+   ],
+   "sources": [
+    {
+     "outlet": "The National",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/latest-saudi-arabia-photos-kingdom-tower-riyadh-houthi-strike/",
+     "published": "2026-12-09"
+    },
+    {
+     "outlet": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/smoke-seen-rising-above-olaya-district-central-riyadh",
+     "published": "2026-12-08"
+    }
+   ],
+   "misc": "1:27am Dec 9 Saudi time = 22:27 GMT Dec 8, so MEE's 22:44 GMT Dec 8 report is this strike (moved here from cid 70)."
+  }
+ },
+ {
+  "cid": 75,
+  "verdict": "FIX",
+  "note": "MEE matches (58-50, Eisenkot quotes), but Netanyahu's line was said to Eisenkot about the coalition partners, not 'told the coalition'.",
+  "fix": {
+   "summary": "Middle East Eye reports that the Knesset approved Gadi Eisenkot's coalition government 58-50 on Dec 10, ending Benjamin Netanyahu's premiership. Eisenkot said 'we will prevent the Iranian regime from acquiring nuclear capability' and pledged to 'fight terror on all fronts', including Hamas in Gaza. Netanyahu, per MEE, said of the coalition's partners: 'You will not survive a week without them.'"
+  }
+ },
+ {
+  "cid": 76,
+  "verdict": "PASS",
+  "note": "AJ: Thursday vote 213-208, four Republicans named, no deadline/no funding cut, White House quote, June measure.",
+  "fix": {}
+ },
+ {
+  "cid": 77,
+  "verdict": "FIX",
+  "note": "Hazem Qassem's quoted line was 'real responsibility'; 'significant escalation' was Hamas's Saturday (Dec 12) statement; Muwasi couple killed overnight into Saturday per Wafa.",
+  "fix": {
+   "summary": "Local and medical sources cited by The National say Israeli strikes killed at least 10 Palestinians in Gaza on Dec 11, Eisenkot's first full day as PM, including a couple in Zeitoun; Wafa says a pregnant woman and her husband were killed overnight in Muwasi and doctors delivered their baby by emergency surgery. The IDF says it killed Mousa Khaled Omar Mousa, whom it calls a PIJ deputy sector commander; Palestinian health officials describe him as a national basketball player. Hamas called the attacks a 'significant escalation' on Dec 12.",
+   "claimedBy": [
+    "Palestinian medical sources and Wafa (via The National)",
+    "IDF",
+    "Hamas (spokesman Hazem Qassem; statement on Dec 12)"
+   ]
+  }
+ },
+ {
+  "cid": 78,
+  "verdict": "PASS",
+  "note": "MEE UKMTO 15nm NE of Khasab, crew safe; Dawn IRGC sea mine Friday night, 2m barrels, engine room, crew abandoned; MEE CENTCOM 170 vessels as of Dec 11.",
+  "fix": {}
+ },
+ {
+  "cid": 79,
+  "verdict": "PASS",
+  "note": "MEE: Saba 55 killed 27 injured, Saada detention facility, Friday Dec 11; no Saudi comment; govt '854 strikes over the past few hours'.",
+  "fix": {}
+ },
+ {
+  "cid": 82,
+  "verdict": "PASS",
+  "note": "MEE: IRGC five tankers; CENTCOM quote verbatim and routes cleared earlier this year.",
+  "fix": {}
+ },
+ {
+  "cid": 83,
+  "verdict": "PASS",
+  "note": "JPost/AJ: IRGC claims centre destroyed with missiles and drones; Hengam; Kuwait army and MFA quotes; US no comment; Trump Dec 13 quote.",
+  "fix": {}
+ },
+ {
+  "cid": 84,
+  "verdict": "FIX",
+  "note": "AJ: Reuters figure is a snapshot at time of writing, not 'after the deadline'; rest matches.",
+  "fix": {
+   "summary": "Iraq's PM Ali al-Zaidi, via his military spokesperson, ordered three PMF brigades linked to Kataib Hezbollah and their operations command to disband, giving fighters 72 hours to report to camps and hand over weapons. Kataib Hezbollah spokesman Jaafar al-Hussaini says the decision contradicts agreements within the ruling Shia coalition and urged restraint. Military and security personnel told Reuters at least 2,000 Kataib Hezbollah fighters still hold positions at four locations in the area."
+  }
+ },
+ {
+  "cid": 86,
+  "verdict": "PASS",
+  "note": "AJ: Alpha 12, 4 Nepalese killed 15 wounded (UN first 2 and 12), IDF reserve shell 'veered off', Zamir inquiry, Haaretz source, Syria MFA, SANA ambulances.",
+  "fix": {}
+ },
+ {
+  "cid": 87,
+  "verdict": "PASS",
+  "note": "MEE: IRGC Navy via IRIB four tankers as described; UKMTO time-late Basra report, crew unconfirmed. Basra item may overlap cid 90's Basra drone hits.",
+  "fix": {}
+ },
+ {
+  "cid": 90,
+  "verdict": "PASS",
+  "note": "National headline attributes to Iran, incidents unattributed; MEE UKMTO Djibouti 33nm, sank, multiple deaths. Basra items may overlap cid 87.",
+  "fix": {}
+ },
+ {
+  "cid": 91,
+  "verdict": "PASS",
+  "note": "National: KH withdrawal Dec 17, 9th Armoured Division, Miri quote, Al Aboudi, Al Hussaini 'impulsive', denies smuggling, no casualties.",
+  "fix": {}
+ },
+ {
+  "cid": 93,
+  "verdict": "PASS",
+  "note": "MEE: French draft adopted Friday Dec 18, mandate ends 31 Dec, demining support, replacement decision to end-March 2027; AJ: Salam and Hezbollah match; no vote count.",
+  "fix": {}
+ },
+ {
+  "cid": 95,
+  "verdict": "PASS",
+  "note": "National: NYT Friday report, >$6bn, $2.8bn 40,000 bombs + 20,000 warheads, $3.2bn Boeing, Shaheen 'premature', Meeks, hold since September, no State comment.",
+  "fix": {}
+ },
+ {
+  "cid": 98,
+  "verdict": "PASS",
+  "note": "MEE: ToI four months/reoccupy Gaza City; leaked recording quotes; at least 1,788 killed since Oct 2025 ceasefire per MEE.",
+  "fix": {}
+ },
+ {
+  "cid": 99,
+  "verdict": "PASS",
+  "note": "National: Dec 20 rally, 200,000 estimate, Qassem demands and quote, Cola gunfire 2 then 1 killed, 11+ wounded, army arrest, Salam quote.",
+  "fix": {}
+ },
+ {
+  "cid": 100,
+  "verdict": "PASS",
+  "note": "JPost: Fars 2 killed Safadasht, state media name Farahani, Tasnim assassination/security dimension, no official confirmation, Mizan probe.",
+  "fix": {}
+ },
+ {
+  "cid": 103,
+  "verdict": "PASS",
+  "note": "National/AJ/MEE: SMA 4 killed, consul 3 Iranians, Axios 3 IRGC + militia commander, KH blames US/Israel, CENTCOM/Pentagon declined, PM and MFA quotes, Mokhber Dec 22.",
+  "fix": {}
+ },
+ {
+  "cid": 106,
+  "verdict": "PASS",
+  "note": "AJ: IRGC Patriot site claim, Jask, Kuwait military and MFA quotes, fourth attack since mid-Nov, no US statement; MEE Yemen condemnation.",
+  "fix": {}
+ },
+ {
+  "cid": 107,
+  "verdict": "FIX",
+  "note": "Arab News (AFP) matches Trump/chemical-weapons quotes; Hamas 'dismantled' and 18-month estimate come from MEE, not 'told reporters'.",
+  "fix": {
+   "summary": "Trump and Israeli PM Eisenkot met at Mar-a-Lago on Dec 22 in their first meeting; Trump said 'There's no immediate plan' for further military action and that Iran 'is doing very poorly', per AFP. Eisenkot said they agreed to oppose Iran developing chemical or other non-conventional weapons, warning anyone using one would 'pay a very heavy price'; AFP notes Iran denies pursuing chemical weapons. Eisenkot said 'Hamas will be dismantled' and put the earliest realistic timeframe at 18 months, per Middle East Eye."
+  }
+ },
+ {
+  "cid": 109,
+  "verdict": "PASS",
+  "note": "TASS: Al Masirah 17 killed 30 wounded, mostly children, Ahfad Bilal tent camps in Bani al-Harith; SABA; no coalition comment.",
+  "fix": {}
+ },
+ {
+  "cid": 110,
+  "verdict": "PASS",
+  "note": "MEE: Qatar MFA on Al Shamal ('strongest terms', 'hostile act', right to protect); Iraqi security service via Reuters, two tankers south of Basra, one damaged, no casualties.",
+  "fix": {}
+ },
+ {
+  "cid": 111,
+  "verdict": "PASS",
+  "note": "New Arab Dec 24: UKMTO Sohar 22nm multiple casualties, Shinas crew safe; IRGC Navy GARC USV, fourth US unmanned vessel; three tankers near Basra.",
+  "fix": {}
+ }
+]
