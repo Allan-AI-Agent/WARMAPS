@@ -49,8 +49,8 @@ Code and data edits happen against files pulled fresh from the repo, never from 
    about a minute.
 
 **The PAT flow is retired.** No personal access token is pasted into chats. The old method
-(fine-grained PAT plus the REST blob-SHA PUT) remains a last-resort fallback only, if the
-GitHub link is ever broken and cannot be fixed.
+(fine-grained PAT plus the REST blob-SHA PUT) is gone: Allan removed his fine-grained token on
+2026-12-28. If the GitHub link breaks, stop and tell Allan; do not ask for a new token.
 
 ## STEP 5 — Close out
 Rewrite STATE.md with the new numbers and push it in the same session.

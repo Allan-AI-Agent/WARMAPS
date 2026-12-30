@@ -1,0 +1,193 @@
+[
+  {
+    "date": "2026-11-08",
+    "type": "global",
+    "city": "Riyadh (financial district)",
+    "country": "Saudi Arabia",
+    "lat": 24.77,
+    "lng": 46.66,
+    "attacker": "Houthis (Ansarullah), as claimed by spokesman Yahya Saree; Saudi Ministry of Energy attributed the damage to falling shrapnel",
+    "weapon": "Not specified in sources",
+    "target": "Aramco building in Riyadh's financial district",
+    "structuralDmg": "Building damaged (per Al-Monitor summary of Houthi claims and Saudi statement). Extent not stated.",
+    "humanCasualties": "None reported, per Saudi Ministry of Energy as summarised in search results.",
+    "launchOrigin": "Not stated",
+    "misc": "The Houthis tied the Riyadh strikes to Saudi airstrikes in Taiz and Sanaa. Saudi Ministry of Energy said the damage came from falling shrapnel. One search summary also refers to a second strike on the same tower (dated Nov 19) and the dates conflict across sources. All facts OBSERVED from search results only; article pages could not be opened. Coordinates approximate. Source: https://al-monitor.com/originals/2026/11/yemens-houthis-say-they-attacked-saudi-oil-refinery-and-riyadh-financial-district ; https://www.longwarjournal.org/?p=128285",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "Houthis (Ansarullah)",
+    "responses": [
+      {"party": "Houthis (Ansarullah)", "said": "claimed", "note": "Saree claims attacks on Aramco facility in Riyadh, tied to Saudi strikes in Taiz and Sanaa", "date": "2026-11-08", "source": "https://al-monitor.com/originals/2026/11/yemens-houthis-say-they-attacked-saudi-oil-refinery-and-riyadh-financial-district"},
+      {"party": "Saudi Ministry of Energy", "said": "other", "note": "attributed building damage to falling shrapnel; no injuries", "date": "2026-11-08", "source": "https://al-monitor.com/originals/2026/11/yemens-houthis-say-they-attacked-saudi-oil-refinery-and-riyadh-financial-district"}
+    ],
+    "newParty": false,
+    "sources": [
+      "https://al-monitor.com/originals/2026/11/yemens-houthis-say-they-attacked-saudi-oil-refinery-and-riyadh-financial-district",
+      "https://www.longwarjournal.org/?p=128285"
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "type": "naval",
+    "city": "Arabian Gulf, eastbound toward Strait of Hormuz",
+    "country": "Sea area (Arabian Gulf)",
+    "lat": 26.9,
+    "lng": 52.5,
+    "attacker": "Unknown. UKMTO cited an Indian shipping-authority report of an attack on a tanker. Iran has made a separate claim about mines in Hormuz (see responses).",
+    "weapon": "Unidentified projectile (per UKMTO and Maritime Executive summaries)",
+    "target": "Adnoc-linked crude tanker Al Dhannah (IMO 9783734), eastbound",
+    "structuralDmg": "Steering gear compartment hit at the stern (per Maritime Executive and Seatrade citing Vanguard Tech). Vessel reported under tow or heading back to Dubai.",
+    "humanCasualties": "None reported; crew safe and accounted for (UKMTO).",
+    "launchOrigin": "Not stated",
+    "misc": "Attack is reported by UKMTO and maritime security sources, and no party has claimed it in these sources. Iran claimed two vessels struck mines in Hormuz, including a VLCC it says sank. Other reports describe the VLCC as damaged and under tow, so the sinking claim is not corroborated here. Coordinates approximate. All facts OBSERVED from search summaries only. Source: https://www.seatrade-maritime.com/security/tanker-confirmed-struck-in-the-gulf-iran-claims-vlcc-sinking ; https://www.seatrade-maritime.com/security/iran-threatens-wider-tanker-attacks-as-vlcc-struck-in-gulf",
+    "tier": "major",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {"party": "Iran (IRGC / Iranian officials)", "said": "other", "note": "claims two vessels struck mines in Hormuz, including a VLCC it says sank; not corroborated in other reports", "date": null, "source": "https://www.seatrade-maritime.com/security/tanker-confirmed-struck-in-the-gulf-iran-claims-vlcc-sinking"},
+      {"party": "UKMTO", "said": "other", "note": "reported attack on tanker, crew safe, citing Indian authority report", "date": "2026-11-15", "source": "https://www.seatrade-maritime.com/security/tanker-confirmed-struck-in-the-gulf-iran-claims-vlcc-sinking"}
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.seatrade-maritime.com/security/tanker-confirmed-struck-in-the-gulf-iran-claims-vlcc-sinking",
+      "https://www.seatrade-maritime.com/security/iran-threatens-wider-tanker-attacks-as-vlcc-struck-in-gulf"
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "type": "global",
+    "city": "Hodeidah",
+    "country": "Yemen",
+    "lat": 14.8,
+    "lng": 42.95,
+    "attacker": "Saudi-led coalition (states it struck Hodeidah port capabilities; coalition says it targeted operational capabilities again on Nov 25)",
+    "weapon": "Air strikes (aircraft type not stated)",
+    "target": "Hodeidah port (Red Sea), described by coalition as used to smuggle weapons and missiles; Houthi-held port that handles most supply imports to northern Yemen",
+    "structuralDmg": "Not stated in sources beyond coalition statements of targeting port capabilities",
+    "humanCasualties": "Al Jazeera headline reports at least eight killed in air raids on Hodeidah (23 Nov). Houthi-affiliated media report 10 dead and more than 20 injured. Casualty figures are not independently verified in these sources.",
+    "launchOrigin": "Not stated",
+    "misc": "The coalition said it warned civilians to leave the area before the first strike. Houthis threatened Red Sea ports and airlines, and Saudi Arabia reported intercepting Houthi drones. Sources differ on the first strike date (Nov 20 in most, Nov 25 in another). Yemen's Information Minister called the strikes lawful. All facts OBSERVED from search summaries only. Source: https://political.org/2026/11/20/saudi-led-coalition-strikes-yemens-hodeidah-port-as-houthis-warn-airlines-to-avoid-saudi-airspace/ ; https://aljazeera.com/news/2026/11/23/at-least-eight-killed-in-yemen-air-raids-on-houthi-held-hodeidah",
+    "tier": "major",
+    "fog": true,
+    "claimant": "Saudi-led coalition",
+    "responses": [
+      {"party": "Saudi-led coalition", "said": "claimed", "note": "strikes on Hodeidah port operational capabilities; second strike Nov 25 also claimed", "date": "2026-11-20", "source": "https://political.org/2026/11/20/saudi-led-coalition-strikes-yemens-hodeidah-port-as-houthis-warn-airlines-to-avoid-saudi-airspace/"},
+      {"party": "Houthis (Ansarullah)", "said": "other", "note": "threatened Red Sea ports and airlines; drone launches intercepted by Saudi air defence per coalition", "date": "2026-11-25", "source": "https://aljazeera.com/news/2026/11/25/saudi-led-coalition-intercepts-houthi-attacks-after-hodeidah-strike"},
+      {"party": "Yemen government Information Minister", "said": "other", "note": "said strikes lawful, targeted port facilities used to smuggle weapons and ballistic missiles", "date": null, "source": "https://political.org/2026/11/20/saudi-led-coalition-strikes-yemens-hodeidah-port-as-houthis-warn-airlines-to-avoid-saudi-airspace/"}
+    ],
+    "newParty": false,
+    "sources": [
+      "https://political.org/2026/11/20/saudi-led-coalition-strikes-yemens-hodeidah-port-as-houthis-warn-airlines-to-avoid-saudi-airspace/",
+      "https://aljazeera.com/news/2026/11/23/at-least-eight-killed-in-yemen-air-raids-on-houthi-held-hodeidah"
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "type": "global",
+    "city": "Rabigh",
+    "country": "Saudi Arabia",
+    "lat": 22.8,
+    "lng": 39.03,
+    "attacker": "Houthis (Ansarullah), as claimed",
+    "weapon": "Not specified (missile or drone; not stated)",
+    "target": "Rabigh oil refinery, Red Sea coast",
+    "structuralDmg": "None confirmed in sources. Houthis claim a direct hit.",
+    "humanCasualties": "None reported in sources.",
+    "launchOrigin": "Yemen (per Houthi claim context; not stated in sources)",
+    "misc": "Houthis said they struck the Rabigh refinery and achieved a direct hit. Saudi authorities did not comment immediately in the sources found. No independent damage report was found. All facts OBSERVED from search summaries only. Source: https://political.org/2026/11/22/yemens-houthis-say-they-struck-saudi-arabias-rabigh-oil-refinery-on-red-sea-coast/ ; https://www.insurancejournal.com/news/international/2026/11/25/893737.htm",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "Houthis (Ansarullah)",
+    "responses": [
+      {"party": "Houthis (Ansarullah)", "said": "claimed", "note": "claim of direct hit on Rabigh refinery", "date": "2026-11-22", "source": "https://political.org/2026/11/22/yemens-houthis-say-they-struck-saudi-arabias-rabigh-oil-refinery-on-red-sea-coast/"},
+      {"party": "Saudi Arabia (Ministry of Energy / Aramco)", "said": "silent", "note": "no statement on Rabigh found in searches run 2026-12-05", "date": null, "source": "https://www.insurancejournal.com/news/international/2026/11/25/893737.htm"}
+    ],
+    "newParty": false,
+    "sources": [
+      "https://political.org/2026/11/22/yemens-houthis-say-they-struck-saudi-arabias-rabigh-oil-refinery-on-red-sea-coast/",
+      "https://www.insurancejournal.com/news/international/2026/11/25/893737.htm"
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "type": "global",
+    "city": "Ras Tanura",
+    "country": "Saudi Arabia",
+    "lat": 26.64,
+    "lng": 50.16,
+    "attacker": "Houthis (Ansarullah), as claimed by spokesman Yahya Saree",
+    "weapon": "Not specified in sources",
+    "target": "Ras Tanura refinery (Aramco), Eastern Province",
+    "structuralDmg": "Fires reported at the facility (per Houthi spokesman). Satellite imagery (NASA, Planet Labs, studied by Reuters) shows large smoke plumes. Extent not confirmed by Saudi side.",
+    "humanCasualties": "None reported in sources.",
+    "launchOrigin": "Not stated",
+    "misc": "The Houthi claim is dated Nov 25 in one report, while a Reuters satellite caption dates the imagery to Nov 27. A source familiar with the situation reportedly confirmed the attack. No Saudi Energy Ministry statement on Ras Tanura was found. All facts OBSERVED from search summaries only. Source: https://hydrocarbonprocessing.com/news/2026/11/yemens-houthis-say-they-attacked-saudi-arabias-ras-tanura-refinery/ ; https://www.siasat.com/saudi-oil-hub-ras-tanura-targeted-in-houthi-attack-fires-reported-3586632/amp/ ; https://www.insurancejournal.com/news/international/2026/11/25/893737.htm",
+    "tier": "major",
+    "fog": true,
+    "claimant": "Houthis (Ansarullah)",
+    "responses": [
+      {"party": "Houthis (Ansarullah)", "said": "claimed", "note": "spokesman Saree says strike caused fires at Ras Tanura", "date": "2026-11-25", "source": "https://hydrocarbonprocessing.com/news/2026/11/yemens-houthis-say-they-attacked-saudi-arabias-ras-tanura-refinery/"},
+      {"party": "Saudi Arabia (Ministry of Energy / Aramco)", "said": "silent", "note": "no statement on Ras Tanura found in searches run 2026-12-05", "date": null, "source": "https://www.insurancejournal.com/news/international/2026/11/25/893737.htm"}
+    ],
+    "newParty": false,
+    "sources": [
+      "https://hydrocarbonprocessing.com/news/2026/11/yemens-houthis-say-they-attacked-saudi-arabias-ras-tanura-refinery/",
+      "https://www.siasat.com/saudi-oil-hub-ras-tanura-targeted-in-houthi-attack-fires-reported-3586632/amp/",
+      "https://www.insurancejournal.com/news/international/2026/11/25/893737.htm"
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "type": "global",
+    "city": "Jazan",
+    "country": "Saudi Arabia",
+    "lat": 16.89,
+    "lng": 42.56,
+    "attacker": "Not named by Saudi Ministry of Energy. Saudi-led coalition says the Iranian-backed Houthis attacked the refinery.",
+    "weapon": "Aerial projectile (per Saudi Ministry of Energy)",
+    "target": "Jazan (Jizan) Aramco oil refinery",
+    "structuralDmg": "Fire at facility; some operations temporarily suspended (per Saudi Ministry of Energy).",
+    "humanCasualties": "One worker killed (Nepali national, per Saudi Ministry of Energy); several injured.",
+    "launchOrigin": "Yemen (per coalition statement that it destroyed a Houthi ballistic missile launch platform in Hodeidah governorate used to stage the attack)",
+    "misc": "The Saudi Ministry of Energy confirmed the fatality, the fire and the partial shutdown, and did not name an attacker. The coalition said it destroyed the launch platform used. No Houthi claim for Jazan was found in searches. All facts OBSERVED from search summaries only. Source: https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations ; https://www.khaleejtimes.com/world/gulf/saudi-arabia-jazan-aramco-refinery-attack-death-operations-halt ; https://saudigazette.com.sa/article/666574/world/nepali-national-killed-several-wounded-in-houthi-attack-on-jazan-refinery",
+    "tier": "milestone",
+    "fog": false,
+    "claimant": null,
+    "responses": [
+      {"party": "Saudi Ministry of Energy", "said": "acknowledged", "note": "confirmed one worker killed, fire, partial suspension; attacker not named", "date": "2026-11-26", "source": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations"},
+      {"party": "Saudi-led coalition", "said": "other", "note": "says Iranian-backed Houthis attacked the refinery; says it destroyed the Houthi launch platform in Hodeidah", "date": "2026-11-26", "source": "https://www.khaleejtimes.com/world/gulf/saudi-arabia-jazan-aramco-refinery-attack-death-operations-halt"},
+      {"party": "Houthis (Ansarullah)", "said": "silent", "note": "no Houthi claim for Jazan found in searches run 2026-12-05", "date": null, "source": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations"}
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations",
+      "https://www.khaleejtimes.com/world/gulf/saudi-arabia-jazan-aramco-refinery-attack-death-operations-halt",
+      "https://saudigazette.com.sa/article/666574/world/nepali-national-killed-several-wounded-in-houthi-attack-on-jazan-refinery"
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "type": "naval",
+    "city": "Strait of Hormuz (off Dubai, per AP)",
+    "country": "Sea area (Strait of Hormuz / UAE waters)",
+    "lat": 26.5,
+    "lng": 56.3,
+    "attacker": "Unknown. No party named in sources.",
+    "weapon": "Projectile (Reuters) or explosion (AP); not identified",
+    "target": "Tanker transiting the Strait of Hormuz (vessel not named in sources)",
+    "structuralDmg": "Conflicting: Reuters-sourced report says tanker was struck; UKMTO said no damage to the tanker was reported.",
+    "humanCasualties": "UKMTO: all crew safe and accounted for.",
+    "launchOrigin": "Not stated",
+    "misc": "Sources conflict on whether the tanker was hit or the explosion was nearby. The position is given as in the strait by Reuters and as near Dubai by AP. Coordinates approximate. Treat as a reported incident only. All facts OBSERVED from search summaries only. Source: https://boereport.com/2026/11/26/tanker-struck-by-projectile-while-transiting-strait-of-hormuz-ukmto-says/amp/",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {"party": "UKMTO", "said": "other", "note": "reported incident, no tanker damage reported, crew safe", "date": "2026-11-26", "source": "https://boereport.com/2026/11/26/tanker-struck-by-projectile-while-transiting-strait-of-hormuz-ukmto-says/amp/"}
+    ],
+    "newParty": false,
+    "sources": [
+      "https://boereport.com/2026/11/26/tanker-struck-by-projectile-while-transiting-strait-of-hormuz-ukmto-says/amp/"
+    ]
+  }
+]

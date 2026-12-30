@@ -1,0 +1,333 @@
+[
+  {
+    "party": "United States",
+    "outletsTried": [
+      {"url": "https://www.centcom.mil/MEDIA/PRESS-RELEASES/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669680/us-disables-commercial-tanker-attempting-to-violate-blockade-against-iran/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669009/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4553225/centcom-completes-latest-strikes-against-iran/", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.voz.us/en/politics/261203/1001097/trump-rules-out-a-deal-with-the-iranian-regime-and-opts-for-a-naval-blockade-and-sanctions.html", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.whitehouse.gov/", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Trump said his administration is no longer pursuing a deal with Tehran and is relying on the naval blockade and sanctions. 'We're not really looking for an agreement... We don't think we need an agreement any longer,' he said, accusing Iran's government of not meeting its commitments.",
+        "date": "2026-12-03",
+        "source": "https://www.voz.us/en/politics/261203/1001097/trump-rules-out-a-deal-with-the-iranian-regime-and-opts-for-a-naval-blockade-and-sanctions.html",
+        "attribution": "President Donald Trump, remarks at the White House as reported by VOZ (date is the VOZ report date; the article does not give the day of the remark)"
+      },
+      "militaryInvolvement": {
+        "text": "CENTCOM says it destroyed an IRGC sea drone laying mines in the Strait of Hormuz on 3 Dec 2026, the second such action that week after one on 29 Nov, and disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman on 6 Dec for trying to violate the naval blockade of Iran. It says US forces have redirected 166 commercial vessels and disabled seven that refused to comply since July.",
+        "date": "2026-12-06",
+        "source": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669680/us-disables-commercial-tanker-attempting-to-violate-blockade-against-iran/",
+        "attribution": "US Central Command (CENTCOM), its own public releases; the 3 Dec sea-drone action is in the CENTCOM release of 4 Dec (https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669009/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone/)"
+      },
+      "basingAccess": {
+        "text": "No US-attributed base list found. UK-attributed reports say the UK authorised US use of RAF Fairford (England) and Diego Garcia (British Indian Ocean Territory) for defensive strikes on Iranian missile sites in March 2026, and that RAF Akrotiri (Cyprus) is not part of that arrangement. Each base is listed in items below.",
+        "date": "2026-03-21",
+        "source": "https://www.freemalaysiatoday.com/category/highlight/2026/03/21/uk-approves-us-use-of-british-bases-to-strike-iranian-missile-sites-targeting-ships",
+        "attribution": "UK government (Downing Street), as reported by Free Malaysia Today",
+        "items": [
+          {
+            "base": "RAF Fairford",
+            "country": "United Kingdom (England)",
+            "operator": "RAF / UK MoD; US use authorised by the UK",
+            "text": "UK authorised US use of Fairford for defensive strikes on Iranian missile sites (headline and summary; article not opened).",
+            "date": "2026-03-21",
+            "source": "https://www.freemalaysiatoday.com/category/highlight/2026/03/21/uk-approves-us-use-of-british-bases-to-strike-iranian-missile-sites-targeting-ships",
+            "attribution": "UK government (Downing Street), as reported by Free Malaysia Today"
+          },
+          {
+            "base": "Diego Garcia",
+            "country": "British Indian Ocean Territory (UK)",
+            "operator": "described in reports as a joint US-UK base",
+            "text": "UK also authorised US use of Diego Garcia for the same defensive strikes. Coverage summarised by aol.com says Iran fired missiles at the joint US-UK base in March 2026.",
+            "date": "2026-03 (day not found)",
+            "source": "https://www.aol.com/articles/starmer-says-us-strikes-iran-171642653.html",
+            "attribution": "UK government (authorisation, as reported by Free Malaysia Today); Iranian missile fire as reported in the aol.com summary (article not opened)"
+          },
+          {
+            "base": "RAF Akrotiri",
+            "country": "Cyprus (UK sovereign base area)",
+            "operator": "UK MoD",
+            "text": "UK says Akrotiri is not part of its arrangement letting the US use UK bases for collective self-defence in the region. Starmer's office told Cyprus's president the base would not be used by the US.",
+            "date": "2026-03-03",
+            "source": "https://neoskosmos.com/en/2026/03/03/news/cyprus/uk-pm-says-us-will-not-use-british-bases-in-cyprus/",
+            "attribution": "UK Prime Minister's office readout, as reported by Neos Kosmos (search summary; article not opened)"
+          }
+        ]
+      },
+      "diplomacy": {
+        "text": "Treasury marked the first 100 days of 'Operation Economic Outcast', a sanctions campaign run alongside the naval blockade, and said it had sanctioned 282 Iran-linked targets. On 2 Dec 2026 in Brussels, Secretary of State Marco Rubio said he did not, for the time being, consider military action against Iran necessary, while the US retains the right to defend its forces.",
+        "date": "2026-12-02",
+        "source": "https://www.voz.us/en/politics/261203/1001097/trump-rules-out-a-deal-with-the-iranian-regime-and-opts-for-a-naval-blockade-and-sanctions.html",
+        "attribution": "US Treasury statement and Secretary of State Marco Rubio, both as reported by VOZ"
+      },
+      "latestStatement": {
+        "text": "CENTCOM said on 6 Dec that it disabled the Angola-flagged tanker M/T Fogas with precision munitions in the Gulf of Oman after its crew repeatedly disregarded US directions while trying to violate the naval blockade against Iran. It reported no crew injuries.",
+        "date": "2026-12-06",
+        "source": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669680/us-disables-commercial-tanker-attempting-to-violate-blockade-against-iran/",
+        "attribution": "US Central Command (CENTCOM)"
+      }
+    },
+    "notFound": [],
+    "notes": "Firecrawl read the CENTCOM press-release index (latest Dec items seen in its listing: 4 Dec and 6 Dec releases). No White House written statement on the war dated Dec 2026 surfaced in search; whitehouse.gov was not reached directly. state.gov, war.gov and defense.gov were not tried. The CENTCOM 22 Jul 2026 release (centcom.mil article 4553225) failed on WebFetch (host did not resolve in this session); it was not used. Leads not verified: a June 2026 US-Iran memorandum that an Al Jazeera headline (17 Aug 2026, search summary only) says collapsed. Items for Fairford, Diego Garcia and Akrotiri rely on search summaries or headlines; the articles were not opened."
+  },
+  {
+    "party": "Israel",
+    "outletsTried": [
+      {"url": "https://www.pmo.gov.il/en/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.gov.il/he/pages/spoke-joint061226", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.ynetnews.com/topics/Israel_Katz", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.ynetnews.com/topics/Israel_Katz/2", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.ynetnews.com/article/skmk8uelmx", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.pmo.gov.il/en/", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.timesofisrael.com/", "result": "empty", "tool": "websearch"},
+      {"url": "https://www.africanews.com/amp/2026/09/17/netanyahu-iran-weakened-but-desire-to-destroy-israel-has-not-disappeared/", "result": "ok", "tool": "firecrawl"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Defence Minister Israel Katz said Iran is developing chemical weapons as a 'game changer' and that Israel will not allow it. He said Israel and the US have intelligence on Tehran's chemical weapons work and warned against waiting for an Iranian attack.",
+        "date": "2026-11-24",
+        "source": "https://www.ynetnews.com/topics/Israel_Katz",
+        "attribution": "Defence Minister Israel Katz, as reported by ynetnews (headline and summary on the topic page; article https://www.ynetnews.com/article/hkw0wbqyxl not opened)"
+      },
+      "militaryInvolvement": {
+        "text": "Per ynetnews (7 Dec 2026), the IDF remains on alert for renewed fighting with Iran, with readiness held for several months across Military Intelligence, the Air Force and air defence. Senior defence officials see no urgent need to strike Iran at this time, and the IDF Chief of Staff reportedly favours a campaign against Iran only jointly with US forces.",
+        "date": "2026-12-07",
+        "source": "https://www.ynetnews.com/article/skmk8uelmx",
+        "attribution": "IDF and senior defence-establishment officials, as reported by ynetnews; the IDF spokesperson's unit said 'We will not comment' on the Iran question",
+        "items": [
+          {
+            "text": "Overnight IDF strike in Gaza, in a joint operation with the Shin Bet, on Nafez Sbeih, described as head of Hamas's military wing. The statement says the strike was carried out on the instruction of the PM and Defence Minister, and that 'no Hamas leader will be immune'. This concerns Gaza, not Iran.",
+            "date": "2026-12-06",
+            "source": "https://www.gov.il/he/pages/spoke-joint061226",
+            "attribution": "Office of the Prime Minister and Defence Minister Israel Katz, joint statement (Hebrew original; English wording here is a researcher translation)"
+          }
+        ]
+      },
+      "basingAccess": null,
+      "diplomacy": {
+        "text": "Trump has urged Israel to wait until a new government is formed before striking Iran, according to ynetnews. The same report says Katz accused the President's office of asking Eisenkot to delay forming a government; the President's office and Eisenkot denied this.",
+        "date": "2026-12-07",
+        "source": "https://www.ynetnews.com/article/skmk8uelmx",
+        "attribution": "US President Donald Trump, as reported by ynetnews (remark described as 'last week' in the article); Katz's claim as reported, disputed by the President's office"
+      },
+      "latestStatement": {
+        "text": "Acting on the instructions of PM Netanyahu and Defence Minister Katz, the IDF struck Nafez Sbeih, head of Hamas's military wing, in Gaza overnight in a joint operation with the Shin Bet. The statement says that, as committed, no Hamas leader will be immune.",
+        "date": "2026-12-06",
+        "source": "https://www.gov.il/he/pages/spoke-joint061226",
+        "attribution": "Office of the Prime Minister and Defence Minister Israel Katz, joint statement (Hebrew original; researcher translation). Note: this concerns Gaza, not Iran."
+      }
+    },
+    "notFound": ["basingAccess"],
+    "notes": "basingAccess: no foreign base or force presence on Israeli territory was found in the sources read. The pmo.gov.il scrape returned the gov.il Hebrew landing page, whose listing shows PMO items dated 2, 1, 26, 25 and 24 Nov and 6 Dec 2026 (the 6 Dec joint statement is used above); the PMO English site did not load on WebFetch. The Times of Israel search surfaced no Dec 2026 items. The africanews page reproduces an AP story, so it was not used under the brief's rule on AP content; its Netanyahu remarks of 17 Sep 2026 are not used. Leads, unverified: Katz's Aug 2026 statements on remaining in Lebanon (ynetnews topic page). Israel's general election was on 27 Oct 2026 per ynetnews; government formation was still under way on 7 Dec."
+  },
+  {
+    "party": "United Kingdom",
+    "outletsTried": [
+      {"url": "https://www.gov.uk/government/news/joint-statement-on-the-strait-of-hormuz-3-july-2026", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://cyprus-mail.com/2026/09/23/christodoulides-tells-burnham-to-give-republic-of-cyprus-serious-consideration-when-using-bases", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://cyprus-mail.com/2026/09/25/kombos-tells-irans-araghchi-of-hope-for-lasting-regional-de-escalation", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.arabnews.com/node/2637170", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.gov.uk/", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "Starmer and Macron said restoring safe transit through the Strait of Hormuz for ships of all nations is a matter of global concern. Oman agreed to work with the UK and France to keep its territorial waters safe for navigation, and the UK and France stand ready to deploy the wider Multinational Military Mission.",
+        "date": "2026-07-03",
+        "source": "https://www.gov.uk/government/news/joint-statement-on-the-strait-of-hormuz-3-july-2026",
+        "attribution": "UK Prime Minister's Office (No 10): Prime Minister Keir Starmer and President Emmanuel Macron, joint statement"
+      },
+      "militaryInvolvement": {
+        "text": "UK government announced 'additional defensive military support' to Saudi Arabia against Houthi attacks, in the form of an RAF Voyager air-to-air refuelling aircraft. The Financial Times reported it would operate from a UK base in Cyprus; the UK Ministry of Defence declined to give operational detail. This concerns the Yemen conflict, not the Iran war.",
+        "date": "2026-09-22",
+        "source": "https://cyprus-mail.com/2026/09/25/kombos-tells-irans-araghchi-of-hope-for-lasting-regional-de-escalation",
+        "attribution": "UK government statement, as quoted by Cyprus Mail; Financial Times (base reported); UK MoD (declined operational detail, per Cyprus Mail)"
+      },
+      "basingAccess": {
+        "text": "UK bases named in sources: RAF Akrotiri and RAF Dhekelia (Cyprus, UK sovereign base areas), RAF Fairford (England) and Diego Garcia (British Indian Ocean Territory). Akrotiri was hit by a drone on 2 Mar 2026. The UK says Akrotiri is not used for US operations under its arrangement; the UK authorised US use of Fairford and Diego Garcia for defensive strikes. Each base is listed in items below.",
+        "date": "2026-03-21",
+        "source": "https://www.freemalaysiatoday.com/category/highlight/2026/03/21/uk-approves-us-use-of-british-bases-to-strike-iranian-missile-sites-targeting-ships",
+        "attribution": "UK government (Downing Street), as reported by Free Malaysia Today",
+        "items": [
+          {
+            "base": "RAF Akrotiri",
+            "country": "Cyprus (UK sovereign base area)",
+            "operator": "UK MoD",
+            "text": "Hit by a drone on 2 Mar 2026. Cypriot President Christodoulides called it a 'Shahed-type' Iranian drone; the UK Ministry of Defence reportedly said it was not launched from Iran.",
+            "date": "2026-03-02",
+            "source": "https://www.thenationalnews.com/news/2026/12/01/cyprus-president-middle-east-turkey-uk/",
+            "attribution": "Cypriot President Christodoulides, as reported by The National; UK MoD statement that the drone was not launched from Iran, as reported by adaderana.lk (https://www.adaderana.lk/news/119285/drone-that-struck-military-airbase-in-cyprus-was-not-launched-from-iran-uk-says, search summary; not opened)"
+          },
+          {
+            "base": "RAF Akrotiri",
+            "country": "Cyprus (UK sovereign base area)",
+            "operator": "UK MoD",
+            "text": "UK says Akrotiri will not be part of its arrangement letting the US use UK bases for collective self-defence in the region.",
+            "date": "2026-03-03",
+            "source": "https://neoskosmos.com/en/2026/03/03/news/cyprus/uk-pm-says-us-will-not-use-british-bases-in-cyprus/",
+            "attribution": "UK Prime Minister's office readout, as reported by Neos Kosmos (search summary; article not opened)"
+          },
+          {
+            "base": "RAF Akrotiri",
+            "country": "Cyprus (UK sovereign base area)",
+            "operator": "UK MoD",
+            "text": "Financial Times reported that the RAF Voyager support to Saudi Arabia would operate from a UK base in Cyprus, likely Akrotiri. The MoD declined to give operational detail.",
+            "date": "2026-09-22",
+            "source": "https://cyprus-mail.com/2026/09/25/kombos-tells-irans-araghchi-of-hope-for-lasting-regional-de-escalation",
+            "attribution": "Financial Times, as reported by Cyprus Mail; UK MoD (declined comment)"
+          },
+          {
+            "base": "RAF Dhekelia",
+            "country": "Cyprus (UK sovereign base area)",
+            "operator": "UK MoD",
+            "text": "Named with Akrotiri as the two UK sovereign base areas on Cyprus (about 254 sq km), described as staging grounds for British operations in the Middle East. No war-specific activity at Dhekelia found in the sources read.",
+            "date": "2026-12-01",
+            "source": "https://www.thenationalnews.com/news/2026/12/01/cyprus-president-middle-east-turkey-uk/",
+            "attribution": "The National, reporting background (not a UK statement)"
+          },
+          {
+            "base": "RAF Fairford",
+            "country": "United Kingdom (England)",
+            "operator": "RAF / UK MoD; US use authorised by the UK",
+            "text": "UK authorised US use of Fairford for defensive strikes on Iranian missile sites (headline and summary; article not opened).",
+            "date": "2026-03-21",
+            "source": "https://www.freemalaysiatoday.com/category/highlight/2026/03/21/uk-approves-us-use-of-british-bases-to-strike-iranian-missile-sites-targeting-ships",
+            "attribution": "UK government (Downing Street), as reported by Free Malaysia Today"
+          },
+          {
+            "base": "Diego Garcia",
+            "country": "British Indian Ocean Territory (UK)",
+            "operator": "described in reports as a joint US-UK base",
+            "text": "UK authorised US use of Diego Garcia for defensive strikes. Coverage summarised by aol.com says Iran fired missiles at the base in March 2026.",
+            "date": "2026-03 (day not found)",
+            "source": "https://www.aol.com/articles/starmer-says-us-strikes-iran-171642653.html",
+            "attribution": "UK government (authorisation, as reported by Free Malaysia Today); Iranian missile fire as reported in the aol.com summary (article not opened)"
+          }
+        ]
+      },
+      "diplomacy": {
+        "text": "On 22 Sep 2026 at the UN General Assembly, Cypriot President Christodoulides met UK Prime Minister Andy Burnham and asked him to give Cyprus's relations with its neighbours 'serious consideration' when deciding on the use of the British bases. Per the Cypriot government spokesman, Christodoulides also said Cyprus 'is not involved in any military operations'.",
+        "date": "2026-09-23",
+        "source": "https://cyprus-mail.com/2026/09/23/christodoulides-tells-burnham-to-give-republic-of-cyprus-serious-consideration-when-using-bases",
+        "attribution": "Cypriot government spokesman Konstantinos Letymbiotis, reporting the meeting (as published by Cyprus Mail); the UK side is not quoted in this source"
+      },
+      "latestStatement": {
+        "text": "UK government said it would provide 'additional defensive military support' to Saudi Arabia, in the form of an RAF Voyager air-to-air refuelling aircraft, after renewed Houthi attacks. This is the most recent UK government statement found; it concerns Yemen, not the Iran war.",
+        "date": "2026-09-22",
+        "source": "https://cyprus-mail.com/2026/09/25/kombos-tells-irans-araghchi-of-hope-for-lasting-regional-de-escalation",
+        "attribution": "UK government, as quoted by Cyprus Mail"
+      }
+    },
+    "notFound": [],
+    "notes": "No UK government statement on the Iran war dated Oct to Dec 2026 was found; the gov.uk search returned nothing dated Dec 2026. Flag: Cyprus Mail (23 Sep 2026) names Andy Burnham as UK Prime Minister, while the gov.uk statement of 3 Jul 2026 is by Keir Starmer. The change of PM, or a source error, was not verified. UK position seen in search summaries but not opened: Starmer said on 13 Apr 2026 that UK forces would not join a US blockade of Iranian ports (al-monitor and aljazeera headlines). Cyprus Mail background says the UK has insisted the status of the bases is not up for negotiation. The arabnews.com page failed on WebFetch (host did not resolve in this session). Leads, unverified: UK minesweeping and anti-drone deployments in the Middle East (Starmer, Apr 2026, search summaries)."
+  },
+  {
+    "party": "Cyprus",
+    "outletsTried": [
+      {"url": "https://www.thenationalnews.com/news/2026/12/01/cyprus-president-middle-east-turkey-uk/", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.thenationalnews.com/news/2026/12/01/cyprus-president-middle-east-turkey-uk/", "result": "failed", "tool": "webfetch"},
+      {"url": "https://cyprus-mail.com/2026/09/23/christodoulides-tells-burnham-to-give-republic-of-cyprus-serious-consideration-when-using-bases", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://cyprus-mail.com/2026/09/25/kombos-tells-irans-araghchi-of-hope-for-lasting-regional-de-escalation", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.mfa.gov.cy/", "result": "empty", "tool": "websearch"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "President Christodoulides said the region needs 'a new security architecture', with renewed US engagement. He said US withdrawal had left a vacuum, and called for the removal of the British military bases on Cyprus, which he described as a 'colonial remnant'. He named Cyprus, Egypt, Lebanon, Israel, Europe, the UAE and India as possible participants.",
+        "date": "2026-12-01",
+        "source": "https://www.thenationalnews.com/news/2026/12/01/cyprus-president-middle-east-turkey-uk/",
+        "attribution": "President Nikos Christodoulides, remarks to the Council on Foreign Relations in New York, as reported by The National"
+      },
+      "militaryInvolvement": {
+        "text": "Cyprus's government says the Republic 'is not involved in any military operations', and that the security of Cyprus, its population and regional states must be weighed in decisions about the British bases.",
+        "date": "2026-09-23",
+        "source": "https://cyprus-mail.com/2026/09/23/christodoulides-tells-burnham-to-give-republic-of-cyprus-serious-consideration-when-using-bases",
+        "attribution": "Cypriot government spokesman Konstantinos Letymbiotis, relaying President Christodoulides (as published by Cyprus Mail)"
+      },
+      "basingAccess": {
+        "text": "Cyprus hosts the British sovereign base areas of RAF Akrotiri and RAF Dhekelia, operated by the UK, covering about 254 sq km. Christodoulides said Akrotiri was hit by an Iranian-made drone on 2 Mar 2026, that about 10,000 Cypriot citizens live in the base areas, and that Cypriot officials believed the attack came from Iran-backed Hezbollah.",
+        "date": "2026-12-01",
+        "source": "https://www.thenationalnews.com/news/2026/12/01/cyprus-president-middle-east-turkey-uk/",
+        "attribution": "President Christodoulides and Cypriot officials, as reported by The National",
+        "items": [
+          {
+            "base": "RAF Akrotiri",
+            "country": "Cyprus (UK sovereign base area)",
+            "operator": "UK MoD",
+            "text": "Hit by a drone on 2 Mar 2026; the Cypriot President described it as Iranian-made (Shahed-type).",
+            "date": "2026-03-02",
+            "source": "https://cyprus-mail.com/2026/09/25/kombos-tells-irans-araghchi-of-hope-for-lasting-regional-de-escalation",
+            "attribution": "Cypriot President Christodoulides, as reported by Cyprus Mail and The National"
+          },
+          {
+            "base": "RAF Dhekelia",
+            "country": "Cyprus (UK sovereign base area)",
+            "operator": "UK MoD",
+            "text": "Named as one of the two UK-held base areas on Cyprus. No war-specific activity found in the sources read.",
+            "date": "2026-12-01",
+            "source": "https://www.thenationalnews.com/news/2026/12/01/cyprus-president-middle-east-turkey-uk/",
+            "attribution": "The National, background"
+          }
+        ]
+      },
+      "diplomacy": {
+        "text": "Foreign Minister Constantinos Kombos told Iran's Foreign Minister Abbas Araghchi of the 'importance of comprehensive dialogue and effective diplomacy in pursuit of lasting regional de-escalation', and that they had discussed freedom of navigation, when they met on the sidelines of the UN General Assembly in New York.",
+        "date": "2026-09-25",
+        "source": "https://cyprus-mail.com/2026/09/25/kombos-tells-irans-araghchi-of-hope-for-lasting-regional-de-escalation",
+        "attribution": "Foreign Minister Constantinos Kombos, as reported by Cyprus Mail (date is the article date; meeting date not given)"
+      },
+      "latestStatement": {
+        "text": "President Christodoulides called for a new US-backed security architecture in the Middle East and for the removal of the British bases on Cyprus, describing them as a 'colonial remnant'.",
+        "date": "2026-12-01",
+        "source": "https://www.thenationalnews.com/news/2026/12/01/cyprus-president-middle-east-turkey-uk/",
+        "attribution": "President Nikos Christodoulides, as reported by The National"
+      }
+    },
+    "notFound": [],
+    "notes": "The 1 Dec 2026 remarks are the latest Cypriot government statement found. The government site (mfa.gov.cy, presidency.gov.cy) did not surface in search and was not fetched directly. Leads, unverified: a Christodoulides and Erhurman meeting with UN Secretary-General Guterres in New York on 10 Dec (search summary only, no source URL opened); a June 2026 French troop deployment deal for Cyprus (URL slug seen inside the 1 Dec article, not opened); a Cyprus-signed Lebanon de-escalation statement of Apr 2026 (search result only). The Cypriot President's Dec 1 remarks are not a government statement on the Israeli or US action in the war; they cover regional architecture and the bases. WebFetch on thenationalnews.com failed (host did not resolve in this session); Firecrawl read the page."
+  },
+  {
+    "party": "NATO",
+    "outletsTried": [
+      {"url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/opening-remarks-by-nato-secretary-general-at-fmm", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/opening-remarks-by-nato-secretary-general-at-fmm", "result": "failed", "tool": "webfetch"},
+      {"url": "https://www.nato.int/en/news-and-events/articles/news/2026/03/05/nato-is-well-postured-to-defend-allied-populations-against-ballistic-threats", "result": "ok", "tool": "firecrawl"},
+      {"url": "https://breakingdefense.com/2026/07/nato-secretary-general-defends-allied-contributions-in-us-war-against-iran/", "result": "ok", "tool": "firecrawl"}
+    ],
+    "status": {
+      "statedPosition": {
+        "text": "At a North Atlantic Council meeting on 5 Mar 2026 on Iran's 'continued and indiscriminate attacks across the Middle East and beyond', NATO Allies 'strongly condemned Iran's targeting of Türkiye' the day before and expressed full solidarity with Ankara.",
+        "date": "2026-03-05",
+        "source": "https://www.nato.int/en/news-and-events/articles/news/2026/03/05/nato-is-well-postured-to-defend-allied-populations-against-ballistic-threats",
+        "attribution": "NATO North Atlantic Council (NATO Allies), statement chaired by Secretary General Mark Rutte, per NATO News"
+      },
+      "militaryInvolvement": {
+        "text": "NATO says its Supreme Allied Commander Europe helped identify, track and intercept an Iranian ballistic missile, and that SACEUR 'has and will continue to adjust NATO's force posture, whenever needed'. The release describes posture adjustments; it does not describe strikes.",
+        "date": "2026-03-05",
+        "source": "https://www.nato.int/en/news-and-events/articles/news/2026/03/05/nato-is-well-postured-to-defend-allied-populations-against-ballistic-threats",
+        "attribution": "NATO Secretary General Mark Rutte and the North Atlantic Council, per NATO News"
+      },
+      "basingAccess": {
+        "text": "NATO does not host forces, and no NATO-named base was found. At the Ankara summit, Rutte said allies had provided up to 5,000 US aircraft sorties from European bases in the Iran operations and that 'allies are implementing all the bilateral basing arrangements'.",
+        "date": "2026-07-08",
+        "source": "https://breakingdefense.com/2026/07/nato-secretary-general-defends-allied-contributions-in-us-war-against-iran/",
+        "attribution": "NATO Secretary General Mark Rutte, doorstep remarks at the Ankara summit, as reported by Breaking Defense"
+      },
+      "diplomacy": {
+        "text": "At the Ankara summit, Rutte said he expected allies to 'reaffirm that Iran must never acquire nuclear weapons', and described the US strikes on Iran as 'absolutely necessary'. He named Russia as the core long-term threat to the alliance.",
+        "date": "2026-07-08",
+        "source": "https://breakingdefense.com/2026/07/nato-secretary-general-defends-allied-contributions-in-us-war-against-iran/",
+        "attribution": "NATO Secretary General Mark Rutte, as reported by Breaking Defense"
+      },
+      "latestStatement": {
+        "text": "Opening remarks to the foreign ministers' North Atlantic Council session, the first high-level meeting since the Ankara summit. The agenda includes Russia and its 'close relations with China, Iran, and North Korea', and its hostile actions against Allies. The remarks mention the Southern neighbourhood only in passing.",
+        "date": "2026-12-02",
+        "source": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/02/opening-remarks-by-nato-secretary-general-at-fmm",
+        "attribution": "NATO Secretary General Mark Rutte, opening remarks, Brussels"
+      }
+    },
+    "notFound": [],
+    "notes": "No NATO statement specific to the Iran war dated Dec 2026 was found; the 2 Dec remarks name Iran only in a list of Russia's partners. Filled from items read in full: 5 Mar 2026 (nato.int), 2 Dec 2026 (nato.int), 8 Jul 2026 (Breaking Defense, which quotes Rutte). The 8 Jul diplomacy item and the 8 Jul basing item come from Breaking Defense, which quotes NATO's Secretary General. The nato.int transcript pages show a login overlay that did not affect the text. WebFetch on nato.int failed (host did not resolve in this session); Firecrawl read the pages. A search-result headline (JNS) says NATO backs the US-Israel war effort but will not join it; undated and not opened, so not used."
+  }
+]

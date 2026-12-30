@@ -1,0 +1,277 @@
+[
+  {
+    "party": "Hezbollah (Lebanon)",
+    "role": "combat",
+    "firstReportedDate": "2026-03-02",
+    "reportedBy": "Hezbollah Islamic Resistance statement (self-claim); IDF and Israeli Foreign Ministry (accusation); Lebanese cabinet condemned rocket fire",
+    "inExistingRecord": true,
+    "sources": [
+      "https://www.timesofisrael.com/hezbollah-wades-into-israel-iran-conflict-but-calculated-restraint-may-wane/",
+      "https://www.aol.com/articles/israel-strikes-lebanon-hezbollah-rocket-140318563.html"
+    ],
+    "notes": "Rockets and drones into northern Israel on 2 Mar 2026, claimed by Hezbollah as revenge for Khamenei's killing. Israeli FM said more than 200 rockets by 12 Mar (single outlet). Index has 45 Hezbollah-named records, first id 115. Search results only; articles not opened."
+  },
+  {
+    "party": "Islamic Resistance in Iraq and Iran-backed Iraqi factions (Kataib Hezbollah, Kataib Sayyid al-Shuhada, Harakat Hezbollah al-Nujaba)",
+    "role": "combat",
+    "firstReportedDate": "2026-02-28",
+    "reportedBy": "Islamic Resistance in Iraq (self-claim, 16 attacks on 28 Feb); FDD Long War Journal (analysis); CENTCOM (count of attempted attacks Feb-Apr)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://www.longwarjournal.org/archives/2026/03/iraqi-shiite-militias-join-the-war-between-israel-the-united-states-and-iran-with-drone-attacks.php",
+      "https://ctc.westpoint.edu/wp-content/uploads/2026/06/CTC-SENTINEL-062026_cover-article.pdf"
+    ],
+    "notes": "Group claimed over 290 attacks by 13 Mar; CENTCOM counted 600+ attempted attacks Feb-Apr. Many strikes on militias were unclaimed (US and/or Israel likely, per analysis). Kataib Hezbollah paused attacks on the Baghdad embassy 19 Mar; leader rejected disarmament Aug 2026. Index: Kataib (id 65), Nujaba (id 390)."
+  },
+  {
+    "party": "Houthis (Ansar Allah), Yemen",
+    "role": "combat (Yemen war and Saudi confrontation running inside the wider war)",
+    "firstReportedDate": "2026-03-28",
+    "reportedBy": "Houthi media and military spokesman (self-claims); Saudi-led coalition and Yemeni government (accusations)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://dawn.com/news/2034597",
+      "https://al-monitor.com/originals/2026/09/houthis-say-saudi-arabia-launched-over-50-strikes-against-them-24-hours"
+    ],
+    "notes": "Date from index id 125 only, not verified by a source I opened. Search results: Houthis declared a naval blockade on Saudi Arabia in July 2026; early September attack wounded 73 (Houthi-claimed Saudi strikes not confirmed by Riyadh). Latest items mid-November."
+  },
+  {
+    "party": "Saudi Arabia / Saudi-led coalition",
+    "role": "combat (air strikes in Yemen; strikes in Iraq after militia attacks on Saudi Arabia, per search summary)",
+    "firstReportedDate": "2026-03-08",
+    "reportedBy": "Houthis and Houthi media (accusation of strikes); Saudi officials mostly unconfirmed; Axios (MBS asked Trump to strike Houthis, reported as rejected)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://semafor.com/article/08/10/2026/yemen-conflict-risks-reigniting-following-houthi-strikes-in-saudi-arabia",
+      "https://today.lorientlejour.com/article/1546968/houthis-report-over-30-saudi-strikes-on-several-regions-rebel-media.html"
+    ],
+    "notes": "Date from index id 181 (earliest Saudi-named record). Search results show renewed Saudi-Houthi fighting from July 2026. Most Saudi strike counts are Houthi-reported. Index also lists Saudi as target (Aramco sites, Riyadh airport, Jazan refinery)."
+  },
+  {
+    "party": "Yemeni government forces (ROYG) with Saudi air support",
+    "role": "combat (against Houthis)",
+    "firstReportedDate": "2026-03-14",
+    "reportedBy": "Yemeni government and air force statements (self-claims); Houthi media (accusation)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://aljazeera.com/news/2026/9/7/yemen-govt-forces-launch-air-strikes-on-houthi-targets",
+      "https://www.arabnews.com/node/2652234/middle-east"
+    ],
+    "notes": "Date from index (earliest Yemen-government-named record, id 64). Government strikes on Sanaa airport in Sept 2026 were blamed on Saudi Arabia by the Houthis. Both URLs seen in search results only."
+  },
+  {
+    "party": "PJAK (Kurdistan Freedom Party, Iran) and Iranian Kurdish fighters",
+    "role": "combat (clashes with IRGC and government forces in western Iran)",
+    "firstReportedDate": null,
+    "reportedBy": "PJAK armed wing (self-claim, confirmed deaths near Mahabad); IRGC (ambush claims); Hengaw, Rudaw, IranWire (reporting)",
+    "inExistingRecord": false,
+    "sources": [
+      "https://www.longwarjournal.org/archives/2026/10/iran-targets-kurdish-opposition-groups-with-new-round-of-drone-attacks.php",
+      "https://www.foxnews.com/world/six-kurdish-fighters-killed-irgc-ambush-clashes-spread-across-western-iran"
+    ],
+    "notes": "Late June 2026: PJAK said four members killed near Mahabad; early July: IRGC ambush killed six Kurdish fighters; IRGC-PJAK clashes 15 Oct (IranWire) and Nov (Rudaw). Exact day of first report not fixed in search results. Casualty figures mostly from one side. Not named in index."
+  },
+  {
+    "party": "Komala (Iranian Kurdish opposition, Iraqi Kurdistan)",
+    "role": "target of Iranian strikes (no reported combat action inside Iran found)",
+    "firstReportedDate": "2026-07-18",
+    "reportedBy": "Komala Party (accusation against Iran); IRGC (says it targeted anti-Iran separatist bases)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://www.thedefensepost.com/2026/07/18/strike-kill-nine-kurdish/",
+      "https://www.yahoo.com/news/articles/drone-attacks-target-opposition-iranian-155816012.html"
+    ],
+    "notes": "Index id 321 (Komala facility as target). July 2026 drone and rocket strikes killed nine Komala members per the group (exile-group figures)."
+  },
+  {
+    "party": "PDKI / KDPI (Democratic Party of Iranian Kurdistan)",
+    "role": "target of Iranian strikes; PDKI says it will not make Iraqi Kurdistan a rear front",
+    "firstReportedDate": "2026-10-12",
+    "reportedBy": "PDKI (accusation against Iran; non-action pledge); Iranian state media and IRGC (claimed targeting of separatist groups); KRG President Nechirvan Barzani (criticism of opposition groups)",
+    "inExistingRecord": false,
+    "sources": [
+      "https://www.longwarjournal.org/archives/2026/10/iran-targets-kurdish-opposition-groups-with-new-round-of-drone-attacks.php",
+      "https://www.ewn.co.za/2026/10/25/tehran-strikes-iranian-kurdish-base-in-iraq-with-drones-iranian-media"
+    ],
+    "notes": "Drone attack on PDKI reported 12 Oct 2026 per search summary. Iranian strikes on Iraqi Kurdistan since 28 Feb (UK government review cited in one result: almost 700 Iran-linked missile and drone attacks, 28 Feb to mid-April). Not named in index. Khabat appeared in one search summary only; not verified."
+  },
+  {
+    "party": "Jaish al-Adl and JMM coalition (Baluch militants, Sistan-Baluchestan, Iran)",
+    "role": "combat (attacks on IRGC, police and border guards; older Baluch insurgency interacting with the war)",
+    "firstReportedDate": "2026-04-29",
+    "reportedBy": "JMM / Jaish al-Adl (self-claims for most attacks); Iranian security forces (accusation); Iran accuses US, Israel and Saudi Arabia of arming JAA (no evidence published, per search summary)",
+    "inExistingRecord": false,
+    "sources": [
+      "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php",
+      "https://www.longwarjournal.org/archives/2026/11/irans-baluch-insurgency-expands-with-new-faction-merger.php"
+    ],
+    "notes": "Date is the 29 Apr police patrol attack (3 officers killed), the first dated incident in search results. Tallies put about 37-40 attacks Jan-Oct 2026, so involvement predates April. Ansar al-Furqan joined the JMM coalition 11 Nov 2026. Not in index."
+  },
+  {
+    "party": "Russia (government)",
+    "role": "direct support (intelligence sharing with Iran on US forces, per US officials)",
+    "firstReportedDate": "2026-03-06",
+    "reportedBy": "Anonymous US officials as cited by AP and Washington Post; White House and Trump (downplayed); Kremlin (Peskov: Iran has not asked for help, earlier statement)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://www.pbs.org/newshour/world/russia-gave-iran-information-that-can-help-tehran-hit-u-s-military-targets-ap-sources-say",
+      "https://www.themoscowtimes.com/2026/03/06/russia-giving-iran-intel-to-target-us-military-forces-washington-post-a92142/pdf"
+    ],
+    "notes": "Index id 175 (6-11 Mar) intel-sharing record; id 391 attributes a Russian entity per a European government document. Officials say no evidence Russia directs Iranian strikes. No GPS-jamming reporting found. The Moscow Times URL carries an Aug 2026 date while the text is dated 6 Mar; check."
+  },
+  {
+    "party": "Hamas (Gaza)",
+    "role": "other (statements only in the Iran war; Gaza conflict with Israel is a separate older conflict running alongside)",
+    "firstReportedDate": "2026-02-28",
+    "reportedBy": "Hamas statements (self-statements); Israeli FM Gideon Sa'ar (criticism of Hamas silence, per Times of Israel summary)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://www.timesofisrael.com/liveblog_entry/hamas-urges-iran-to-stop-targeting-neighboring-countries/",
+      "https://www.dawn.com/news/1976503"
+    ],
+    "notes": "Hamas condemned the US-Israeli strikes on Iran on 28 Feb; first public appeal to Iran to stop attacks on neighbours on 14 Mar 2026, while affirming Iran's right to retaliate. Index: Hamas as target (northern Gaza brigade commander, id 499); Gaza war events in index (ids 167, 412, 508)."
+  },
+  {
+    "party": "Pakistan (mediator)",
+    "role": "mediation (US-Iran Islamabad MoU, June 2026)",
+    "firstReportedDate": "2026-04-01",
+    "reportedBy": "Qatar MOFA (welcomed MoU and praised Pakistan's mediation); Pakistani officials; US and Iran (signatories)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://mofa.gov.qa/en/latest-articles/statements/qatar-welcomes-signing-by-us-and-iran-of-mou-on-addressing-outstanding-issues",
+      "https://www.dawn.com/news/amp/2008892"
+    ],
+    "notes": "Index earliest Pakistan record id 136 (1 Apr). MoU signed around 17-18 Jun 2026 with a 60-day negotiating window (sources differ on the date). The mediation role is sourced to June coverage; no April source opened."
+  },
+  {
+    "party": "Qatar",
+    "role": "mediation (supporting Pakistan's team; co-facilitated Lebanon de-confliction cell); also target (index: Iranian strikes on Umm Dahal radar)",
+    "firstReportedDate": "2026-02-28",
+    "reportedBy": "Qatar MOFA (self-statement on mediation); date of target record from index id 113",
+    "inExistingRecord": true,
+    "sources": [
+      "https://mofa.gov.qa/en/latest-articles/statements/qatar-welcomes-signing-by-us-and-iran-of-mou-on-addressing-outstanding-issues",
+      "https://aa.com.tr/en/us-israel-iran-war/qatar-welcomes-us-iran-agreement-hails-talks-as-path-to-regional-stability/3970994"
+    ],
+    "notes": "Date 28 Feb from index id 113 (target record). Mediation role per Qatar's own statement, June 2026. Index attacker field 'N/A - diplomacy (Qatar)' (id 409); 7 Qatar-named records."
+  },
+  {
+    "party": "Oman",
+    "role": "mediation / backing (diplomacy; backed MoU and Hormuz navigation)",
+    "firstReportedDate": "2026-02-27",
+    "reportedBy": "Oman (self-statements); US Treasury official (sanctions threat over Hormuz fees, per search summary)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://aa.com.tr/en/middle-east/oman-backs-iran-us-deal-says-future-hormuz-transit-will-be-fee-free/3977936",
+      "https://www.aa.com.tr/en/middle-east/omans-sultan-discusses-us-iran-talks-with-irans-chief-negotiator/3975424"
+    ],
+    "notes": "Index id 106 (27 Feb, diplomacy, Oman). Oman backed the June 2026 MoU and said future Hormuz transit will be fee-free. One search summary says Oman's role was secondary to Pakistan and Qatar."
+  },
+  {
+    "party": "Turkey",
+    "role": "other (denial of basing; reported airspace use denied)",
+    "firstReportedDate": null,
+    "reportedBy": "Turkish Presidency Communications Directorate (denial, self-statement); Erdogan (monitoring war, protecting airspace)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://bianet.org/haber/turkey-denies-reports-of-providing-airspace-to-us-for-iran-strikes-317201",
+      "https://www.aljazeera.com/amp/video/newsfeed/2026/3/14/turkey-on-alert-as-iran-conflict-escalates-warns-against-provocations"
+    ],
+    "notes": "Denial date not fixed in the search result (March 2026). Index names Turkiye in records 563 (26 Oct) and 589 (5 Nov), diplomacy. Iran's attempt to target Turkey and Azerbaijan is reported in the Jordanian statement of 5 Mar."
+  },
+  {
+    "party": "Jordan",
+    "role": "other (solidarity statement; airspace)",
+    "firstReportedDate": "2026-03-05",
+    "reportedBy": "Jordan Foreign Ministry (self-statement condemning Iran's attempted targeting of Turkey and Azerbaijan)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://petra.gov.jo/wp-contart/x/index.php/en/news/jordan-decries-irans-attempt-to-target-turkey-azerbaijan"
+    ],
+    "notes": "No direct Jordanian military role found in 2026 results. Index: 'Jordanian airspace' target (id 319) and 6 Jordan-named records."
+  },
+  {
+    "party": "Azerbaijan",
+    "role": "other (reported target of an Iranian attempt, per Jordan; FM says territory and airspace not to be used against Iran)",
+    "firstReportedDate": "2026-03-05",
+    "reportedBy": "Jordan Foreign Ministry (accusation against Iran); Azerbaijan FM Jeyhun Bayramov (self-statement to Iran)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://petra.gov.jo/wp-contart/x/index.php/en/news/jordan-decries-irans-attempt-to-target-turkey-azerbaijan",
+      "https://www.trend.az/iran/4056087.html"
+    ],
+    "notes": "Index id 186 (2 Apr) names Azerbaijan. The Iranian attempt is reported only through the Jordanian statement; not independently verified."
+  },
+  {
+    "party": "Kuwait (Gulf state; target; Kuwait Air Force)",
+    "role": "target / combat (Kuwait Air Force shot down US F-15Es, reported as friendly fire, per index)",
+    "firstReportedDate": "2026-02-28",
+    "reportedBy": "Kuwaiti government statements (per index); US military (friendly-fire account, per index)",
+    "inExistingRecord": true,
+    "sources": [],
+    "notes": "Index-only: date from id 19 (earliest Kuwait-named record); Kuwait Air Force entries ids 46 and 122. No source URL for this party was opened or seen in my search results, so this entry needs a source before use."
+  },
+  {
+    "party": "Bahrain",
+    "role": "target (Iranian strikes on Gulf states, per index)",
+    "firstReportedDate": "2026-02-28",
+    "reportedBy": "Index records only; no reporting party recorded",
+    "inExistingRecord": true,
+    "sources": [],
+    "notes": "Index ids 14 and 109 (28 Feb). No source URL seen this session; needs a source before use."
+  },
+  {
+    "party": "United Arab Emirates",
+    "role": "target; UAE government attributes attacks to Iran (per index; Iran denies)",
+    "firstReportedDate": "2026-03-01",
+    "reportedBy": "UAE Foreign and Defence Ministries (attribution to Iran, per index); Iran and IRGC (denial)",
+    "inExistingRecord": true,
+    "sources": [],
+    "notes": "Index id 16 (Jebel Ali, 1 Mar) and id 111; 13 UAE-named records; index id 396 records a UAE trade restriction on Iran. No source URL seen this session; needs a source before use."
+  },
+  {
+    "party": "Lebanon (Government of Lebanon) and Israel-Lebanon negotiation track",
+    "role": "mediation / negotiation (first direct Israel-Lebanon talks; ceasefire framework); Lebanese state deploys LAF in the south",
+    "firstReportedDate": null,
+    "reportedBy": "Lebanese cabinet (condemned Hezbollah rocket fire, 2 Mar); Israeli and US governments (talks and ceasefire announcements)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://www.aol.com/articles/israel-strikes-lebanon-hezbollah-rocket-140318563.html"
+    ],
+    "notes": "Index records 210, 247, 256, 273 (direct talks, ceasefire framework, 17 Apr yellow line). Date of first direct talks not fixed by a source I opened."
+  },
+  {
+    "party": "Ansar al-Furqan (Baluch group)",
+    "role": "combat (joined JMM coalition)",
+    "firstReportedDate": "2026-11-11",
+    "reportedBy": "Ansar al-Furqan (self-announcement of joining JMM coalition)",
+    "inExistingRecord": false,
+    "sources": [
+      "https://www.longwarjournal.org/archives/2026/11/irans-baluch-insurgency-expands-with-new-faction-merger.php"
+    ],
+    "notes": "Announced 11 Nov 2026 per LWJ summary. Attacks not itemised. Not in index."
+  },
+  {
+    "party": "Asaib Ahl al-Haq and other Iraqi militias struck by airstrikes",
+    "role": "target of strikes (mostly unclaimed; US and/or Israel likely per analysis)",
+    "firstReportedDate": null,
+    "reportedBy": "Iraqi militia statements (accusation); FDD Long War Journal (analysis of unclaimed strikes)",
+    "inExistingRecord": false,
+    "sources": [
+      "https://www.fdd.org/analysis/dozens-of-airstrikes-target-iran-backed-militias-across-iraq/"
+    ],
+    "notes": "Strikes on Asaib Ahl al-Haq, Kataib Imam Ali and others reported in March 2026 per search summary. Not named in index attacker or target fields. Exact date not fixed in search text."
+  },
+  {
+    "party": "Iraqi government (PM Ali al-Zaidi)",
+    "role": "other (pressure to disarm militias; US and regional pressure reported)",
+    "firstReportedDate": null,
+    "reportedBy": "Iraqi government decisions (self-statements); US government (pressure to disarm, per Dawn); regional states (per FDD, Aug 2026)",
+    "inExistingRecord": true,
+    "sources": [
+      "https://www.dawn.com/news/amp/2003941",
+      "https://www.fdd.org/analysis/iraq-pressured-by-regional-countries-to-rein-in-iran-backed-militias-as-new-data-on-extent-of-attacks-released/"
+    ],
+    "notes": "Index id 553 (Iraqi government) and id 390 (Iraqi Counter Terrorism Service). Date not fixed in search text."
+  }
+]

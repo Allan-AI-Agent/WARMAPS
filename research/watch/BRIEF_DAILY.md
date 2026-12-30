@@ -1,0 +1,49 @@
+# WARMAPS daily stakeholder status watch: run instructions (Iran-war theater), v1 2026-12-07
+Written by Claude for Allan. Read `research/watch/PARTIES.json` (on main) for the party list, tiers and outlets.
+
+## Rules (charter, binding)
+- Record WHO SAID WHAT, with source URL, date and outlet. Never call a claim true, false, confirmed, credible, reliable, likely or
+  probable. Never label a party an ally, enemy, proxy or camp. A side's own outlet is its own account, labelled as such.
+- No gap filled from memory. "not found" is a valid value. Allan's casual remarks are leads, never content.
+- Sites that block: do not get round it; note it and move on. Skip AP and Dawn. Never use Firecrawl stealth or enhanced proxies.
+- Scope: the Iran war and its regional fallout. A statement about another war (Ukraine and others) is skipped, or tagged theater "other".
+- UK statements dated 2026-07-20 or later are from Andy Burnham's government (earlier: Keir Starmer's), per news reports of 20 Jul 2026.
+
+## Which parties today
+Today = the run date in America/Phoenix. Include every "daily" party; include "every3" parties when dayOfYear mod 3 == 0; include
+"weekly" parties on Sundays. `partiesTotal` is the number included today.
+
+## How to read
+- Scheduled sessions run WITHOUT connectors, so Firecrawl is normally NOT available. Read pages with WebFetch (free) on the outlets in
+  PARTIES.json. WebFetch only reaches hosts Allan has allowed in the environment's network settings: if a host is refused or does not
+  resolve, record that outlet as result "failed" with why "host not allowed" and move on; do not try to get round it.
+- If, and only if, a Firecrawl tool (mcp__Firecrawl__firecrawl_scrape) IS present in the session, you may use it as a fallback for an
+  outlet WebFetch cannot reach: formats ["markdown"], proxy "basic", onlyMainContent true, never the "query" format, never stealth or
+  enhanced proxies, hard cap 40 pages. A saved-to-file result is read only with Bash (jq or head, first 8,000 characters).
+- WebSearch (load with ToolSearch if deferred, mode "standard") is free: use it for the "websearch" parties and to date items.
+- Set "firecrawlPages" to the number of Firecrawl pages read (usually 0).
+- Per party fill five fields (each {text, date, source, attribution} or null): statedPosition, militaryInvolvement, basingAccess,
+  diplomacy, latestStatement. For a daily run, latestStatement and anything new since yesterday matter most; carry nothing forward.
+
+
+## Monitors (daily): ISW and UKMTO
+`monitors` in PARTIES.json are organisations that publish assessments or incident reports, not parties. For each, record up to 5 newest
+items as {title or summary, date, url, attribution "ISW assesses..." / "UKMTO reports..."} under a top-level "monitors" array in the
+daily file, with "monitorsTotal" and "monitorsRead". They are that organisation's own assessments, never ours; do not grade them.
+
+## Output
+Write `research/daily/YYYY-MM-DD.json` (date in America/Phoenix):
+{ "date":"", "generatedAt":"<UTC ISO>", "theater":"iran-war", "partiesTotal":N, "partiesRead":M, "firecrawlPages":K,
+  "failures":[{"party":"","url":"","why":""}],
+  "parties":[ {"party":"","tier":"","status":{...five fields...},"outletsTried":[{"url":"","result":"ok|blocked|empty|failed"}],"notFound":[]} ] }
+`partiesRead` = parties with at least one dated, sourced field. Validate the JSON before saving (python3 -m json.tool).
+
+## Publish (Allan has authorised this one push)
+Commit the file and push it to the branch `watch-data` of Allan-AI-Agent/WARMAPS:
+`git fetch origin watch-data` (create the branch from main if it does not exist), put the file in it, commit, `git push origin HEAD:watch-data`.
+Do not push to main and do not open a pull request. If the push is refused, say so plainly in the digest.
+
+## Digest (your final message; at most 10 short lines, phone-friendly)
+Line 1: "Watch <date>: <M>/<N> parties read, <K> Firecrawl pages". Then one line per party whose latest statement or posture CHANGED today
+(party, one clause, attributed, with the date), then failures (party names only), then "Pushed to watch-data: yes/no".
+If most parties failed or the push was refused, start the digest with "ALERT:".

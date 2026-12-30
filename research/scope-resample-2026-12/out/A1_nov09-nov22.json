@@ -1,0 +1,617 @@
+[
+  {
+    "date": "2026-11-09",
+    "type": "political",
+    "city": "Tehran",
+    "country": "Iran",
+    "lat": 35.69,
+    "lng": 51.39,
+    "attacker": "N/A - statements: Trump; Iranian security chief (name not given in snippet)",
+    "weapon": "",
+    "target": "N/A",
+    "structuralDmg": "",
+    "humanCasualties": "N/A",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippet only; page fetch blocked). Al Jazeera live page headline on 9 Nov: Trump says the war is 'effectively over' and Iran demands surrender; the page headline also reports Tehran's security chief saying no talks with the US are ongoing. CBS live page timestamped 10 Nov reports the same Iranian official saying the US was 'wrecked' and that it is 'time to surrender'. Both are statements, not events on the ground. Source: aljazeera live 9 Nov ; cbsnews live updates.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/news/liveblog/2026/11/9/iran-war-live-trump-says-war-effectively-over-iran-demands-surrender",
+      "https://www.cbsnews.com/live-updates/iran-war-us-trump-deal-negotiations/"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "type": "political",
+    "city": "Jerusalem",
+    "country": "Israel",
+    "lat": 31.77,
+    "lng": 35.21,
+    "attacker": "N/A - AP report on Israeli request to US (sources: two Middle Eastern officials, a regional diplomat, a regional security official)",
+    "weapon": "",
+    "target": "N/A",
+    "structuralDmg": "",
+    "humanCasualties": "N/A",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippet; AP text via PBS and CourtHouse News). AP, citing unnamed officials from two Middle Eastern countries, reported on Monday 9 Nov that Netanyahu sought US permission to strike Iran that week and was discouraged by the Trump administration; a regional official said Israel was 'a step away' from striking. Netanyahu's office described the AP report as fake news. Trump told Axios on Sunday 8 Nov: 'You have to find out who the (Israeli) government is before you go on a strike against Iran.' Source: courthousenews (AP) ; pbs.org newshour.",
+    "tier": "major",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Israel (Netanyahu's office)",
+        "said": "denied",
+        "note": "called AP report 'fake news'",
+        "date": "2026-11-09",
+        "source": "https://www.pbs.org/newshour/world/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-same-wavelength-on-iran"
+      },
+      {
+        "party": "United States (Trump)",
+        "said": "other",
+        "note": "Axios interview 8 Nov: find out who the Israeli government is before striking Iran",
+        "date": "2026-11-08",
+        "source": "https://www.pbs.org/newshour/world/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-same-wavelength-on-iran"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.courthousenews.com/netanyahu-backed-off-from-striking-iran-this-week-after-failing-to-get-us-support-officials-say/",
+      "https://www.pbs.org/newshour/world/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-same-wavelength-on-iran"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "type": "naval",
+    "city": "Strait of Hormuz",
+    "country": "International waters",
+    "lat": 26.5,
+    "lng": 56.3,
+    "attacker": "Iran - IRIB state broadcaster said four tankers were 'halted' in the Strait over the prior 24 hours (IRIB X post, cited by CBS)",
+    "weapon": "Not stated ('brought to a standstill')",
+    "target": "Four tankers (vessels not named)",
+    "structuralDmg": "Not reported",
+    "humanCasualties": "Not reported",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippet; CBS live text). IRIB said on Monday 9 Nov that four tankers had been 'halted' in the Strait of Hormuz over the preceding 24 hours, without further detail. CBS reports that both Iran and the US have attacked ships in and around the Strait that they say breach their restrictions, and that the US insists the southern routes are safe. Source: cbsnews live updates.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "Iran (IRIB claim that ships were halted)",
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://www.cbsnews.com/live-updates/iran-war-us-trump-deal-negotiations/"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "type": "intel",
+    "city": "Fairford",
+    "country": "United Kingdom",
+    "lat": 51.68,
+    "lng": -1.79,
+    "attacker": "Alleged Iranian-backed operatives (US Justice Department charges against three men; an accusation, not an adjudicated finding)",
+    "weapon": "Alleged fuel-bomb attack (per US indictment, as reported)",
+    "target": "RAF Fairford (US-run airbase in England)",
+    "structuralDmg": "None reported in the charges as summarised",
+    "humanCasualties": "None reported",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; CBS live timestamp 1:59 PM, 10 Nov, and SCMP report). The US Justice Department announced charges against three men described as Iranian-backed operatives, alleging a plot involving a fuel bomb against RAF Fairford. Separately, UK prosecutors charged two men on 27 Oct under the National Security Act over a September incident at Fairford; UK PM Andy Burnham had said there were 'strong indications' of Iranian involvement, and Iran denied involvement. Source: cbsnews live updates ; scmp.com/news/world/europe/article/3374002.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Iran",
+        "said": "denied",
+        "note": "denied involvement in the earlier Fairford incident (Oct 2026 coverage); not confirmed for the Nov charges",
+        "date": null,
+        "source": "https://aljazeera.com/news/2026/10/1/uk-pm-burnham-says-iran-likely-behind-raf-base-incident-is-there-evidence"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.cbsnews.com/live-updates/iran-war-us-trump-deal-negotiations/",
+      "https://www.scmp.com/news/world/europe/article/3374002/us-charges-3-iranian-operatives-over-uk-airbase-plot"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "type": "isr",
+    "city": "Gaza City",
+    "country": "Palestine (Gaza)",
+    "lat": 31.5,
+    "lng": 34.47,
+    "attacker": "Israel (IDF) - Israeli forces; Israeli military confirmed some strikes, giving few details (per Daily Sabah)",
+    "weapon": "Airstrikes",
+    "target": "Industrial facility in Tal al-Hawa neighbourhood (fire spread to tents sheltering displaced people, per Al Jazeera); metal foundry in Sabra (destroyed; tents set alight)",
+    "structuralDmg": "Industrial facility struck; nearby homes and tents damaged (Royanews, Palestinian reports); Sabra foundry destroyed",
+    "humanCasualties": "At least eight Palestinians killed across Gaza on Tuesday, including a father and 13-year-old son (Al Jazeera, citing its own reporting); three killed in the Sabra foundry strike (Daily Sabah). Figures not independently checked.",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; Al Jazeera live page 'Tuesday' = 10 Nov). Al Jazeera reported two Israeli air strikes on an industrial facility in Gaza City's Tel al-Hawa neighbourhood that set fire to nearby tents, and at least eight killed across Gaza that day. Daily Sabah and Al-Monitor reported a strike on a metal foundry in Sabra that killed three. The Israeli military gave no statement on the facility's purpose in the snippets read. Source: aljazeera live 9 Nov (updated 10 Nov) ; aljazeera.com/news/2026/11/10 father-and-son report ; royanews ; dailysabah.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/news/liveblog/2026/11/9/iran-war-live-trump-says-war-effectively-over-iran-demands-surrender",
+      "https://aljazeera.com/news/2026/11/10/israeli-attacks-kill-at-least-six-in-gaza-including-father-and-son",
+      "https://en.royanews.tv/news/75922"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "type": "political",
+    "city": "Burqa (near Nablus)",
+    "country": "Palestine (West Bank)",
+    "lat": 32.13,
+    "lng": 35.33,
+    "attacker": "Israeli forces (raid); Israeli military said soldiers opened fire to stop stone-throwing at vehicles (its account)",
+    "weapon": "Live fire (per reports)",
+    "target": "Palestinian teenagers during a raid",
+    "structuralDmg": "None reported",
+    "humanCasualties": "A 14-year-old boy killed; two other teenagers wounded (Al Jazeera, Palestinian reports). Attribution of figures: Palestinian side.",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippet; Al Jazeera URL dated 10 Nov, raid described by the results as 9-10 Nov). Israeli forces killed a 14-year-old boy and wounded two other teens during a raid on Burqa. Israel's military said its soldiers fired to stop stone-throwing at vehicles. Source: aljazeera.com/news/2026/11/10 West Bank report.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "Israeli military (its account of opening fire to stop stone-throwing)",
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/news/2026/11/10/israeli-forces-kill-14-year-old-palestinian-boy-in-occupied-west-bank"
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "type": "isr",
+    "city": "Gaza",
+    "country": "Palestine (Gaza)",
+    "lat": 31.5,
+    "lng": 34.47,
+    "attacker": "Israel (per Al Jazeera headline: 'Israeli strikes')",
+    "weapon": "Airstrikes (per headline)",
+    "target": "Displacement tent camp (location within Gaza not stated in snippet)",
+    "structuralDmg": "Not stated",
+    "humanCasualties": "Five killed in the tent camp strike; nine killed across Gaza the same day (Al Jazeera headlines; Palestinian sources)",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippet; Al Jazeera headline URL dated 11 Nov). Al Jazeera reported Israeli strikes on a tent camp that killed five people, and a headline the same day reports strikes on a medical complex with nine killed across Gaza. Figures are as reported by Palestinian sources and have not been checked. Source: aljazeera.com/news/2026/11/11 tent camp report.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/amp/news/2026/11/11/israeli-strikes-hit-tent-camp-as-five-killed-in-gaza",
+      "https://aljazeera.com/news/2026/11/11/israeli-strikes-hit-tent-camp-as-five-killed-in-gaza"
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "type": "global",
+    "city": "Hodeidah",
+    "country": "Yemen",
+    "lat": 14.8,
+    "lng": 42.95,
+    "attacker": "Saudi-led coalition (ordered a temporary halt to its Hodeidah offensive after UN calls, per CSIS summary)",
+    "weapon": "Airstrikes (offensive paused)",
+    "target": "Hodeidah (Houthi-held port and governorate)",
+    "structuralDmg": "Not stated",
+    "humanCasualties": "Not stated for this date",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search summary of CSIS Yemen update; page not opened). The CSIS summary says the coalition ordered a temporary halt to its Hodeidah offensive on 14 Nov after calls from the UN; the offensive resumed on 19 Nov after a Houthi missile launch (see next records). Coalition spokesman Turki al-Maliki is the coalition's named voice in reports. Source: missilethreat.csis.org/?p=6161.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://missilethreat.csis.org/?p=6161"
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "type": "iran",
+    "city": "Riffa (Al-Rifaa)",
+    "country": "Bahrain",
+    "lat": 26.13,
+    "lng": 50.6,
+    "attacker": "Iran - IRGC claimed six drones launched at a US air-defence radar at the Al-Rifaa helicopter base",
+    "weapon": "Drones (6, per IRGC)",
+    "target": "US air-defence radar at Al-Rifaa helicopter base (per IRGC claim)",
+    "structuralDmg": "Not confirmed",
+    "humanCasualties": "None reported in snippets",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; Gulf Today report dated 15 Nov). The IRGC said it launched six drones at a US radar at Al-Rifaa base. No immediate confirmation from US or Bahraini authorities was found in the snippets. Bahrain issued its first threat alerts since September that day, per Khaleej Times. Source: gulftoday.ae/news/2026/11/15 ; khaleejtimes.com Bahrain threat alerts.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "Iran (IRGC claim)",
+    "responses": [
+      {
+        "party": "Bahrain",
+        "said": "acknowledged",
+        "note": "issued threat alerts (sirens) that day; no damage statement found",
+        "date": "2026-11-15",
+        "source": "https://www.gulftoday.ae/news/2026/11/15/sirens-sound-in-bahrain-as-irans-guards-claim-drone-attack"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.gulftoday.ae/news/2026/11/15/sirens-sound-in-bahrain-as-irans-guards-claim-drone-attack",
+      "https://www.khaleejtimes.com/world/gulf/bahrain-issues-threat-alerts-irgc-claim-attack-us-base"
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "type": "isr",
+    "city": "Jabalia",
+    "country": "Palestine (Gaza)",
+    "lat": 31.53,
+    "lng": 34.48,
+    "attacker": "Israel (strikes that destroyed the buildings, per Al Jazeera caption)",
+    "weapon": "Airstrikes (per caption)",
+    "target": "Buildings destroyed in earlier Israeli strikes",
+    "structuralDmg": "Buildings destroyed (per caption)",
+    "humanCasualties": "70 Palestinians recovered from rubble (Al Jazeera photo caption; source of count not named in snippet)",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippet; Al Jazeera Palestine Weekly page dated 17 Nov, photo caption dated 15 Nov). Recovery of 70 bodies from under rubble in Jabalia is recorded as an Al Jazeera photo caption; the count is not attributed to a named health authority in the snippet. Source: aljazeera.com/news/2026/11/17 Palestine Weekly.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/news/2026/11/17/palestine-weekly-israels-political-reshuffle-as-the-occupation-grinds-on"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "type": "global",
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "lat": 24.96,
+    "lng": 46.7,
+    "attacker": "Houthis (Ansarullah) - Houthi forces claimed launching two ballistic missiles at King Khalid International Airport",
+    "weapon": "Ballistic missiles (2, per claim)",
+    "target": "King Khalid International Airport, Riyadh (per Houthi claim)",
+    "structuralDmg": "Not confirmed",
+    "humanCasualties": "Not reported in snippets",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; newsonair report dated 16 Nov 10:58 AM and journalarta report dated 16 Nov). The Houthis said they fired two ballistic missiles at Riyadh's King Khalid airport, and separately claimed strikes on Yanbu, per Shafaq. Saudi-side confirmation was not found in these snippets for 16 Nov; earlier Riyadh airport attacks in Oct were confirmed by the Saudi civil aviation authority. Source: newsonair.gov.in 16 Nov ; journalarta.com/en/2026/11/16.",
+    "tier": "major",
+    "fog": true,
+    "claimant": "Houthis (claim of responsibility for the missile launch)",
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://newsonair.gov.in/yemens-houthi-armed-forces-claim-responsibility-for-launching-two-ballistic-missiles-targeting-king-khalid-international-airport-in-saudi-arabia/",
+      "https://journalarta.com/en/2026/11/16/houthis-say-they-fired-missiles-at-riyadh-as-yemen-forces-retreat/"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "type": "naval",
+    "city": "Khasab (approx. 7 nm north)",
+    "country": "Oman (Strait of Hormuz)",
+    "lat": 26.25,
+    "lng": 56.25,
+    "attacker": "Unknown (UKMTO: 'unknown projectile')",
+    "weapon": "Unidentified projectile",
+    "target": "Commercial tanker (name not in snippet)",
+    "structuralDmg": "Engine-room fire; vessel disabled (per UKMTO-based reports)",
+    "humanCasualties": "Crew initially reported safe",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; UKMTO-based coverage; the 16 Nov timing is from a UKMTO report at 05:58 UTC). A tanker was struck by an unknown projectile about 7 nm north of Khasab and caught fire in the engine room; crew were initially reported safe. Attribution is unconfirmed; the reports do not name who fired. Source: aljazeera.com/news/2026/11/21 (tally of attacks since 16 Nov).",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/news/2026/11/21/tankers-hit-in-strait-of-hormuz-as-iran-tightens-grip-on-shipping"
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "type": "us",
+    "city": "Qeshm Island",
+    "country": "Iran",
+    "lat": 26.9,
+    "lng": 55.9,
+    "attacker": "United States (per Al Jazeera headline on US strikes on Qeshm)",
+    "weapon": "Airstrikes/strikes (type not given in headline)",
+    "target": "Qeshm Island (Iranian targets; Iran says a communications tower was attacked)",
+    "structuralDmg": "Not reported",
+    "humanCasualties": "Not reported",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; Al Jazeera headline dated 17 Nov, updated 18 Nov). Al Jazeera reports US and Iranian attacks on Qeshm and Bahrain on 17 Nov. Iran said its following attacks responded to US drone surveillance and an attack on Iranian communications towers. The strike date is confirmed only by the headline; the earlier 2 Nov Qeshm strikes are in the index already (id 580). Source: aljazeera.com/news/2026/11/17 ; aljazeera.com/news/2026/11/18.",
+    "tier": "major",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Iran",
+        "said": "other",
+        "note": "says Gulf attacks were a response to US drone surveillance and an attack on Iranian communications towers",
+        "date": "2026-11-17",
+        "source": "https://aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain",
+      "https://www.aljazeera.com/news/2026/11/18/kuwait-bahrain-face-new-iran-attacks-after-us-strike-on-qeshm-island"
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "type": "iran",
+    "city": "Sheikh Isa Air Base (Muharraq)",
+    "country": "Bahrain",
+    "lat": 26.27,
+    "lng": 50.64,
+    "attacker": "Iran - IRGC claimed a drone attack on a US military radar",
+    "weapon": "Drones",
+    "target": "US military radar at Sheikh Isa Air Base (per Iranian claim)",
+    "structuralDmg": "Bahrain says intercepted; no damage reported",
+    "humanCasualties": "None reported",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; Al Jazeera 17 Nov headline 'Bahrain thwarts drone attack; Iran claims targeting US military radar'). Bahrain's state TV said air defences thwarted the drone attack and reported no casualties or damage; Iran claimed the target was a US radar. Source: aljazeera.com/news/2026/11/17 ; gulfnews 17 Nov.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "Iran (IRGC claim)",
+    "responses": [
+      {
+        "party": "Bahrain",
+        "said": "acknowledged",
+        "note": "state TV: air defences intercepted the drone attack",
+        "date": "2026-11-17",
+        "source": "https://www.aljazeera.com/news/2026/11/17/bahrain-thwarts-drone-attack-iran-claims-targeting-us-military-radar"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/news/2026/11/17/bahrain-thwarts-drone-attack-iran-claims-targeting-us-military-radar",
+      "https://www.khaleejtimes.com/world/gulf/bahrain-issues-threat-alerts-irgc-claim-attack-us-base"
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "type": "iran",
+    "city": "Ali Al-Salem Air Base (Kuwait)",
+    "country": "Kuwait",
+    "lat": 29.35,
+    "lng": 47.52,
+    "attacker": "Iran - Iranian military said its drones targeted Patriot air-defence systems and launch platforms at Ali Al-Salem Air Base",
+    "weapon": "Drones",
+    "target": "Patriot air-defence systems and launch platforms at Ali Al-Salem Air Base (per Iranian military)",
+    "structuralDmg": "Not reported in snippets",
+    "humanCasualties": "Not reported in snippets",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; Al Jazeera 17 Nov and The National 18 Nov). Kuwait activated air defences against drones, the first such activation since early September, and said the country was under drone attack while the US and Iran traded strikes. Saudi Arabia's foreign ministry condemned the attacks on Kuwait and Bahrain; the UAE condemned the strike on Kuwait as a hostile act. Source: aljazeera.com/news/2026/11/17 ; thenationalnews.com/news/gulf/2026/11/18.",
+    "tier": "major",
+    "fog": true,
+    "claimant": "Iran (Iranian military statement)",
+    "responses": [
+      {
+        "party": "Saudi Arabia",
+        "said": "other",
+        "note": "foreign ministry condemned attacks on Kuwait and Bahrain",
+        "date": "2026-11-17",
+        "source": "https://aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain"
+      },
+      {
+        "party": "UAE",
+        "said": "other",
+        "note": "condemned the strike on Kuwait as a hostile act",
+        "date": "2026-11-18",
+        "source": "https://thenationalnews.com/news/gulf/2026/11/18/iran-attacks-kuwait-in-widening-escalation"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain",
+      "https://thenationalnews.com/news/gulf/2026/11/18/iran-attacks-kuwait-in-widening-escalation"
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "type": "naval",
+    "city": "Strait of Hormuz",
+    "country": "International waters",
+    "lat": 26.5,
+    "lng": 56.3,
+    "attacker": "Unknown - Iran's navy/IRGC claimed a fourth oil tanker exploded after striking a naval mine",
+    "weapon": "Naval mine (per Iranian claim)",
+    "target": "Oil tanker (fourth of the day's claimed incidents; not named)",
+    "structuralDmg": "Claimed fire/explosion; not independently confirmed",
+    "humanCasualties": "Not reported",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search summary citing Saudi Gazette; Iranian claim, not independently confirmed). Iran's navy said a fourth oil tanker exploded in the Strait after striking a naval mine, per the IRGC; Iran's army also said a tanker caught fire after hitting a naval mine. Iran also claimed a VLCC sank, which was not confirmed in the reads. Date basis: the Nov 17 date comes from a search summary of later coverage; the cited Saudi Gazette article's own date was not shown in the snippet.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "Iran (navy/IRGC claim that the tanker hit a mine)",
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://saudigazette.com.sa/article/666499/world/iran-says-four-oil-tankers-caught-fire-after-hitting-mines-in-strait-of-hormuz"
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "type": "global",
+    "city": "Riyadh and southern Saudi Arabia",
+    "country": "Saudi Arabia",
+    "lat": 24.71,
+    "lng": 46.68,
+    "attacker": "Houthis (Ansarullah) - per Saudi-led coalition statement",
+    "weapon": "Ballistic missiles (4) and a cruise missile, per coalition",
+    "target": "Riyadh and southern region (per coalition)",
+    "structuralDmg": "None reported (all intercepted, per coalition)",
+    "humanCasualties": "None reported",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; Al Jazeera 19 Nov). The Saudi-led coalition said its air defences intercepted and destroyed four Houthi ballistic missiles fired toward the southern region, with a Riyadh threat in the same statement. The coalition spokesman is the source of the interception claim; no Houthi statement was checked for 19 Nov. Source: aljazeera.com/news/2026/11/19 ; shafaq.com coalition posts.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Houthis",
+        "said": "other",
+        "note": "no Houthi statement on 19 Nov was read in the snippets",
+        "date": null,
+        "source": "https://www.aljazeera.com/news/2026/11/19/saudi-led-coalition-intercepts-houthi-missiles-targeting-riyadh-and-south"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/news/2026/11/19/saudi-led-coalition-intercepts-houthi-missiles-targeting-riyadh-and-south",
+      "https://missilethreat.csis.org/?p=6161"
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "type": "global",
+    "city": "Hodeidah",
+    "country": "Yemen",
+    "lat": 14.8,
+    "lng": 42.95,
+    "attacker": "Saudi-led coalition (resumed Hodeidah offensive, per CSIS summary)",
+    "weapon": "Airstrikes",
+    "target": "Hodeidah port (coalition says operational capabilities used for smuggling and ballistic missile transport; JPost reports coalition denying port was targeted)",
+    "structuralDmg": "Disputed (coalition says port capabilities destroyed; JPost quotes spokesman denying the port was hit)",
+    "humanCasualties": "At least eight killed in air raids on Hodeidah (Al Jazeera, 23 Nov report; date of raid not clear in snippet)",
+    "launchOrigin": "Coalition aircraft (not specified)",
+    "misc": "OBSERVED (search summaries; CSIS summary, Reuters-based and Al Jazeera coverage). The coalition resumed its Hodeidah offensive on 19 Nov after a Houthi missile launch toward Marib on 18 Nov, per CSIS. Hodeidah is the main port for food and supplies to northern Yemen (Reuters). Accounts of port targeting conflict; casualty figures come from opposing sides. Source: missilethreat.csis.org/?p=6161 ; aljazeera.com/news/2026/11/23.",
+    "tier": "major",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Houthis",
+        "said": "claimed",
+        "note": "Saree threatened Jeddah and Red Sea ports if Hodeidah attacks continued (report dated 25 Nov; cited for context)",
+        "date": "2026-11-25",
+        "source": "https://aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://missilethreat.csis.org/?p=6161",
+      "https://aljazeera.com/news/2026/11/23/at-least-eight-killed-in-yemen-air-raids-on-houthi-held-hodeidah"
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "type": "hez",
+    "city": "Eastern Lebanon (mountainous area) and southern towns",
+    "country": "Lebanon",
+    "lat": 33.6,
+    "lng": 35.9,
+    "attacker": "Israel (IDF) - warplanes, drones and artillery, per the 19 Nov report",
+    "weapon": "Airstrikes (5 reported on a mountainous area), drones, artillery",
+    "target": "Mountainous area in eastern Lebanon; several towns in the south",
+    "structuralDmg": "Not reported",
+    "humanCasualties": "Not reported in snippet",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search summary of a 19 Nov Middle East Monitor report; page not opened, date basis is the summary). Israeli warplanes carried out five airstrikes on a mountainous area in eastern Lebanon, with drone attacks and artillery on several southern towns. The date of the report is stated in the summary; the article itself was not read. Source: middleeastmonitor.com/?p=879512.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://www.middleeastmonitor.com/?p=879512"
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "type": "hez",
+    "city": "Southern Lebanon (districts not named in snippet)",
+    "country": "Lebanon",
+    "lat": 33.27,
+    "lng": 35.2,
+    "attacker": "Israel (IDF) - warplanes, drones and artillery, per Lebanon's National News Agency (NNA) via Latin Times",
+    "weapon": "Airstrikes, drones, artillery",
+    "target": "At least four districts in southern Lebanon",
+    "structuralDmg": "Not reported",
+    "humanCasualties": "Not reported in snippet",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippet; Latin Times report of a night campaign through 20-21 Nov). Latin Times described the bombardment as one of the most concentrated in months, citing NNA. Latin Times also reports Israel's defence minister rejecting withdrawal from southern Lebanon. Source: latintimes.com/israeli-strikes-southern-lebanon-ceasefire-framework-601680.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": null,
+    "responses": [
+      {
+        "party": "Israel (Defence Minister Israel Katz)",
+        "said": "other",
+        "note": "rejected withdrawal from southern Lebanon (as reported by Latin Times; date not given)",
+        "date": null,
+        "source": "https://www.latintimes.com/israeli-strikes-southern-lebanon-ceasefire-framework-601680"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://www.latintimes.com/israeli-strikes-southern-lebanon-ceasefire-framework-601680"
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "type": "naval",
+    "city": "Strait of Hormuz (approx. 11 nm north of Khasab)",
+    "country": "Oman (Strait of Hormuz)",
+    "lat": 26.35,
+    "lng": 56.25,
+    "attacker": "Unknown (UKMTO: 'unknown projectile'); a separate Iranian army claim of a tanker hitting a mine",
+    "weapon": "Unidentified projectile (stern hit); engine-room hit",
+    "target": "Two tankers, one outbound through the Strait (names not in snippet)",
+    "structuralDmg": "One tanker hit on the stern; another struck in its engine room",
+    "humanCasualties": "No reported casualties (UKMTO, per coverage)",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; Al Jazeera 21 Nov and UKMTO-based coverage; UKMTO warning 215-26 at 05:00 UTC per summaries). Two tankers were hit: one on the stern by an unknown projectile on an outbound transit, another in its engine room. UKMTO attributes neither hit. Iran's army separately said a tanker caught fire after striking a mine in a restricted zone east of the Strait. Source: aljazeera.com/news/2026/11/21 ; malaymail.com 21 Nov.",
+    "tier": "major",
+    "fog": true,
+    "claimant": "Iran (Iranian army claims a tanker caught fire after hitting a naval mine; separate event not dated in snippet)",
+    "responses": [],
+    "newParty": false,
+    "sources": [
+      "https://www.aljazeera.com/news/2026/11/21/tankers-hit-in-strait-of-hormuz-as-iran-tightens-grip-on-shipping",
+      "https://www.malaymail.com/amp/news/world/2026/11/21/two-tankers-struck-in-strait-of-hormuz-says-maritime-agency/244242"
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "type": "iran",
+    "city": "Sitra and al-Riffa/Awali bases",
+    "country": "Bahrain",
+    "lat": 26.15,
+    "lng": 50.62,
+    "attacker": "Iran - IRGC said it fired a combined missile and drone operation at US positions at al-Riffa and Awali bases",
+    "weapon": "Missiles and drones (per IRGC)",
+    "target": "US positions at al-Riffa and Awali bases (per IRGC claim); Sitra industrial facility (per Bahrain)",
+    "structuralDmg": "Fire at a civilian/industrial facility in Sitra (Bahrain account; reports differ on civilian vs industrial). IRNA said a US Fifth Fleet interceptor crashed on Sitra Island causing a large fire.",
+    "humanCasualties": "No injuries reported (Bahrain)",
+    "launchOrigin": "",
+    "misc": "OBSERVED (search snippets; Al Jazeera 21 and 22 Nov). Bahrain said an Iranian attack caused a fire at an industrial facility in Sitra; the IRGC claimed a combined operation at US positions. IRNA attributed a fire on Sitra Island to an interceptor from the US Fifth Fleet base, which is an Iranian media claim. Source: aljazeera.com/news/2026/11/21 ; aljazeera.com/news/2026/11/22.",
+    "tier": "standard",
+    "fog": true,
+    "claimant": "Iran (IRGC claim)",
+    "responses": [
+      {
+        "party": "Bahrain",
+        "said": "acknowledged",
+        "note": "fire at industrial facility in Sitra; no injuries",
+        "date": "2026-11-21",
+        "source": "https://aljazeera.com/news/2026/11/21/bahrain-says-iranian-attack-causes-fire-at-industrial-facility"
+      }
+    ],
+    "newParty": false,
+    "sources": [
+      "https://aljazeera.com/news/2026/11/21/bahrain-says-iranian-attack-causes-fire-at-industrial-facility",
+      "https://aljazeera.com/news/2026/11/22/bahrain-says-iranian-attack-causes-fire-at-industrial-facility"
+    ]
+  }
+]

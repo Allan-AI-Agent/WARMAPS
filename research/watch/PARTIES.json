@@ -1,0 +1,346 @@
+{
+ "theater": "iran-war",
+ "scope": "The Iran war and its regional fallout only. Skip statements about other wars (for example Ukraine) and tag them theater 'other'.",
+ "schedule": {
+  "daily": "every day",
+  "every3": "days where dayOfYear mod 3 == 0",
+  "weekly": "Sundays"
+ },
+ "parties": [
+  {
+   "party": "United States",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.centcom.mil/MEDIA/PRESS-RELEASES/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Israel",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.pmo.gov.il/en/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Iran (foreign ministry and government)",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://en.mfa.ir/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Houthis (Ansar Allah)",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.saba.ye/en/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Hezbollah",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://english.almanar.com.lb/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Saudi Arabia",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.spa.gov.sa/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Qatar",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.qna.org.qa/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Turkey",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.mfa.gov.tr/default.en.mfa",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://www.aa.com.tr/en",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Russia",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://mid.ru/en/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "China",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.fmprc.gov.cn/eng/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Jordan",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://petra.gov.jo/ar",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Iraq (government)",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://ina.iq/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Kuwait",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.kuna.net.kw/ar/Home",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Syria (government)",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://sana.sy/en/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Bahrain",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.bna.bh",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Pakistan",
+   "tier": "every3",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.mofa.gov.pk/",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://www.radio.gov.pk/",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://www.dawn.com/feeds/home",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "India",
+   "tier": "every3",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.mea.gov.in/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Azerbaijan",
+   "tier": "every3",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://azertag.az/en",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Egypt",
+   "tier": "every3",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.sis.gov.eg/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "Oman",
+   "tier": "every3",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.fm.gov.om/en/",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "NATO",
+   "tier": "every3",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.nato.int/en/news-and-events/articles/news",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "party": "United Kingdom",
+   "tier": "every3",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "search: UK government statement Iran war Middle East Ministry of Defence Foreign Office",
+     "via": "websearch"
+    }
+   ]
+  },
+  {
+   "party": "Cyprus",
+   "tier": "every3",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "search: Cyprus government statement Akrotiri Iran war",
+     "via": "websearch"
+    }
+   ]
+  },
+  {
+   "party": "United Arab Emirates",
+   "tier": "every3",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "search: UAE government statement Iran war Emirates News Agency WAM",
+     "via": "websearch"
+    }
+   ]
+  },
+  {
+   "party": "Kataib Hezbollah and Iraqi factions",
+   "tier": "weekly",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "search: Kataib Hezbollah statement",
+     "via": "websearch"
+    }
+   ]
+  },
+  {
+   "party": "Iranian Kurdish parties (PDKI, PJAK, Komala)",
+   "tier": "weekly",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "search: PDKI PJAK Komala statement",
+     "via": "websearch"
+    }
+   ]
+  },
+  {
+   "party": "Baluch groups (Jaish al-Adl)",
+   "tier": "weekly",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "search: Jaish al-Adl statement",
+     "via": "websearch"
+    }
+   ]
+  }
+ ],
+ "monitors": [
+  {
+   "name": "ISW (Institute for the Study of War)",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://understandingwar.org/",
+     "via": "webfetch"
+    }
+   ],
+   "record": "newest 3 assessments or updates on Iran and the region: title, date, URL; attribute as 'ISW assesses...'"
+  },
+  {
+   "name": "UKMTO (UK Maritime Trade Operations)",
+   "tier": "daily",
+   "theater": "iran-war",
+   "outlets": [
+    {
+     "url": "https://www.ukmto.org/recent-incidents",
+     "via": "webfetch"
+    }
+   ],
+   "record": "incidents dated within the last 3 days: date, position, description, UKMTO reference; attribute as 'UKMTO reports...'"
+  }
+ ]
+}
