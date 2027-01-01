@@ -1,0 +1,604 @@
+[
+ {
+  "when": "2027-01-01T20:35:00+00:00",
+  "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+  "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+  "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran...",
+  "source": "The Guardian World",
+  "origin": "europe (UK press)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T20:28:34+00:00",
+  "title": "UK withdraws staff from embassy in Tehran",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran",
+  "summary": "UK withdraws staff from embassy in Tehran The UK says it has temporarily withdrawn its staff from its embassy in Tehran “due to the security situation”. The Foreign, Commonwealth & Development Office said in a post on X that it was...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T20:09:27+00:00",
+  "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+  "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+  "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+  "source": "BBC World",
+  "origin": "intl-broadcaster (UK)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T19:42:08+00:00",
+  "title": "Tanker reports explosion from unknown projectile off Oman, UKMTO says",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-reports-explosion-unknown-projectile-oman-ukmto-says",
+  "summary": "Tanker reports explosion from unknown projectile off Oman, UKMTO says A tanker in the Gulf of Oman has reported an explosion after an unknown projectile hit its port side 10 nautical miles (about 17km) north of Sohar, Oman, the United...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T19:37:32+00:00",
+  "title": "'Tension in the room': IAF officers discuss mission to assassinate Hezbollah chief of staff",
+  "link": "https://www.jpost.com/israel-news/defense-news/article-920057",
+  "summary": "Maj. \"A,\" the mission's lead pilot, described the challenges he and his team faced during the strike, emphasizing the preparation involved.",
+  "source": "Jerusalem Post",
+  "origin": "israel-independent",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T19:23:44+00:00",
+  "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+  "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+  "summary": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+  "source": "Al Jazeera",
+  "origin": "intl-broadcaster (Qatar)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T19:12:43+00:00",
+  "title": "Iran arrests dozens over alleged links to anti-government protests",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-arrests-dozens-over-alleged-links-anti-government-protests",
+  "summary": "Iran arrests dozens over alleged links to anti-government protests Iranian authorities have arrested 33 people over alleged links to nationwide protests last year, state media reported Friday, as the first anniversary of the peak of the...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T19:10:11+00:00",
+  "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+  "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+  "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+  "source": "BBC World",
+  "origin": "intl-broadcaster (UK)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T19:08:03+00:00",
+  "title": "UK evacuates its diplomats from Iran — Foreign Office",
+  "link": "https://tass.com/world/2244131",
+  "summary": "The UK evacuated its diplomats from Iran amid reports in the US media about a potential resumption of the US military campaign against Tehran",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T19:04:17+00:00",
+  "title": "IRGC plans Tehran security drills on anniversary of January massacre",
+  "link": "https://www.iranintl.com/en/202701011985",
+  "summary": "Iran’s Revolutionary Guards will hold four days of security drills across Tehran coinciding with the first anniversary of the January massacre of protesters, amid growing concern among authorities over a potential resurgence of street...",
+  "source": "Iran International",
+  "origin": "iran-opposition-exile",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T18:58:49+00:00",
+  "title": "Palestinian American held at notorious Ofer prison begins hunger strike",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-american-held-notorious-ofer-prison-begins-hunger-strike",
+  "summary": "Palestinian American held at notorious Ofer prison begins hunger strike A Palestinian American held at Israel's notorious Ofer military prison in the occupied West bank has begun a hunger strike after four days in detention without...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T18:36:04+00:00",
+  "title": "Israel cannot strike Iran alone if US opts out, senior defense officials tell 'Post'",
+  "link": "https://www.jpost.com/israel-news/defense-news/article-920061",
+  "summary": "Israeli defense officials say Jerusalem is awaiting Trump’s decision, while preparing for possible responses by Iran and its regional allies.",
+  "source": "Jerusalem Post",
+  "origin": "israel-independent",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T18:21:27+00:00",
+  "title": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strike-kills-palestinian-gazas-deir-al-balah",
+  "summary": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah A Palestinian has been killed and several others injured in an Israeli drone strike south of Deir al-Balah in the central Gaza Strip, Al Jazeera reported. Two other people...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T18:19:04+00:00",
+  "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+  "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+  "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+  "source": "Al Jazeera",
+  "origin": "intl-broadcaster (Qatar)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T18:00:00+00:00",
+  "title": "UAE property outlook 2027: A window for tenants and buyers to exercise their negotiating power",
+  "link": "https://www.thenationalnews.com/business/property/2027/01/01/uae-property-outlook-2027-a-window-for-tenants-and-buyers-to-exercise-their-negotiating-power/",
+  "summary": "",
+  "source": "The National (UAE)",
+  "origin": "gulf-state (UAE)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T17:42:22+00:00",
+  "title": "Eisenkot, Trump held New Year’s Eve call to discuss potential strikes on Iran",
+  "link": "https://www.jpost.com/israel-news/article-920059",
+  "summary": "\"He is considering another dust off [in Iran]. The meeting discussed the need for preparedness. But the president didn't make a decision,\" one US official told Axios about the call.",
+  "source": "Jerusalem Post",
+  "origin": "israel-independent",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T17:36:45+00:00",
+  "title": "IDF kills five Hamas, PIJ terrorists in first strikes on Gaza of 2027",
+  "link": "https://www.jpost.com/israel-news/defense-news/article-920058",
+  "summary": "The strikes followed an IDF announcement earlier on Friday that it had killed Hamas terrorists in a central Gaza strike on Wednesday in a joint operation with the Shin Bet (Israel Security Agency).",
+  "source": "Jerusalem Post",
+  "origin": "israel-independent",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T17:26:05+00:00",
+  "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks",
+  "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks US President Donald Trump said that there was \"nothing imminent\" planned against Iran as his top security officials weighed their next steps in a war that has...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T17:06:40+00:00",
+  "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+  "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+  "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+  "source": "Al Jazeera",
+  "origin": "intl-broadcaster (Qatar)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T16:55:03+00:00",
+  "title": "Israeli fire wounds child in southern Gaza Strip",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-wounds-child-southern-gaza-strip",
+  "summary": "Israeli fire wounds child in southern Gaza Strip Israeli army fire injured a Palestinian girl in Khan Younis in the southern Gaza Strip, according to the Wafa news agency. The agency said Israeli forces opened fire indiscriminately at...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T16:53:27+00:00",
+  "title": "Looking beyond tourist tensions, Thailand's ambassador sees untapped potential in Israel ties",
+  "link": "https://www.jpost.com/israel-news/article-919981",
+  "summary": "DIPLOMATIC AFFAIRS: Thailand’s ambassador addresses the uncomfortable side of a decades-long friendship.",
+  "source": "Jerusalem Post",
+  "origin": "israel-independent",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T16:40:38+00:00",
+  "title": "Israeli army arrests Palestinian after settler attack",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-arrests-palestinian-after-settler-attack",
+  "summary": "Israeli army arrests Palestinian after settler attack Israeli settlers attacked a Palestinian’s house in al-Yamoun town, west of the occupied West Bank city of Jenin, Wafa news agency reported, citing local sources. The local sources told...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T16:07:53+00:00",
+  "title": "Houthis report 11 fatalities in Saudi airstrike on Yemen",
+  "link": "https://tass.com/world/2244115",
+  "summary": "According to its information, the airstrike targeted residential buildings intended for factory workers and their families",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T15:59:06+00:00",
+  "title": "Israeli forces open fire in southern Syria’s Quneitra",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-open-fire-southern-syrias-quneitra",
+  "summary": "Israeli forces open fire in southern Syria’s Quneitra Israeli troops have fired towards the outskirts of al-Mushayrifah village and the Al-Mantara Dam in southern Syria’s Quneitra governorate, according to local media. The incident...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T15:56:35+00:00",
+  "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+  "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+  "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians officials in the devastated territory have said, in the bloodiest...",
+  "source": "The Guardian World",
+  "origin": "europe (UK press)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T15:14:24+00:00",
+  "title": "Tens of thousands rally in Istanbul in support of Palestine",
+  "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+  "summary": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
+  "source": "Al Jazeera",
+  "origin": "intl-broadcaster (Qatar)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T15:04:43+00:00",
+  "title": "UN peacekeepers begin withdrawing from southern Lebanon after nearly 50 years despite continued Israeli occupation",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-peacekeepers-begin-withdrawing-southern-lebanon-after-nearly-50-years",
+  "summary": "UN peacekeepers begin withdrawing from southern Lebanon after nearly 50 years despite continued Israeli occupation The UN Interim Force in Lebanon (Unifil) has begun a “safe and orderly” withdrawal of its troops from southern Lebanon...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T14:54:22+00:00",
+  "title": "Iran war in 2027: Will the US blockade force a deal or spark new fighting?",
+  "link": "https://www.iranintl.com/en/202701017142",
+  "summary": "Washington has cut off Iran's crude exports, but Tehran can still put other countries' tankers at risk. The question in 2027 is who decides first that waiting costs too much. The next round of US-Iran fighting could begin with a tanker...",
+  "source": "Iran International",
+  "origin": "iran-opposition-exile",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T14:47:35+00:00",
+  "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+  "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+  "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
+  "source": "Al Jazeera",
+  "origin": "intl-broadcaster (Qatar)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T14:18:26+00:00",
+  "title": "Army reveals number of Lebanese troops injured in clashes with protesters in Beirut",
+  "link": "https://tass.com/world/2244107",
+  "summary": "The Lebanese army command warned that it will take firm action against the organizers of the unrest",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T14:15:39+00:00",
+  "title": "Lebanese troops injured by 'grenades and gunfire' in New Year's Eve clashes in Beirut",
+  "link": "https://www.thenationalnews.com/news/mena/2027/01/01/lebanese-troops-injured-by-grenades-and-gunfire-in-new-years-eve-clashes-in-beirut/",
+  "summary": "",
+  "source": "The National (UAE)",
+  "origin": "gulf-state (UAE)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T14:03:42+00:00",
+  "title": "IRGC chief says ‘enemy’ counting on Iran’s economic collapse after military defeat",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-chief-says-enemy-counting-irans-economic-collapse-after-military",
+  "summary": "IRGC chief says ‘enemy’ counting on Iran’s economic collapse after military defeat Iran’s Islamic Revolutionary Guard Corps (IRGC) commander, Major-General Ahmad Vahidi, says the “enemy” is pinning its hopes on the collapse of Iran’s...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T13:54:17+00:00",
+  "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+  "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+  "summary": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+  "source": "Al Jazeera",
+  "origin": "intl-broadcaster (Qatar)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T13:49:24+00:00",
+  "title": "Israeli attacks kill at least 18 Palestinians in Gaza since dawn",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-least-18-palestinians-gaza-dawn",
+  "summary": "Israeli attacks kill at least 18 Palestinians in Gaza since dawn An Israeli strike has killed another Palestinian in the Mawasi area of al-Qarara, near Khan Younis in southern Gaza, according to initial reports. The latest killing brings...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T13:40:41+00:00",
+  "title": "Istanbul Gaza march: Thousands rally for Palestine on New Year's Day",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/istanbul-gaza-march-thousands-rally-palestine-new-years-day",
+  "summary": "Istanbul Gaza march: Thousands rally for Palestine on New Year's Day Thousands of people demonstrated in support of Palestine in Istanbul on Friday, the fourth year in a row that such a march has been held on New Year's Day, criticising...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T12:58:10+00:00",
+  "title": "'Deaths and injuries' as Houthis strike Taiz mosque during Friday prayers",
+  "link": "https://www.thenationalnews.com/news/mena/2027/01/01/dozens-hurt-as-houthis-strike-taiz-mosque-during-friday-prayers-yemen-government-says/",
+  "summary": "",
+  "source": "The National (UAE)",
+  "origin": "gulf-state (UAE)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T11:21:45+00:00",
+  "title": "Iranian press review: Tehran seeks to break US oil siege as hardliners demand retaliation",
+  "link": "https://www.middleeasteye.net/news/iranian-press-review-tehran-sanctions-oil-exports-gulf",
+  "summary": "Iranian press review: Tehran seeks to break US oil siege as hardliners demand retaliation Submitted by MEE correspondent on Fri, 01/01/2027 - 09:26 Iranian newspapers portray the attack on Cuba as an attempt to compensate for US setbacks...",
+  "source": "Middle East Eye",
+  "origin": "regional-independent (UK-based)",
+  "theater": "iran-war",
+  "also": [
+   "caribbean"
+  ]
+ },
+ {
+  "when": "2027-01-01T11:16:27+00:00",
+  "title": "Indian consulate in Dubai monitoring as search continues for sailors after tanker attack in Strait of Hormuz",
+  "link": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+  "summary": "",
+  "source": "The National (UAE)",
+  "origin": "gulf-state (UAE)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T10:45:36+00:00",
+  "title": "Israeli strikes kill at least 18 people in Gaza on New Year's Day",
+  "link": "https://www.thenationalnews.com/news/mena/2027/01/01/israeli-strikes-kill-at-least-15-people-in-gaza-on-new-years-day/",
+  "summary": "",
+  "source": "The National (UAE)",
+  "origin": "gulf-state (UAE)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T10:40:48+00:00",
+  "title": "‘They’re Misbehaving’ – Trump Says No Immediate Plans to Strike Iran",
+  "link": "https://www.kyivpost.com/post/94329",
+  "summary": "US President Donald Trump said Washington is not planning any immediate action against Iran. Several US media outlets reported that he met his national security team on Wednesday to discuss resuming large-scale military operations against...",
+  "source": "Kyiv Post",
+  "origin": "ukraine-independent",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T09:50:27+00:00",
+  "title": "Israel eliminates two Hamas military commanders in Gaza — army statement",
+  "link": "https://tass.com/world/2244029",
+  "summary": "The Israel Defense Forces said that \"the terrorists advanced terrorist plots against IDF troops and Israeli civilians\"",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T09:32:29+00:00",
+  "title": "Barnea: More hostages could have returned alive, Netanyahu ordered Qatar funds to continue",
+  "link": "https://www.jpost.com/israel-news/article-920025",
+  "summary": "In part two of his interview with Channel 12’s Uvda on Thursday, Barnea discussed hostage negotiations, Netanyahu's Qatar policy, and Trump's decision to halt his plan for regime change in Iran.",
+  "source": "Jerusalem Post",
+  "origin": "israel-independent",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T08:43:33+00:00",
+  "title": "Top diplomats from five countries to visit Iran for talks — journalist",
+  "link": "https://tass.com/world/2244027",
+  "summary": "They are Qatar, Turkey, Saudi Arabia, Egypt and Pakistan",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T08:39:00+00:00",
+  "title": "Iranian hardliner tells president to bury plea for protesters on death row",
+  "link": "https://www.iranintl.com/en/202701012703",
+  "summary": "The supreme leader's representative at Iran's hardline Kayhan newspaper has urged President Masoud Pezeshkian to block a draft government statement calling for a halt to executions over the January protests, as more than 130 people...",
+  "source": "Iran International",
+  "origin": "iran-opposition-exile",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T07:52:16+00:00",
+  "title": "'Nothing imminent': Trump coy about renewed strikes on 'misbehaving' Iran",
+  "link": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/",
+  "summary": "",
+  "source": "The National (UAE)",
+  "origin": "gulf-state (UAE)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T06:47:08+00:00",
+  "title": "Israel sees closing window for US strikes on Iran, fears Tehran could strike first",
+  "link": "https://www.ynetnews.com/article/ryiezi4mqg",
+  "summary": "The IDF fears the incoming Congress could limit Trump's ability to act as Iran rebuilds its military capabilities; defense officials warn Tehran could misinterpret the US-Israeli military buildup and strike Israel or US targets in the...",
+  "source": "Ynet News",
+  "origin": "israel-independent",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T06:22:21+00:00",
+  "title": "Trump says no imminent plans to strike Iran",
+  "link": "https://tass.com/world/2244019",
+  "summary": "But 'Iran is misbehaving\", the US President said",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T06:00:01+00:00",
+  "title": "Europe fears cold winter of Iranian cyber attacks on energy networks",
+  "link": "https://www.thenationalnews.com/news/europe/2027/01/01/europe-faces-cold-winter-of-iranian-cyber-attacks/",
+  "summary": "",
+  "source": "The National (UAE)",
+  "origin": "gulf-state (UAE)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T04:39:31+00:00",
+  "title": "Middle East conflict: Trump says no 'imminent' strikes on Iran as Araghchi says nation 'ready for war'",
+  "link": "https://www.thenationalnews.com/news/mena/2027/01/01/live-iran-war-trump-us-strikes-araghchi/",
+  "summary": "",
+  "source": "The National (UAE)",
+  "origin": "gulf-state (UAE)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T03:32:22+00:00",
+  "title": "US strikes may not permanently destroy Iran’s Pickaxe Mountain nuclear site – WP",
+  "link": "https://www.iranintl.com/en/202701014883",
+  "summary": "Iran’s underground nuclear facility at Pickaxe Mountain may be able to withstand even the most powerful conventional US weapons, the Washington Post reported on Thursday, citing former US officials and weapons analysts.",
+  "source": "Iran International",
+  "origin": "iran-opposition-exile",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T03:31:40+00:00",
+  "title": "Tanker attacked off Oman’s coast — UKMTO",
+  "link": "https://tass.com/world/2244007",
+  "summary": "No casualties were reported",
+  "source": "TASS",
+  "origin": "russia-state",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T03:13:26+00:00",
+  "title": "Trump: Iran is ‘misbehaving,’ but no new strikes are imminent",
+  "link": "https://www.ynetnews.com/article/h1teo5eg7l",
+  "summary": "Iran warns it is more prepared for war than ever but reportedly plans to host the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan on Sunday; Qatar's emir discusses de-escalation with Trump as Israel prepares for every...",
+  "source": "Ynet News",
+  "origin": "israel-independent",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T02:18:10+00:00",
+  "title": "Iran ready for war as Trump weighs fresh strikes",
+  "link": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes",
+  "summary": "• Araghchi says armed forces are ‘loaded and locked’ for confrontation, warns of wider regional fallout • Iranian army reports strikes on 13 vessels in Strait of Hormuz MINAB: Iran’s foreign minister on Thursday warned that Tehran was...",
+  "source": "Dawn (Pakistan)",
+  "origin": "pakistan",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T02:02:24+00:00",
+  "title": "‘Disarm Hamas first’: Gaza border residents demand government uphold ultimatum",
+  "link": "https://www.ynetnews.com/article/bjjt7bnf7e",
+  "summary": "A billboard erected at the entrance to Sderot reminds the government of Defense Minister Avigdor Liberman's three-month deadline for Hamas to disarm; residents warn against advancing Trump's Gaza reconstruction plan while the terrorist...",
+  "source": "Ynet News",
+  "origin": "israel-independent",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T01:55:00+00:00",
+  "title": "Iran responds to war threats, Al Zaidi welcomes militias' pledge and Dubai economy rebounds",
+  "link": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/01/iran-responds-to-war-threats-al-zaidi-welcomes-militias-pledge-and-dubai-economy-rebounds/",
+  "summary": "",
+  "source": "The National (UAE)",
+  "origin": "gulf-state (UAE)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2027-01-01T01:54:04+00:00",
+  "title": "Alleged secret Witkoff meeting lays bare Tehran's battle over talks",
+  "link": "https://www.iranintl.com/en/202612316824",
+  "summary": "A controversy over an alleged secret meeting between a veteran Iranian politician and US envoy Steve Witkoff has brought into focus a growing power struggle in Tehran over who will shape the Islamic Republic’s future dealings with...",
+  "source": "Iran International",
+  "origin": "iran-opposition-exile",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2026-12-31T23:57:17+00:00",
+  "title": "US stocks close out year with worst final trading day since 2015",
+  "link": "https://www.scmp.com/news/world/united-states-canada/article/3380006/us-stocks-close-out-year-worst-final-trading-day-2015",
+  "summary": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military...",
+  "source": "SCMP",
+  "origin": "hong-kong (Alibaba-owned)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2026-12-31T23:42:33+00:00",
+  "title": "Renewed strikes would not destroy Iran’s nuclear or missile programs, US senator says",
+  "link": "https://www.iranintl.com/en/202612311011",
+  "summary": "Democratic US Senator Chris Murphy said on Thursday that renewed military strikes against Iran would fail to achieve Washington’s original war aims, including destroying Tehran’s nuclear and missile programs.",
+  "source": "Iran International",
+  "origin": "iran-opposition-exile",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2026-12-31T22:01:34+00:00",
+  "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+  "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+  "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+  "source": "BBC World",
+  "origin": "intl-broadcaster (UK)",
+  "theater": "iran-war",
+  "also": []
+ },
+ {
+  "when": "2026-12-31T21:04:55+00:00",
+  "title": "Anti-government activists vow to bring all of Tel Aviv to standstill as protests escalate",
+  "link": "https://www.ynetnews.com/article/rkombeemqx",
+  "summary": "A week after protesters set fires and vandalized property in residential neighborhoods, anti-government protesters are calling to expand demonstrations across Tel Aviv; a leading organizer claims, without evidence, that Iran is behind...",
+  "source": "Ynet News",
+  "origin": "israel-independent",
+  "theater": "iran-war",
+  "also": []
+ }
+]
