@@ -1,6 +1,6 @@
 ---
 title: WARMAPS v2 — design review before slice S1
-version: v0.1
+version: v0.2 (real satellite tiles checked; 3.5 rewritten)
 date: 2027-01-02 (Iran-war Day 309)
 author: Claude, for Allan Sanceau
 status: DRAFT. Recommendations only. Nothing here is ruled until Allan answers section 1
@@ -13,7 +13,7 @@ reviewed at: main 8eb878c; prototype proto-f1c-3; live v1 v01.09.04 (714 events,
 |---|---|---|---|---|
 | 1 | Which brief does the third theme follow? | Cheery / Gunmetal | **Cheery** | It is your later brief (Dec 7). The mid-tone steel you described on Dec 4 leaves too little contrast for four war colours; it has to go darker to pass, which moves it back toward Ops (section 5) |
 | 2 | Adopt the layout package in section 3 (seven fixes)? | Yes / No | **Yes** | All seven problems reproduce or are confirmed in code. Most come from the spec, so S1 would rebuild them if it followed the documents as written |
-| 3 | Put the satellite map in S1, as the opening map? | Yes / No | **Yes** | You ruled satellite the default on Dec 7, but the S1 scope still ships only the dark map. S1 gets a two-way switch, Satellite or Dark; the sliders wait for S2 |
+| 3 | Put the satellite map in S1, as the opening map? | Yes / No | **Yes** | You ruled satellite the default on Dec 7, but the S1 scope still ships only the dark map. Checked on real tiles: it works once two mark faults are fixed (3.5). S1 gets a two-way switch, Satellite or Dark; the sliders wait for S2 |
 | 4 | Build the fixes straight into S1, with no further prototype round? | Yes / No | **Yes** | The fixes are measurable, and S1 is itself the thing you will test. Another prototype would be built twice |
 | 5 | Accept the defaults for the six unclear event dates? | Yes / No | **Yes** | They keep every event where v1 shows it today, and can be changed later in one file (ARCHITECTURE 7.1) |
 | 6 | Start S1 once this is merged? | Go / Wait | **Go** | No open ruling blocks S1 after 1 to 5. Opus, High effort, with a separate Haiku 5.5 checker |
@@ -37,8 +37,10 @@ each is one setting and can change later without touching data.
 
 **How this was checked.** The prototype was run in a headless browser at 18 screen sizes, and the main fixes were
 tried on a scratch copy. MEASURED = a number from those runs. CODE = read in the source. OPINION = my judgment.
-Limits: sample data, software drawing, and **no real map tiles** (the tile host is blocked in this workspace), so
-nothing here was seen over real satellite imagery. No device was touched.
+The satellite map was then checked with real tiles:
+at 1280 x 720 and 360 x 660 on screen, and by measuring the tiles at all 714 v1 event positions. Limits: the
+prototype holds sample data, drawing was in software, the layout sizes in section 3 were measured with blank tiles,
+and **no device was touched**.
 
 ---
 
@@ -51,7 +53,7 @@ nothing here was seen over real satellite imagery. No device was touched.
 | 3 | Legend covers about a quarter of the map | **Reproduced.** 340 x 301 px: 31% of the stage at 915 x 581, 20% at 1280 x 581, 15% at 1280 x 720, 8% on a large PC, where it opens by itself. It also covers the record switches | **The legend opens in a panel slot, never over the map** (3.2) |
 | 4 | Event card labels cut off | **Reproduced on 12 of 12 sample cards** at six of the seven sizes tested. Three parts are cut: title, chip row, status line. The status line names who is missing, so cutting it hides what the charter most wants shown | Wrap, do not cut (3.3) |
 | 5 | Ship marks pile on event marks in the Gulf | **Reproduced.** Ships are drawn above events and nothing separates them. Ships took the tap meant for 2 to 4 events at every size tested | **Events on top, always** (3.4) |
-| 6 | City labels sit on markers | **Confirmed in code.** The label images are on the top layer. DESIGN_SYSTEM 4.1 orders it that way, so this is a spec error | Labels go under every mark (3.5) |
+| 6 | City labels sit on markers | **Reproduced on real tiles, and worse than cosmetic.** Label images are on the top layer, as DESIGN_SYSTEM 4.1 orders. A white city dot inside a solid mark makes it **look like a ring, which is the Fog mark** (seen at Shiraz and Esfahan) | Labels go under every mark (3.5) |
 | 7 | 13 icons may not fit the phone-landscape rail | **Confirmed.** 4 controls + 9 panels = 13 x 48 px = 624 px. The screen has about 300. Today only Events and More survive beside the four controls | A fixed six-place rail (3.6) |
 
 ## 3.1 Top bar: one rule for every width
@@ -93,10 +95,24 @@ The bar measures itself. If its contents do not fit, it takes the next step, in 
 - Real data: of v1's 16 ships, 7 sit within 24 px of a Nov-Dec event at zoom 4, and 2 at zoom 5 (MEASURED, last
   known positions). It is mainly a zoomed-out problem.
 
-## 3.5 City labels
-- S1: move the label images under the marks. A mark may then cover part of a name; that is the right way round.
-- Because the labels are pictures, they cannot step aside for a mark. A short list of our own place names that can
-  do so is an S2 item. Do not build it in S1.
+## 3.5 City labels, and marks on satellite
+**Labels go under the marks.**
+- This is a charter matter, not only tidiness: the look of a mark says who has spoken, and a city dot changes it.
+- At v1's real event positions, white label or border ink falls inside the mark's area for 361 of 714 events at
+  zoom 5, 259 at zoom 6 and 201 at zoom 8 (MEASURED, 22 px square). Cities are where the events are.
+- **Tried:** with labels underneath, every mark and count read clean. A mark may now cover part of a name ("Tehran"
+  lost its T). That is the right way round.
+- The labels are pictures, so they cannot step aside. Our own place names that can are an S2 item.
+
+**"Not yet attributed" marks need a dark backing on satellite.** This is a new finding, not on your list.
+- This look is a flat see-through fill laid straight on the picture. Even at 62%, an Iran-war mark misses your 3.0
+  contrast against the imagery around it at 88% of event places at zoom 5 and 71% at zoom 8 (MEASURED, default
+  dimming).
+- It is the look of **518 of the 714 events**, so it decides how S1 reads.
+- Fix: a dark plate under the fill, as the outline looks already have under their line. By calculation the
+  Iran-war mark then holds at least 3.9 against its own dark edge everywhere. Not drawn yet.
+- With the same backing, the Caribbean pink reaches only 2.8 to 3.0 in Ops. It needs a slightly lighter pink or a
+  stronger opacity on imagery before that theater has events. It does not touch S1.
 
 ## 3.6 Phone-landscape rail (300 px high)
 
@@ -118,7 +134,7 @@ cheerful brief, in S2.
 
 **Devil's advocate.**
 1. This adds work to the slice that is meant to be the thinnest.
-2. Satellite was placed in S2 for a reason: marks on busy imagery are unproven, and no one has checked the
+2. Satellite was placed in S2 for a reason: most marks fail the contrast rule on it today, and no one has checked the
    provider's terms for a wider public.
 3. Collapsing the theater names hides the feature that makes v2 different from v1.
 4. A legend in a panel gets opened less, and this site depends on people understanding its marks.
@@ -128,7 +144,7 @@ cheerful brief, in S2.
 
 **Advocate.**
 1. Most of the package is layout S1 must write anyway. Writing it wrong and repairing it in S2 costs more.
-2. v1 already uses the same imagery layer, and the terms check is already owed for the dark map from the same provider.
+2. The fault has a small, known fix (3.5). v1 already uses the same imagery layer, and the terms check is already owed for the dark map from the same provider.
 3. The names stay in full wherever they fit, for example on a screen 1,280 px wide. Elsewhere they are one tap away.
 4. A legend covering 31% of the map and the record switches gets closed at once. In a panel it can stay open.
 5. A card 6 px taller on a typical event, and 56 px at worst, buys the line that says who has not been heard.
@@ -140,7 +156,7 @@ cheerful brief, in S2.
 | Objection | Ruling |
 |---|---|
 | 1 Scope | **Partly upheld.** Clean view, sliders, themes, own place names and Help stay out of S1 |
-| 2 Satellite | **Upheld as a condition.** S1 must include the dark outline and halo for marks on imagery, and the terms check must be written down before you share the link beyond your testers. If marks read badly on your phone, S1 opens on the dark map instead |
+| 2 Satellite | **Upheld as a condition.** S1 must include the dark outline, the halo and the new backing plate for marks on imagery, and the terms check must be written down before you share the link beyond your testers. If marks read badly on your phone, S1 opens on the dark map instead |
 | 3 Theaters | Overruled; only one theater has events in S1 |
 | 4 Legend | Overruled. The button stays on the map, and the card chip explains each mark in words |
 | 5 Card height | Overruled, with the 190 px cap |
@@ -202,7 +218,8 @@ This review changes no existing file. Once it is merged and answered, S1 applies
 | 8 | S1 map: dark only | Satellite and dark (if decision 3 is Yes) | |
 | 9 | Phone timeline 64 px, card 96 px, slim timeline 44 px | About 130, up to 190, and 48 px | The specified sizes do not hold their own contents (MEASURED, and already in `prototype/v2/NOTES_FOR_F2.md` A1, A4, A7) |
 | 10 | Labels and tracks above events | The order in 3.4 | Problems 5 and 6 |
-| 11 | S1 prompt asks for your go and shows you the dates | Already answered by decisions 5 and 6 | So S1 can run unattended |
+| 11 | "Not yet attributed" mark: flat fill, no keyline | On imagery, a dark plate under the fill | Without it most of these 518 marks miss your 3.0 rule (3.5) |
+| 12 | S1 prompt asks for your go and shows you the dates | Already answered by decisions 5 and 6 | So S1 can run unattended |
 
 **Extra checks for S1** (added to the layout list, run before you are asked to look):
 1. At every width from 320 to 1,920 px in steps of 20, the top bar never scrolls and no control is off screen.
@@ -210,7 +227,8 @@ This review changes no existing file. Once it is merged and answered, S1 applies
 3. Opening the legend covers 0% of the map on tablet and PC.
 4. At 780 x 300 the whole rail is visible.
 5. A tap on an event never selects anything else drawn over it.
-6. Every look is readable over the brightest satellite tile. This one needs the real tile host and your phone.
+6. On real satellite tiles (`server.arcgisonline.com`, reachable from this workspace), every look holds 3.0 against its
+   own dark edge at every event position. Then your phone, in daylight.
 
 **Size of the work (OPINION):** these corrections do not change S1's one-to-two-session budget by themselves;
 satellite is the item most likely to push it toward two.
